@@ -102,3 +102,5 @@ summary::-webkit-details-marker{display:none}summary{list-style:none;cursor:poin
 .aar>*{width:100%;max-width:620px;margin-inline:auto}.aarm{flex:1 1 38%;min-height:0;display:block;margin-block:10px 0}.aart{flex:1 1 40%;padding:24px 20px;display:flex;flex-direction:column;gap:8px;font-size:19px;overflow-y:auto}.aart h1{overflow-wrap:anywhere;line-height:1}.aart h1+p{margin-top:6px}
 .aar .btn.o{color:#fff;box-shadow:inset 0 0 0 1.5px #fff}.aar dl{margin:18px 0 0;display:grid;gap:2px}.aar dt{color:#b9d3bd;font-size:16px;margin-top:10px}.aar dd{margin:0;font:700 30px/1.1 Familjen}
 .aarb{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:64px;padding:0 18px;background:#6d2440;color:#fff;border-radius:4px;font-size:18px}.aarb b{font:700 22px Familjen}.aarb span{text-decoration:underline;text-underline-offset:4px}
+
+.greb{touch-action:none;cursor:grab;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}.flytbar .row{background:var(--bg)}.loeft{position:relative;z-index:2;box-shadow:0 0 0 2px var(--ink)}
