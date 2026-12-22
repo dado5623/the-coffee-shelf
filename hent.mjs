@@ -5,7 +5,7 @@ import{createRequire}from'node:module';
 const require=createRequire(import.meta.url),{laes,navn}=require('./risteri.js');
 const BASE=process.env.BASE||'https://www.berrybean.dk',FIL=process.env.FIL||'berrybean.json',PAUSE=+(process.env.PAUSE??2000),MAKS=80;
 const START=['/berrybean-shop/kaffe/ristet-kaffe','/02-2900-manedens-jule-espresso','/02-3000-manedens-jule-filter','/02-2700-manedens-honey-aquiares-red-honey-costa-rica'];
-const{chromium}=await import('playwright');
+const{chromium}=await import('playwright-core');
 const idag=new Date().toISOString().slice(0,10),vent=ms=>new Promise(r=>setTimeout(r,ms));
 // Respektér robots.txt
 let nej=[];try{const r=await fetch(BASE+'/robots.txt');if(r.ok){let os=false;for(const l of(await r.text()).split('\n')){const[k,...v]=l.split(':'),x=v.join(':').trim();if(/^user-agent$/i.test(k.trim()))os=x==='*';else if(os&&/^disallow$/i.test(k.trim())&&x)nej.push(x.replace(/\*.*$/,''))}}}catch{}
