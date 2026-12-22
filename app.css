@@ -67,7 +67,7 @@ input[type=checkbox]{width:24px;height:24px;accent-color:#17402f}
 .step{display:flex;align-items:center;border:1.5px solid var(--ink);border-radius:4px;overflow:hidden}
 .step button{width:54px;height:52px;text-align:center;font-size:24px}.step input{border:0;text-align:center;font:700 22px Familjen;padding:0;width:84px;background:none}
 .kasse{background:var(--top);padding:18px 20px}
-.stj button{font-size:32px;width:46px;height:46px;color:var(--line);line-height:1;text-align:center}.stj button.on{color:var(--hav)}
+.stj button{font-size:32px;width:46px;height:46px;color:transparent;-webkit-text-stroke:1.5px var(--dim);line-height:1;text-align:center}.stj button.on{color:var(--hav);-webkit-text-stroke:0}
 /* lag */
 .lag{position:fixed;inset:0;z-index:20;background:var(--bg);overflow-y:auto;overscroll-behavior:contain}
 .lag>.in{max-width:620px;margin:auto;padding:calc(env(safe-area-inset-top) + 8px) 0 calc(env(safe-area-inset-bottom) + 36px)}
@@ -116,3 +116,8 @@ svg.mi{flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:ro
 .vb{position:relative;display:block;aspect-ratio:16/9;overflow:hidden}.vb svg,.vb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 #tabs .prik{position:absolute;top:15px;right:12px;width:8px;height:8px;background:var(--hav);border-radius:50%}
 .valg{display:grid;grid-template-columns:1fr 1fr;gap:8px}.valg button{min-height:72px;padding:12px 14px;border:1.5px solid var(--line);background:var(--top);border-radius:4px;display:grid;align-content:center;gap:2px}.valg span{font-size:14px;color:var(--dim)}.valg button[aria-pressed=true]{border-color:var(--skov);box-shadow:inset 0 0 0 1.5px var(--skov)}
+.klar{list-style:none;margin:16px 0 0;padding:0;font-size:20px;line-height:1.35}.klar li{padding:13px 0;border-top:1.5px solid #ffffff40}
+.ilag #toast{bottom:calc(env(safe-area-inset-bottom) + 16px)}.lag>.in{padding-bottom:calc(env(safe-area-inset-bottom) + 96px)}
+.trin button.tal{min-height:44px;margin:-10px 0;text-align:left}.lnk{min-width:44px;text-align:left}
+.metg button[aria-pressed=true]{box-shadow:inset 0 0 0 2.5px var(--skov)}
+.afs{border-top:1px solid var(--line)}.afs summary{display:flex;justify-content:space-between;align-items:center;min-height:60px}.afs summary h2{font-size:21px}.afs summary::after{content:"";width:10px;height:10px;margin-right:6px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}.afs[open] summary::after{transform:rotate(-135deg)}
