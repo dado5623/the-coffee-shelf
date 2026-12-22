@@ -1,1 +1,454 @@
-{"opdateret":"","kaffer":[]}
+{
+ "opdateret": "2026-12-22",
+ "kaffer": [
+  {
+   "no": 99,
+   "name": "Månedens Jule-Espresso",
+   "origin": "Tanzania",
+   "process": "Pulped Natural",
+   "variety": "Bourbon",
+   "notes": "Modne Brombær, Mørk Chokolade, Brownie",
+   "url": "https://www.berrybean.dk/02-2900-manedens-jule-espresso",
+   "rec": {
+    "e": {
+     "c": 18,
+     "w": 40.5,
+     "a": 27,
+     "b": 27,
+     "t": "91-93"
+    }
+   },
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 98,
+   "name": "Månedens Jule-Filter",
+   "origin": "Tanzania",
+   "process": "Pulped Natural",
+   "variety": "Bourbon",
+   "notes": "Brændte Mandler, Figner, 64% Chokolade",
+   "url": "https://www.berrybean.dk/02-3000-manedens-jule-filter",
+   "rec": {
+    "f": {
+     "r": 16,
+     "t": "93",
+     "max": 240
+    }
+   },
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 97,
+   "name": "Peru Aprocassi Cooperative, Koffeinfri",
+   "origin": "Peru",
+   "process": "Ethylacetat (EA).",
+   "variety": "Caturra, Typica, Bourbon",
+   "notes": "Hasselnød, Fudge, Mørke Bær",
+   "url": "https://www.berrybean.dk/02-7300-peru-aprocassi-cooperative-koffeinfri",
+   "rec": null,
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 96,
+   "name": "Aquiares, Red Honey",
+   "origin": "Costa Rica",
+   "process": "Red Honey",
+   "variety": "H1- Centroamericano",
+   "notes": "Rosin, Mørk Choko, Vanilje",
+   "url": "https://www.berrybean.dk/02-2700-manedens-honey-aquiares-red-honey-costa-rica",
+   "rec": {
+    "f": {
+     "r": 15,
+     "t": "90-94",
+     "max": 220
+    },
+    "e": {
+     "c": 18,
+     "w": 34,
+     "a": 25,
+     "b": 30
+    }
+   },
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 95,
+   "name": "Super Decaf Mexico, Koffeinfri, Espresso kaffe",
+   "origin": "Flere",
+   "process": "Swiss Water",
+   "variety": "Blend",
+   "notes": "Valnød, Chokolade, Vanilje, Marcipan",
+   "url": "https://www.berrybean.dk/02-1200-super-decaf-mexico-koffeinfri-espresso-kaffe",
+   "rec": null,
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 82,
+   "name": "Bryan Alevar",
+   "origin": "Colombia",
+   "process": "Vasket",
+   "variety": "Bourbon",
+   "notes": "Moden Clementin, Kardemomme, Hasselnød",
+   "url": "https://www.berrybean.dk/02-5800-bryan-alevar-colombia-beans-by-choice",
+   "rec": {
+    "e": {
+     "c": 18,
+     "w": 36,
+     "a": 25,
+     "b": 30
+    }
+   },
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 81,
+   "name": "Juanachute Anarobic",
+   "origin": "Costa Rica",
+   "process": "Anaerobic",
+   "variety": "Villa Sarchi",
+   "notes": "Moden Orange, Choko, Let Funky",
+   "url": "https://www.berrybean.dk/02-5700-juanachute-anarobic-costa-rica-beans-by-choice",
+   "rec": {
+    "e": {
+     "c": 18,
+     "w": 36,
+     "a": 25,
+     "b": 30
+    }
+   },
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 80,
+   "name": "Fazenda Campestre",
+   "origin": "Brasilien",
+   "process": "Natural",
+   "variety": "Catuai",
+   "notes": "Choko, Banan, Mandel",
+   "url": "https://www.berrybean.dk/02-5600-don-senel-reposado-beans-by-choice",
+   "rec": {
+    "e": {
+     "c": 18,
+     "w": 36,
+     "a": 25,
+     "b": 30
+    }
+   },
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 68,
+   "name": "Colombia, Majestic, Excelso",
+   "origin": "Colombia",
+   "process": "Vasket",
+   "variety": "Castilla, Caturro, Colombia",
+   "notes": "Røde bær, Sødmefuld, Mælkechokolade",
+   "url": "https://www.berrybean.dk/02-1700-colombia-majestic-excelso",
+   "rec": null,
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 67,
+   "name": "Kenya AA Top, Mutero Estate, Filterkaffe",
+   "origin": "Kenya",
+   "process": "Vasket",
+   "variety": "SL 28",
+   "notes": "Solbær, Blåbær, Citrus, Lakrids",
+   "url": "https://www.berrybean.dk/02-4100-kenya-aa-top-mutero-estate-filterkaffe",
+   "rec": null,
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 66,
+   "name": "Etiopien Shakisso, Filterkaffe",
+   "origin": "Etiopien",
+   "process": "Vasket",
+   "variety": "Heirloom",
+   "notes": "Frugtrig, Bær, Juicy, Cremet chokolade",
+   "url": "https://www.berrybean.dk/02-2500-etiopien-shakisso-filterkaffe",
+   "rec": {
+    "f": {
+     "r": 15.5,
+     "t": "",
+     "max": 240
+    }
+   },
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 64,
+   "name": "Etiopien Sidamo Økologisk, Filterkaffe",
+   "origin": "Etiopien",
+   "process": "Vasket",
+   "variety": "Herloom, Mikicho, Setami",
+   "notes": "Frugtrig, Bær, Juicy, Cremet chokolade",
+   "url": "https://www.berrybean.dk/02-6500-etiopien-sidamo-okologisk-filterkaffe",
+   "rec": null,
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 63,
+   "name": "Brasilien Fazenda Bela Dutra Økologisk, Filterkaffe",
+   "origin": "Brasilien",
+   "process": "Natural",
+   "variety": "Bourbon Amarelo, Obatã Amarelo.",
+   "notes": "Nød, Modne bær, Vanilje, Mælkechokolade",
+   "url": "https://www.berrybean.dk/02-6000-brasilien-fazenda-bela-dutra-okologisk-filterkaffe",
+   "rec": null,
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 61,
+   "name": "Guatemala Antigua Los Volcanes, Filterkaffe",
+   "origin": "Guatemala",
+   "process": "Vasket",
+   "variety": "Bourbon, Typica",
+   "notes": "Cremet, Mælkechokolade, Karamel, Elegant",
+   "url": "https://www.berrybean.dk/02-1400-guatemala-antigua-los-volcanes-filterkaffe",
+   "rec": null,
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 31,
+   "name": "Peru, Espresso Valle Verde, Økologisk",
+   "origin": "Peru",
+   "process": "Vasket",
+   "variety": "Bourbon, Caturra, Catuai, Typica, Villasarche",
+   "notes": "Juicy, Chokofudge, Bergamotte, Citrus",
+   "url": "https://www.berrybean.dk/02-7200-peru-espresso-valle-verde-okologisk",
+   "rec": null,
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 30,
+   "name": "Tanzania Kijana Giza, Espresso PB",
+   "origin": "Tanzania",
+   "process": "Vasket",
+   "variety": "Bourbon, Kent",
+   "notes": "Fyldig, Mørk Chokolade, Lav bitterhed, Sødlig",
+   "url": "https://www.berrybean.dk/02-8900-tanzania-kijana-giza-espresso-pb",
+   "rec": null,
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 29,
+   "name": "Brasilien Fazenda Bela Dutra, Økologisk Espresso",
+   "origin": "Brasilien",
+   "process": "Natural",
+   "variety": "Bourbon Amarelo, Obatã Amarelo.",
+   "notes": "Karamel, Chokolade, Hasselnød",
+   "url": "https://www.berrybean.dk/02-6300-brasilien-fazenda-bela-dutra-okologisk-espresso",
+   "rec": null,
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 28,
+   "name": "Hitam Økologisk Blend, Espresso",
+   "origin": "Indonesion",
+   "process": "Semi Washed",
+   "variety": "Blend",
+   "notes": "Fløjsblød fylde, Cremede chokoladenoter, Begrænset bitterhed",
+   "url": "https://www.berrybean.dk/02-6100-hitam-okologisk-blend-espresso",
+   "rec": null,
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 27,
+   "name": "Espresso Napoli",
+   "origin": "Indien, Brasilien",
+   "process": "",
+   "variety": "Bourbon, Typica",
+   "notes": "Mørk, Fyldig, Bitter, Ristet",
+   "url": "https://www.berrybean.dk/02-3400-espresso-napoli",
+   "rec": null,
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 26,
+   "name": "Etiopen Dimtu, Guji, Økologisk Espresso",
+   "origin": "Etiopien",
+   "process": "Natural",
+   "variety": "Kurume, Heirloom",
+   "notes": "Cremet krop, Mild syre, Orange, Lav bitterhed",
+   "url": "https://www.berrybean.dk/02-3100-etiopen-yirgacheffe-espresso",
+   "rec": null,
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 25,
+   "name": "Guatemala Antigua Los Volcanes, Espresso",
+   "origin": "Guatemala",
+   "process": "Vasket",
+   "variety": "Bourbon, Typica",
+   "notes": "Mørk Chokolade, Fyldig, Lav Bitterhed, Vanilje",
+   "url": "https://www.berrybean.dk/02-2600-guatemala-antigua-los-volcanes-espresso",
+   "rec": null,
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 24,
+   "name": "Super Crema Økologisk Espresso",
+   "origin": "Flere",
+   "process": "Natural, Washed",
+   "variety": "Blend",
+   "notes": "Chokolade, Vanilje, Fyldig, Cremet",
+   "url": "https://www.berrybean.dk/02-0400-super-crema-okologisk-espresso",
+   "rec": null,
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 23,
+   "name": "Super Crema Espresso NO23",
+   "origin": "Flere",
+   "process": "Natural, Washed",
+   "variety": "Blend",
+   "notes": "Chokolade, Vanilje, Fyldig, Cremet",
+   "url": "https://www.berrybean.dk/02-0300-kaffemekka-super-crema-espresso",
+   "rec": null,
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 22,
+   "name": "Super Aroma Økologisk Espresso",
+   "origin": "Flere",
+   "process": "Natural, Washed",
+   "variety": "Blend",
+   "notes": "Blød, Vanilje, Chokolade, Nød",
+   "url": "https://www.berrybean.dk/02-0200-super-aroma-okologisk-espresso",
+   "rec": null,
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 21,
+   "name": "Super Aroma Espresso",
+   "origin": "Flere",
+   "process": "Natural, Washed",
+   "variety": "Blend",
+   "notes": "Blød, Vanilje, Chokolade, Nød",
+   "url": "https://www.berrybean.dk/02-0100-super-aroma-espresso",
+   "rec": null,
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 12,
+   "name": "KIFARU NO*12 - PB Filter",
+   "origin": "Tanzania",
+   "process": "Vasket",
+   "variety": "Bourbon, Kent",
+   "notes": "Kirsebær, Sød, Mandarin, Ristet Hasselnød",
+   "url": "https://www.berrybean.dk/02-1500-kifaru-no-12-pb-filter",
+   "rec": null,
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 10,
+   "name": "KIFARU NO*10 Mbuni, Anarobic",
+   "origin": "Tanzania",
+   "process": "Anaerobic",
+   "variety": "Bourbon",
+   "notes": "Sødlig stenfrugt, Citrus, Mælkechokolade",
+   "url": "https://www.berrybean.dk/02-6900-kifaru-no-10-mbuni-anarobic",
+   "rec": null,
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 8,
+   "name": "KIFARU NO*8 Nordic Espresso",
+   "origin": "Tanzania",
+   "process": "Vasket",
+   "variety": "Bourbon, Kent",
+   "notes": "Sød Chokolade, Elegant, Cremet, Vanilje",
+   "url": "https://www.berrybean.dk/02-2000-kifaru-no-8-nordic-espresso-tanzania",
+   "rec": null,
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 7,
+   "name": "KIFARU NO*7 - Classic Espresso",
+   "origin": "Tanzania",
+   "process": "Vasket",
+   "variety": "Bourbon, Kent",
+   "notes": "Mørk 85% Chokolade, Nød, Ristet, Vanilje",
+   "url": "https://www.berrybean.dk/02-0900-kifaru-no-7-classic-espresso",
+   "rec": null,
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 6,
+   "name": "KIFARU NO*6 - Nordic Filter - Tanzania",
+   "origin": "Tanzania",
+   "process": "Vasket",
+   "variety": "Bourbon, Kent",
+   "notes": "Sød appelsin, Vanilje, Mælkechokolade, Elegant",
+   "url": "https://www.berrybean.dk/02-0700-kifaru-no-6-nordic-filter-tanzania",
+   "rec": null,
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 5,
+   "name": "KIFARU NO*5 - Classic Crema",
+   "origin": "Tanzania",
+   "process": "Vasket",
+   "variety": "Bourbon, Kent",
+   "notes": "Chokolade, Vanilje, Modne stenfugter, Nød",
+   "url": "https://www.berrybean.dk/02-0800-kifaru-no-5-classic-crema",
+   "rec": null,
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 4,
+   "name": "KIFARU NO*4 - Espresso",
+   "origin": "Tanzania",
+   "process": "Vasket",
+   "variety": "Bourbon, Kent",
+   "notes": "Sødmefuld, Vanilje, Chokolade",
+   "url": "https://www.berrybean.dk/02-1100-kifaru-no-4-espresso",
+   "rec": null,
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  },
+  {
+   "no": 3,
+   "name": "KIFARU NO*3 - Standard Filter",
+   "origin": "Tanzania",
+   "process": "Vasket",
+   "variety": "Bourbon, Kent",
+   "notes": "Cremet, Sød, Kanel, Hasselnød",
+   "url": "https://www.berrybean.dk/02-1000-kifaru-no-3-standard-filter",
+   "rec": null,
+   "foerst": "2026-12-22",
+   "sidst": "2026-12-22"
+  }
+ ]
+}
