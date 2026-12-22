@@ -1,0 +1,14 @@
+{
+ "kanaler": [
+  "@jameshoffmann", "@LanceHedrick", "@EuropeanCoffeeTrip", "@CoffeeChronicler", "@coffeewithapril",
+  "@Sprometheus", "@BrianQuan", "@CoffeeMind", "@KyleRowsell", "@TalesCoffee", "@TheWiredGourmet", "@HoonsCoffee", "@baristahustle", "@OnyxCoffeeLab"
+ ],
+ "nyheder": [
+  {"n": "Sprudge", "u": "https://sprudge.com/feed"},
+  {"n": "Perfect Daily Grind", "u": "https://perfectdailygrind.com/feed/"},
+  {"n": "Daily Coffee News", "u": "https://dailycoffeenews.com/feed/"},
+  {"n": "European Coffee Trip", "u": "https://europeancoffeetrip.com/feed/"},
+  {"n": "Barista Magazine", "u": "https://www.baristamagazine.com/feed/"},
+  {"n": "Fresh Cup", "u": "https://freshcup.com/feed/"}
+ ]
+}
