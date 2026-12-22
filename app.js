@@ -148,7 +148,7 @@ function hurtig(A){const N=nyeKaffer(),L=lavt(),t=k=>Math.max(0,...D.log.filter(
 function visHylde(){const A=aktive(),g=A.reduce((s,p)=>s+rest(p),0),old=p=>{const a=alder(p);return a?-a.ude:0};
  const st=[...D.steder];for(const p of A)if(!p.tur&&!st.some(s=>s.n===p.sted))st.push({n:p.sted||'Uden sted'});
  st.sort((a,b)=>(a.f||0)-(b.f||0));for(const n of new Set(A.filter(p=>p.tur).map(p=>p.tur.n)))st.unshift({n,tur:1});
- return`<header class="p row sp"><h1>Hylden</h1><button class="ic" data-a="ind" aria-label="Indstillinger">${ic('gear')}</button></header>
+ return`<header class="p row sp"><h1 style="white-space:nowrap;font-size:min(40px,9.8vw)">The Coffee Shelf</h1><button class="ic" data-a="ind" aria-label="Indstillinger">${ic('gear')}</button></header>
  <p class="p dim">${A.length?`${dk(g/1000,2)} kg kaffe i ${A.length} portioner. Ældste står først.`:'Hylden er tom. Scan en pose for at komme i gang.'}</p>
  ${D.demo?`<div class="eks row sp"><span>Det her er eksempler.</span><button class="lnk" data-a="ryd">Ryd hylden</button></div>`:''}
  ${hurtig(A)}
