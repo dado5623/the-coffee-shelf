@@ -18,8 +18,8 @@ for(let i=0;i<koe.length&&i<MAKS;i++){const p=koe[i];if(!maa(p))continue;try{
   await s.goto(BASE+p,{waitUntil:'domcontentloaded',timeout:45000});const vare=/^\/02-\d{4}/.test(p);
   await s.waitForSelector(vare?'main h1':'a[href*="/02-"]',{timeout:25000}).catch(()=>{});await vent(vare?1200:3000);
   for(const h of await s.$$eval('a[href]',a=>a.map(x=>x.getAttribute('href')))){const q=h.replace(/^https?:\/\/[^/]+/,'').split(/[?#]/)[0];if(/^\/02-\d{4}-/.test(q)&&!set.has(q)){set.add(q);koe.push(q)}}
-  if(vare){const d=await s.evaluate(()=>{const m=document.querySelector('main'),r=m?.querySelector('[aria-label="Sammenkædede produkter"]');r?.remove();return{h:m?.querySelector('h1')?.textContent||'',t:m?.innerText||''}});
-   const o=laes(d.t),n=navn(d.h,o.origin);if(n&&(o.no||o.rec)){fundet++;const k={no:o.no||null,name:n,origin:o.origin,process:o.process,variety:o.variety,notes:o.notes,url:'https://www.berrybean.dk'+p,rec:o.rec},g=M.get(key(k));if(!g)nye++;M.set(key(k),{...g,...k,rec:k.rec||g?.rec||null,foerst:g?.foerst||idag,sidst:idag})}}
+  if(vare){const d=await s.evaluate(()=>{const m=document.querySelector('main'),r=m?.querySelector('[aria-label="Sammenkædede produkter"]');r?.remove();return{h:m?.querySelector('h1')?.textContent||'',t:[...(m?.querySelectorAll('dt,[role=term]')||[])].map(d=>d.textContent.trim()+'\n'+(d.nextElementSibling?.textContent||'').trim()).join('\n')+'\n'+(m?.innerText||'')}});
+   const o=laes(d.t),n=navn(d.h,o.origin);o.no??=+(d.h.match(/^\s*No\.?\s*°?\s*(\d+)/i)?.[1])||undefined;if(n&&(o.no||o.rec)){fundet++;const k={no:o.no||null,name:n,origin:o.origin,process:o.process,variety:o.variety,notes:o.notes,url:'https://www.berrybean.dk'+p,rec:o.rec},g=M.get(key(k));if(!g)nye++;M.set(key(k),{...g,...k,rec:k.rec||g?.rec||null,foerst:g?.foerst||idag,sidst:idag})}}
  }catch(e){fejl++;console.log('Sprang over',p,e.message.split('\n')[0])}await vent(PAUSE)}
 await b.close();console.log(`${fundet} kaffer læst, ${nye} nye, ${fejl} fejl, ${M.size} i alt`);
 // Skriv kun, når siden faktisk kunne læses, så en fejl ikke får alt til at se udgået ud

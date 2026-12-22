@@ -33,7 +33,8 @@ let KAT=BERRYBEAN.map(b=>({...b})),KATDATO='';
 // Kun kaffer, der er kommet til, siden listen blev set første gang, tæller som nye
 const nyeKaffer=()=>D.katset?KAT.filter(b=>b.foerst&&!D.katset.includes(katKey(b))):[];
 const katKey=b=>b.no+'|'+(b.name||'').toLowerCase();
-fetch('berrybean.json').then(r=>r.ok?r.json():null).then(j=>{if(!Array.isArray(j?.kaffer))return;KATDATO=String(j.opdateret||'');const M=new Map(KAT.map(b=>[katKey(b),b]));for(const b of j.kaffer)if(b?.name)M.set(katKey(b),{...M.get(katKey(b)),...b});KAT=[...M.values()].sort((a,b)=>(b.no||0)-(a.no||0));
+fetch('berrybean.json').then(r=>r.ok?r.json():null).then(j=>{if(!Array.isArray(j?.kaffer))return;KATDATO=String(j.opdateret||'');const M=new Map(KAT.map(b=>[katKey(b),b]));// Faste kaffer kendes på adressen og beholder appens korte navn. Månedskaffer deler adresse og kendes på navnet
+ const fast=new Map(KAT.filter(b=>b.p&&!/manedens/.test(b.p)).map(b=>[b.p,b]));for(const b of j.kaffer)if(b?.name){const f=fast.get(String(b.url||'').split('/').pop()),g=f||M.get(katKey(b)),ny=Object.fromEntries(Object.entries(b).filter(([,v])=>v!==''&&v!=null));M.set(katKey(g||b),{...g,...ny,...(f?{name:f.name,no:f.no}:{})})}KAT=[...M.values()].sort((a,b)=>(b.no||0)-(a.no||0));
  if(KAT.some(b=>b.foerst)){if(!D.katset){D.katset=KAT.map(katKey);gem()}else if(nyeKaffer().length&&fane==='hylde'&&!lag.length)tegn()}
  let n=0;for(const k of D.kaffe)if(!k.rec&&k.no&&/berry/i.test(k.roaster)){const b=KAT.find(b=>b.no===k.no&&b.rec);if(b){k.rec=b.rec;n++}}if(n)gem()}).catch(()=>{});
 
