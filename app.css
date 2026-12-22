@@ -104,3 +104,14 @@ summary::-webkit-details-marker{display:none}summary{list-style:none;cursor:poin
 .aarb{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:64px;padding:0 18px;background:#6d2440;color:#fff;border-radius:4px;font-size:18px}.aarb b{font:700 22px Familjen}.aarb span{text-decoration:underline;text-underline-offset:4px}
 
 .greb{touch-action:none;cursor:grab;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}.flytbar .row{background:var(--bg)}.loeft{position:relative;z-index:2;box-shadow:0 0 0 2px var(--ink)}
+
+/* bryg, kaffe og opdag */
+.skjul{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}[hidden]{display:none!important}
+.btn.lille{min-height:44px;padding:0 clamp(6px,3vw,13px);font-size:15px;white-space:nowrap}
+svg.mi{flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round;display:block}svg.mi .k{fill:var(--hav);stroke:none}
+.metg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.metg button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:114px;padding:12px 4px;background:var(--top);font-weight:600;font-size:14.5px;text-align:center;line-height:1.15;border-radius:4px}.metg button:active{background:var(--line)}
+.kv h2+span{margin-top:-2px}.tre3{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:10px;margin:12px 0 6px}.tre3 b{display:block;font:700 27px/1.1 Familjen}
+.vids{display:flex;gap:14px;overflow-x:auto;padding:12px 20px 4px;scrollbar-width:none;scroll-snap-type:x proximity;scroll-padding-left:20px}.vids::-webkit-scrollbar{display:none}
+.vid{flex:0 0 240px;scroll-snap-align:start;color:inherit;text-decoration:none;display:grid;gap:5px;align-content:start}.vid b{line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.vb{position:relative;display:block;aspect-ratio:16/9;overflow:hidden}.vb svg,.vb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+#tabs .prik{position:absolute;top:15px;right:12px;width:8px;height:8px;background:var(--hav);border-radius:50%}
