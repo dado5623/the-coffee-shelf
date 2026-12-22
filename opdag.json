@@ -1,0 +1,609 @@
+{
+ "opdateret": "2026-12-22",
+ "kanaler": [
+  {
+   "h": "@jameshoffmann",
+   "id": "UCMb0O2CdPBNi-QqPk5T3gsQ",
+   "n": "James Hoffmann"
+  },
+  {
+   "h": "@LanceHedrick",
+   "id": "UCR2_8uHyWcTSV6iIw6BN4rg",
+   "n": "Lance Hedrick"
+  },
+  {
+   "h": "@EuropeanCoffeeTrip",
+   "id": "UC3KGOt3IfrVxDNtz5o7H-5A",
+   "n": "European Coffee Trip"
+  },
+  {
+   "h": "@CoffeeChronicler",
+   "id": "UCRX8EMfveYR35Z8PGmlYnpw",
+   "n": "The Coffee Chronicler"
+  },
+  {
+   "h": "@coffeewithapril",
+   "id": "UCPlsOYZ8ZEam57EUCf3DKjg",
+   "n": "Coffee with April"
+  },
+  {
+   "h": "@Sprometheus",
+   "id": "UCiolFxnJSOPMmV1mh9EYyIQ",
+   "n": "The Real Sprometheus"
+  },
+  {
+   "h": "@BrianQuan",
+   "id": "UCwT72F8AWH-nbQYs-1GUBZQ",
+   "n": "Brian Quan"
+  },
+  {
+   "h": "@CoffeeMind",
+   "id": "UCJd34T6jHju2Aitzm-YRs7A",
+   "n": "coffeemind"
+  },
+  {
+   "h": "@KyleRowsell",
+   "id": "UCRTZoFxKaJuy5ZNVK7iNbUg",
+   "n": "Kyle Rowsell"
+  },
+  {
+   "h": "@TalesCoffee",
+   "id": "UC3Aw_kYtRmwHF_d4nhtZdZw",
+   "n": "TALES COFFEE"
+  },
+  {
+   "h": "@HoonsCoffee",
+   "id": "UC2cDae0GAy9ytVEmkFi4i5g",
+   "n": "Hoon's Coffee"
+  },
+  {
+   "h": "@OnyxCoffeeLab",
+   "id": "UCz6zQr6vnU1X5pm9tref9ZQ",
+   "n": "Onyx Coffee Lab"
+  }
+ ],
+ "videoer": [
+  {
+   "v": "0rxohKxt_qs",
+   "k": "UCPlsOYZ8ZEam57EUCf3DKjg",
+   "t": "The April Water Distribution Tool | Coffee with April #343",
+   "d": "2026-12-22"
+  },
+  {
+   "v": "ULUE5SUEKsU",
+   "k": "UCwT72F8AWH-nbQYs-1GUBZQ",
+   "t": "My Daily Hario Switch Recipe ft. Hario RAN Titanium",
+   "d": "2026-12-22"
+  },
+  {
+   "v": "R7jaVsd08qc",
+   "k": "UC2cDae0GAy9ytVEmkFi4i5g",
+   "t": "Starting a Coffee Roasting Business From Home: Mike from Rivers In The Desert Coffee",
+   "d": "2026-12-22"
+  },
+  {
+   "v": "NwuQXg1YXKU",
+   "k": "UCMb0O2CdPBNi-QqPk5T3gsQ",
+   "t": "South Indian Filter Coffee",
+   "d": "2026-12-21"
+  },
+  {
+   "v": "AwuLtA_lXd0",
+   "k": "UC2cDae0GAy9ytVEmkFi4i5g",
+   "t": "The Most Unconventional Espresso Tamper Innovation in Years | Screwed Tamper",
+   "d": "2026-12-21"
+  },
+  {
+   "v": "SKS_RWwvjC0",
+   "k": "UC2cDae0GAy9ytVEmkFi4i5g",
+   "t": "Don't Buy a La Pavoni If You're Just Looking for Easy Morning Coffee",
+   "d": "2026-12-21"
+  },
+  {
+   "v": "Qu7VCj3uWs8",
+   "k": "UC2cDae0GAy9ytVEmkFi4i5g",
+   "t": "Flair 58 Finally Has Competition! | Turin Axis Hands-On & Workflow",
+   "d": "2026-12-21"
+  },
+  {
+   "v": "rD3RUnMgX8k",
+   "k": "UC2cDae0GAy9ytVEmkFi4i5g",
+   "t": "IKAPE Espresso Knock Box Unboxing & Review",
+   "d": "2026-12-20"
+  },
+  {
+   "v": "-q5VWzQIHwo",
+   "k": "UCRX8EMfveYR35Z8PGmlYnpw",
+   "t": "I tested a ton of coffee gear in 2026... HERE are my favorites",
+   "d": "2026-12-19"
+  },
+  {
+   "v": "IttgicG_JCo",
+   "k": "UC2cDae0GAy9ytVEmkFi4i5g",
+   "t": "Endgame Gear: Evaluating the \"God Tier\" Coffee Grinder Debate",
+   "d": "2026-12-19"
+  },
+  {
+   "v": "g1OROwU2m34",
+   "k": "UCz6zQr6vnU1X5pm9tref9ZQ",
+   "t": "Jon & Andrea Answer Your Questions",
+   "d": "2026-12-19"
+  },
+  {
+   "v": "IURukXg3MDM",
+   "k": "UCR2_8uHyWcTSV6iIw6BN4rg",
+   "t": "What Even Is Espresso Anymore?",
+   "d": "2026-12-18"
+  },
+  {
+   "v": "d0Yr725_iHI",
+   "k": "UC3KGOt3IfrVxDNtz5o7H-5A",
+   "t": "Best Coffee in Brussels? 5 Must-Visit Specialty Coffee Shops (2026 Edition!)",
+   "d": "2026-12-18"
+  },
+  {
+   "v": "w5qI0-lAzyU",
+   "k": "UCPlsOYZ8ZEam57EUCf3DKjg",
+   "t": "December 2026 Coffee Subscription | Coffee with April #342",
+   "d": "2026-12-18"
+  },
+  {
+   "v": "Gnv2ZYqCIgk",
+   "k": "UCRX8EMfveYR35Z8PGmlYnpw",
+   "t": "French press is easy once you stop doing this",
+   "d": "2026-12-13"
+  },
+  {
+   "v": "hAu1brEFP-Q",
+   "k": "UCwT72F8AWH-nbQYs-1GUBZQ",
+   "t": "OUR MOST EXPENSIVE COFFEE RELEASE",
+   "d": "2026-12-12"
+  },
+  {
+   "v": "-TBz5sokkoI",
+   "k": "UCMb0O2CdPBNi-QqPk5T3gsQ",
+   "t": "The OXO Rapid Brewer",
+   "d": "2026-12-11"
+  },
+  {
+   "v": "tDNAG01G1PI",
+   "k": "UCR2_8uHyWcTSV6iIw6BN4rg",
+   "t": "Can't Taste the Tasting Notes? Try This.",
+   "d": "2026-12-11"
+  },
+  {
+   "v": "UiKPPx51wr8",
+   "k": "UCwT72F8AWH-nbQYs-1GUBZQ",
+   "t": "The Most Insane Coffee Roastery I Have Ever Been To",
+   "d": "2026-12-11"
+  },
+  {
+   "v": "GIg48MmuYPo",
+   "k": "UCPlsOYZ8ZEam57EUCf3DKjg",
+   "t": "The 2.0 April Water Minerals | Coffee with April #341",
+   "d": "2026-12-10"
+  },
+  {
+   "v": "CkTqaOmmqQs",
+   "k": "UCwT72F8AWH-nbQYs-1GUBZQ",
+   "t": "A Visit to Apollon's Gold (Tokyo, Japan)",
+   "d": "2026-12-09"
+  },
+  {
+   "v": "iBdso68dSuk",
+   "k": "UCRX8EMfveYR35Z8PGmlYnpw",
+   "t": "The Hario Switch just got upgraded!",
+   "d": "2026-12-05"
+  },
+  {
+   "v": "8dp0NHN1bh4",
+   "k": "UCR2_8uHyWcTSV6iIw6BN4rg",
+   "t": "Making a $20 Espresso Machine Have $5000 Features",
+   "d": "2026-12-04"
+  },
+  {
+   "v": "1ofLjvSALcA",
+   "k": "UCPlsOYZ8ZEam57EUCf3DKjg",
+   "t": "Episode 9 - Greg Dietrich Ceremoni Studio - The “What Does Coffee Mean To You?” Podcast.",
+   "d": "2026-12-04"
+  },
+  {
+   "v": "gtVltvUKXKs",
+   "k": "UCwT72F8AWH-nbQYs-1GUBZQ",
+   "t": "Reverse Dripper Design - HIFLUX High Fast Special Brewer",
+   "d": "2026-12-03"
+  },
+  {
+   "v": "Bo7hESfjt3M",
+   "k": "UCMb0O2CdPBNi-QqPk5T3gsQ",
+   "t": "6 Cosy and Absurd Book Reviews",
+   "d": "2026-12-02"
+  },
+  {
+   "v": "5fkMZL_Cuy0",
+   "k": "UCwT72F8AWH-nbQYs-1GUBZQ",
+   "t": "A Visit to Acid Coffee (Tokyo, Japan)",
+   "d": "2026-11-28"
+  },
+  {
+   "v": "OpOlbp4OVYc",
+   "k": "UCR2_8uHyWcTSV6iIw6BN4rg",
+   "t": "Do These 6 Coffee Trends Actually Work?",
+   "d": "2026-11-27"
+  },
+  {
+   "v": "6AIaz9VfBoE",
+   "k": "UCMb0O2CdPBNi-QqPk5T3gsQ",
+   "t": "A Cappuccino You Can Eat",
+   "d": "2026-11-25"
+  },
+  {
+   "v": "REZ_vQNBy9Q",
+   "k": "UCPlsOYZ8ZEam57EUCf3DKjg",
+   "t": "November 2026 Coffee Subscription | Coffee with April #340",
+   "d": "2026-11-25"
+  },
+  {
+   "v": "qp81JOxGuMI",
+   "k": "UCR2_8uHyWcTSV6iIw6BN4rg",
+   "t": "Is the MARO the Best Home Espresso Machine?",
+   "d": "2026-11-23"
+  },
+  {
+   "v": "DuqnGTrdPxM",
+   "k": "UCPlsOYZ8ZEam57EUCf3DKjg",
+   "t": "April x COMYU the interview | Coffee with April #339",
+   "d": "2026-11-20"
+  },
+  {
+   "v": "oD45J_hZxw4",
+   "k": "UCR2_8uHyWcTSV6iIw6BN4rg",
+   "t": "An End Game Moka Pot? The Moka Bot",
+   "d": "2026-11-18"
+  },
+  {
+   "v": "AOnMAk5lBkg",
+   "k": "UCMb0O2CdPBNi-QqPk5T3gsQ",
+   "t": "How Do I Tell The Truth About Coffee Producers?",
+   "d": "2026-11-12"
+  },
+  {
+   "v": "xoc9iup6jAg",
+   "k": "UCMb0O2CdPBNi-QqPk5T3gsQ",
+   "t": "Peruvian Coffee Just Got Interesting. Here's Why.",
+   "d": "2026-11-05"
+  },
+  {
+   "v": "-SHclq627TI",
+   "k": "UCz6zQr6vnU1X5pm9tref9ZQ",
+   "t": "How to Get Silky Smooth Milk at Home with Anareli",
+   "d": "2026-10-27"
+  },
+  {
+   "v": "W_GIvH6AdBk",
+   "k": "UCRX8EMfveYR35Z8PGmlYnpw",
+   "t": "Timemore S5 Review: Ridiculous Midranger",
+   "d": "2026-10-21"
+  },
+  {
+   "v": "CAsDTS0bgyM",
+   "k": "UCRX8EMfveYR35Z8PGmlYnpw",
+   "t": "Unfortunately, making delicious coffee is this simple",
+   "d": "2026-10-04"
+  },
+  {
+   "v": "dmOMxxuVi3Y",
+   "k": "UCRX8EMfveYR35Z8PGmlYnpw",
+   "t": "Why I cannot love the Fellow Opus 2",
+   "d": "2026-09-24"
+  },
+  {
+   "v": "N6TTIFPQPbk",
+   "k": "UC3KGOt3IfrVxDNtz5o7H-5A",
+   "t": "Champion’s New POUR OVER Recipe For Washed Coffee (Martin Wölfl x Wildkaffee)",
+   "d": "2026-08-18"
+  },
+  {
+   "v": "rj5hxTVNl_Y",
+   "k": "UC3Aw_kYtRmwHF_d4nhtZdZw",
+   "t": "the Hole in One - BEST BREW to date!",
+   "d": "2026-07-21"
+  },
+  {
+   "v": "wVJDod6TAJY",
+   "k": "UC3Aw_kYtRmwHF_d4nhtZdZw",
+   "t": "PULL a SECOND PART to your ESPRESSO - learning from Pourovers",
+   "d": "2026-07-19"
+  },
+  {
+   "v": "lv238fl35I8",
+   "k": "UCz6zQr6vnU1X5pm9tref9ZQ",
+   "t": "It Starts With Caring",
+   "d": "2026-05-02"
+  },
+  {
+   "v": "3MyXk5LtD38",
+   "k": "UCz6zQr6vnU1X5pm9tref9ZQ",
+   "t": "Jet QC Lets Talk about it",
+   "d": "2026-04-28"
+  },
+  {
+   "v": "T9uKQSZW87Y",
+   "k": "UCz6zQr6vnU1X5pm9tref9ZQ",
+   "t": "How To Brew On The Hario V60 (Onyx Coffee Lab Brew Guide)",
+   "d": "2026-03-23"
+  },
+  {
+   "v": "CG5E6ab1UT4",
+   "k": "UCz6zQr6vnU1X5pm9tref9ZQ",
+   "t": "How To Brew On The French Press (Onyx Coffee Lab Brew Guide)",
+   "d": "2026-03-16"
+  },
+  {
+   "v": "HTc-HruLFe8",
+   "k": "UCiolFxnJSOPMmV1mh9EYyIQ",
+   "t": "It's Time to Step Away from Coffee Content",
+   "d": "2025-12-19"
+  },
+  {
+   "v": "wzqTfY5OxZg",
+   "k": "UCiolFxnJSOPMmV1mh9EYyIQ",
+   "t": "Lagom P80 | Is This Option-O's New Flagship Grinder?",
+   "d": "2025-12-12"
+  },
+  {
+   "v": "DNpsiOVSWBI",
+   "k": "UCiolFxnJSOPMmV1mh9EYyIQ",
+   "t": "Profitec Pro 800 | Do Levers Do It Better?",
+   "d": "2025-12-05"
+  },
+  {
+   "v": "IjENXgf4Jx4",
+   "k": "UCiolFxnJSOPMmV1mh9EYyIQ",
+   "t": "Zerno Z1 | One Year Later",
+   "d": "2025-11-28"
+  },
+  {
+   "v": "jlTO_R5bg3U",
+   "k": "UCiolFxnJSOPMmV1mh9EYyIQ",
+   "t": "Olympia Cremina | Comparing Two Machines Built 47 Years Apart",
+   "d": "2025-11-14"
+  },
+  {
+   "v": "H9YHPdVGfmg",
+   "k": "UCiolFxnJSOPMmV1mh9EYyIQ",
+   "t": "Lagom P80 | Unboxing & First Impressions",
+   "d": "2025-10-31"
+  },
+  {
+   "v": "UN_cJONMvZ4",
+   "k": "UCRTZoFxKaJuy5ZNVK7iNbUg",
+   "t": "DF83V Review - Is This The Best Budget Endgame Grinder?",
+   "d": "2024-01-01"
+  },
+  {
+   "v": "auYEYtza0ns",
+   "k": "UCRTZoFxKaJuy5ZNVK7iNbUg",
+   "t": "Eureka Grinders Factory Revealed",
+   "d": "2023-11-22"
+  },
+  {
+   "v": "qIeVUF2bRvU",
+   "k": "UCRTZoFxKaJuy5ZNVK7iNbUg",
+   "t": "THE BEST COFFEE THINGS at Host Milan Expo 2023",
+   "d": "2023-10-23"
+  },
+  {
+   "v": "I3nHHG60RmM",
+   "k": "UCRTZoFxKaJuy5ZNVK7iNbUg",
+   "t": "102MM FLAT BURRS?! Option-O Lagom 01 First Look!",
+   "d": "2023-09-22"
+  },
+  {
+   "v": "w1AA0g0J8_I",
+   "k": "UCRTZoFxKaJuy5ZNVK7iNbUg",
+   "t": "How to Make Espresso Like A World Barista Champion - ft. BORAM UM",
+   "d": "2023-09-05"
+  },
+  {
+   "v": "ABPqiES7Au8",
+   "k": "UCRTZoFxKaJuy5ZNVK7iNbUg",
+   "t": "BEST NEW 64MM GRINDER? DF64 GEN 2 vs ZERNO Z1 vs DF64V vs KOPI",
+   "d": "2023-08-24"
+  }
+ ],
+ "nyheder": [
+  {
+   "t": "2026 in Review: 10 Standout New Coffee Shops in the Midwest",
+   "u": "https://dailycoffeenews.com/2026/12/22/2026-in-review-10-standout-new-coffee-shops-in-the-midwest/",
+   "k": "Daily Coffee News",
+   "d": "2026-12-22"
+  },
+  {
+   "t": "2026 in Review: 10 Standout New Coffee Shops in the Southeast",
+   "u": "https://dailycoffeenews.com/2026/12/22/2026-in-review-10-standout-new-coffee-shops-in-the-southeast/",
+   "k": "Daily Coffee News",
+   "d": "2026-12-22"
+  },
+  {
+   "t": "2026 in Review: 10 Standout New Coffee Shops in the Northeast",
+   "u": "https://dailycoffeenews.com/2026/12/22/2026-in-review-10-standout-new-coffee-shops-in-the-northeast/",
+   "k": "Daily Coffee News",
+   "d": "2026-12-22"
+  },
+  {
+   "t": "One on One with Trude Skjold Løken (Part Two)",
+   "u": "https://www.baristamagazine.com/one-on-one-with-trude-skjold-loken-part-two/?utm_source=rss&utm_medium=rss&utm_campaign=one-on-one-with-trude-skjold-loken-part-two",
+   "k": "Barista Magazine",
+   "d": "2026-12-22"
+  },
+  {
+   "t": "Is Big Coffee Skipping the Coffee?",
+   "u": "https://freshcup.com/is-big-coffee-skipping-the-coffee/",
+   "k": "Fresh Cup",
+   "d": "2026-12-22"
+  },
+  {
+   "t": "Korean Coffee Giant Mega MGC Makes US Debut in New York",
+   "u": "https://dailycoffeenews.com/2026/12/21/korean-coffee-giant-mega-mgc-makes-us-debut-in-new-york/",
+   "k": "Daily Coffee News",
+   "d": "2026-12-21"
+  },
+  {
+   "t": "Catching Up with the 2026 Winners of The Barista League Pacific",
+   "u": "https://www.baristamagazine.com/catching-up-with-the-2026-winners-of-the-barista-league-pacific/?utm_source=rss&utm_medium=rss&utm_campaign=catching-up-with-the-2026-winners-of-the-barista-league-pacific",
+   "k": "Barista Magazine",
+   "d": "2026-12-21"
+  },
+  {
+   "t": "Coffee News Club: December 21st",
+   "u": "https://freshcup.com/coffee-news-club-december-21st/",
+   "k": "Fresh Cup",
+   "d": "2026-12-21"
+  },
+  {
+   "t": "We’ll Drink A Cup Of Coffee Yet For The Sake Of Auld Lang Syne",
+   "u": "https://sprudge.com/well-drink-a-cup-of-coffee-yet-for-the-sake-of-auld-lang-syne-1801423.html",
+   "k": "Sprudge",
+   "d": "2026-12-20"
+  },
+  {
+   "t": "The Eighteenth Annual Sprudgie Awards Finalists",
+   "u": "https://sprudge.com/the-eighteenth-annual-sprudgie-awards-finalists-1791087.html",
+   "k": "Sprudge",
+   "d": "2026-12-18"
+  },
+  {
+   "t": "A Global Barista Takeover At Partners Coffee In Brooklyn",
+   "u": "https://sprudge.com/a-global-barista-takeover-at-partners-coffee-in-brooklyn-1798442.html",
+   "k": "Sprudge",
+   "d": "2026-12-18"
+  },
+  {
+   "t": "Robusta Drives Global Green Coffee Exports to Record High in 2025/26",
+   "u": "https://dailycoffeenews.com/2026/12/18/robusta-drives-global-green-coffee-exports-to-record-high-in-2025-26/",
+   "k": "Daily Coffee News",
+   "d": "2026-12-18"
+  },
+  {
+   "t": "Weekly Coffee News: The World AeroPress Champion + Supporting Public Broadcasting",
+   "u": "https://dailycoffeenews.com/2026/12/18/weekly-coffee-news-the-world-aeropress-champion-supporting-public-broadcasting/",
+   "k": "Daily Coffee News",
+   "d": "2026-12-18"
+  },
+  {
+   "t": "After Hours: How Evening Events Are Keeping Indie Coffee Shops Going",
+   "u": "https://www.baristamagazine.com/after-hours-cafes-are-turning-evening-events-into-a-new-business-strategy/?utm_source=rss&utm_medium=rss&utm_campaign=after-hours-cafes-are-turning-evening-events-into-a-new-business-strategy",
+   "k": "Barista Magazine",
+   "d": "2026-12-18"
+  },
+  {
+   "t": "New Product: Franke’s New A800 Fresh Brew Supports Larger Beverages and High-Volume Coffee Service",
+   "u": "https://freshcup.com/new-product-frankes-new-a800-fresh-brew-supports-larger-beverages-and-high-volume-coffee-service/",
+   "k": "Fresh Cup",
+   "d": "2026-12-18"
+  },
+  {
+   "t": "Review: At Home With The Mahlkönig X64 Single Dose Coffee Grinder",
+   "u": "https://sprudge.com/review-at-home-with-the-mahlkonig-x64-single-dose-coffee-grinder-1794313.html",
+   "k": "Sprudge",
+   "d": "2026-12-17"
+  },
+  {
+   "t": "“I AM A Barista”—A New Coffee Documentary Film From Brazil Is Now On Tubi",
+   "u": "https://sprudge.com/i-am-a-barista-a-new-coffee-documentary-film-from-brazil-is-now-on-tubi-1794351.html",
+   "k": "Sprudge",
+   "d": "2026-12-17"
+  },
+  {
+   "t": "Sustainable Harvest Bringing Let’s Talk Coffee to Guatemala in 2027",
+   "u": "https://dailycoffeenews.com/2026/12/17/sustainable-harvest-bringing-lets-talk-coffee-to-guatemala-in-2027/",
+   "k": "Daily Coffee News",
+   "d": "2026-12-17"
+  },
+  {
+   "t": "Global Coffee Market Outlook: Record Production, Persistent Risks",
+   "u": "https://dailycoffeenews.com/2026/12/17/global-coffee-market-outlook-record-production-persistent-risks/",
+   "k": "Daily Coffee News",
+   "d": "2026-12-17"
+  },
+  {
+   "t": "The Pearl of the Indian Ocean—5 Cool Cafés in Sri Lanka",
+   "u": "https://www.baristamagazine.com/the-pearl-of-the-indian-ocean-5-cool-cafes-in-sri-lanka/?utm_source=rss&utm_medium=rss&utm_campaign=the-pearl-of-the-indian-ocean-5-cool-cafes-in-sri-lanka",
+   "k": "Barista Magazine",
+   "d": "2026-12-17"
+  },
+  {
+   "t": "Black & White’s Kyle Ramage on Pricing, Margins, and Roasting 700,000 Pounds a Year",
+   "u": "https://freshcup.com/black-whites-kyle-ramage-on-pricing-margins-and-roasting-700000-pounds-a-year/",
+   "k": "Fresh Cup",
+   "d": "2026-12-17"
+  },
+  {
+   "t": "Justice For Laila: US Barista Champion Meets AI Latte Art Game Show Slop",
+   "u": "https://sprudge.com/justice-for-laila-us-barista-champion-meets-ai-latte-art-game-show-slop-1791509.html",
+   "k": "Sprudge",
+   "d": "2026-12-16"
+  },
+  {
+   "t": "One on One with Trude Skjold Løken (Part One)",
+   "u": "https://www.baristamagazine.com/one-on-one-with-trude-skjold-loken-part-one/?utm_source=rss&utm_medium=rss&utm_campaign=one-on-one-with-trude-skjold-loken-part-one",
+   "k": "Barista Magazine",
+   "d": "2026-12-16"
+  },
+  {
+   "t": "Mothering the Land: How Two Women Producers Are Transforming Coffee Farms Into Resilient Family Estates",
+   "u": "https://freshcup.com/mothering-the-land-how-two-women-producers-are-transforming-coffee-farms-into-resilient-family-estates/",
+   "k": "Fresh Cup",
+   "d": "2026-12-16"
+  },
+  {
+   "t": "Don’t Let the January Sales Slump Get You Down",
+   "u": "https://freshcup.com/dont-let-the-january-sales-slump-get-you-down/",
+   "k": "Fresh Cup",
+   "d": "2026-12-16"
+  },
+  {
+   "t": "NBA Star Luka Dončić Gave The Gift Of Espresso This Holiday Season",
+   "u": "https://sprudge.com/nba-star-luka-doncic-gave-the-gift-of-espresso-this-holiday-season-1787604.html",
+   "k": "Sprudge",
+   "d": "2026-12-15"
+  },
+  {
+   "t": "Portland Coffee Roasters Launches Year-End Giving Tuesday Match Campaign To Support Public Media",
+   "u": "https://sprudge.com/portland-coffee-roasters-launches-year-end-giving-tuesday-match-campaign-to-support-public-media-1790802.html",
+   "k": "Sprudge",
+   "d": "2026-12-15"
+  },
+  {
+   "t": "Traditional Brewing Methods: A Look at Costa Rica’s Chorreador",
+   "u": "https://www.baristamagazine.com/exploring-traditional-brewing-methods-costa-ricas-chorreador/?utm_source=rss&utm_medium=rss&utm_campaign=exploring-traditional-brewing-methods-costa-ricas-chorreador",
+   "k": "Barista Magazine",
+   "d": "2026-12-15"
+  },
+  {
+   "t": "Peace Coffee and Blue Bottle Face Union Accusations",
+   "u": "https://freshcup.com/peace-coffee-and-blue-bottle-face-union-accusations/",
+   "k": "Fresh Cup",
+   "d": "2026-12-15"
+  },
+  {
+   "t": "An Update on Matcha Prices: What the 2026 Tencha Auctions Will Mean for Cafés",
+   "u": "https://www.baristamagazine.com/what-the-2026-tencha-auctions-mean-for-cafes/?utm_source=rss&utm_medium=rss&utm_campaign=what-the-2026-tencha-auctions-mean-for-cafes",
+   "k": "Barista Magazine",
+   "d": "2026-12-14"
+  },
+  {
+   "t": "Coffee News Club: December 14th",
+   "u": "https://freshcup.com/coffee-news-club-december-14th/",
+   "k": "Fresh Cup",
+   "d": "2026-12-14"
+  },
+  {
+   "t": "The Insider: Headlines from the Coffee Industry",
+   "u": "https://www.baristamagazine.com/the-insider-headlines-from-the-coffee-industry-50/?utm_source=rss&utm_medium=rss&utm_campaign=the-insider-headlines-from-the-coffee-industry-50",
+   "k": "Barista Magazine",
+   "d": "2026-12-11"
+  }
+ ]
+}
