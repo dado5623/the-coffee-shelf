@@ -115,3 +115,4 @@ svg.mi{flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:ro
 .vid{flex:0 0 240px;scroll-snap-align:start;color:inherit;text-decoration:none;display:grid;gap:5px;align-content:start}.vid b{line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .vb{position:relative;display:block;aspect-ratio:16/9;overflow:hidden}.vb svg,.vb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 #tabs .prik{position:absolute;top:15px;right:12px;width:8px;height:8px;background:var(--hav);border-radius:50%}
+.valg{display:grid;grid-template-columns:1fr 1fr;gap:8px}.valg button{min-height:72px;padding:12px 14px;border:1.5px solid var(--line);background:var(--top);border-radius:4px;display:grid;align-content:center;gap:2px}.valg span{font-size:14px;color:var(--dim)}.valg button[aria-pressed=true]{border-color:var(--skov);box-shadow:inset 0 0 0 1.5px var(--skov)}
