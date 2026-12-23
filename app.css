@@ -157,3 +157,4 @@ svg.mi{flex:none;display:block;border-radius:3px}
 .stks{display:flex;gap:14px;overflow-x:auto;padding:14px 20px 4px;scrollbar-width:none}.stks::-webkit-scrollbar{display:none}
 .stk{flex:0 0 124px;display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:1px}.stk svg.mi{width:100%;height:auto;margin-bottom:7px}.stk b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.2}
 .chip i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:8px;border:1.5px solid #ffffffb0}
+.metg.flyt button{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}.metg.om button{touch-action:none;cursor:grab}.metg.om svg{outline:2px dashed var(--dim);outline-offset:1px}.metg.om button:active{opacity:1}.metg .loeftet{position:relative;z-index:3}.metg .loeftet svg{outline:3px solid var(--ink)}
