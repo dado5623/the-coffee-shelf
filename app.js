@@ -360,7 +360,7 @@ function stedForslag(){return SF.forslag.map((b,i)=>`<button class="ops row sp" 
 const landNavn=c=>{try{return new Intl.DisplayNames(['da'],{type:'region'}).of(c)}catch(e){return c}};
 // Opdag: nye kaffer, videoer og nyheder. opdag.json bliver fyldt af opdag.mjs på GitHub to gange i døgnet
 let OPD={kanaler:[],videoer:[],nyheder:[]},OPM=0;
-fetch('opdag.json').then(r=>r.ok?r.json():null).then(j=>{if(!j)return;const A=x=>Array.isArray(x)?x:[];OPD={dato:String(j.opdateret||''),kanaler:A(j.kanaler).filter(k=>k?.id),videoer:A(j.videoer).filter(v=>/^[\w-]{11}$/.test(v?.v)),nyheder:A(j.nyheder).filter(a=>/^https:\/\//.test(a?.u))};if(fane==='opdag'&&!lag.length)tegn()}).catch(()=>{});
+fetch('opdag.json').then(r=>r.ok?r.json():null).then(j=>{if(!j)return;const A=x=>Array.isArray(x)?x:[];OPD={dato:String(j.opdateret||''),kanaler:A(j.kanaler).filter(k=>k?.id),videoer:A(j.videoer).filter(v=>/^[\w-]{11}$/.test(v?.v)),nyheder:A(j.nyheder).filter(a=>/^https:\/\//.test(a?.u))};if(fane==='opdag'&&!lag.length&&document.activeElement?.id!=='sq')tegn()}).catch(()=>{});
 // Skiftevis fra hvert medie, så et enkelt ikke fylder det hele
 const blandet=L=>{const n={};return L.map((a,i)=>({a,i,r:n[a.k]=(n[a.k]??-1)+1})).sort((x,y)=>x.r-y.r||x.i-y.i).map(x=>x.a)};
 const minKan=()=>D.kanaler||OPD.kanaler.slice(0,5).map(k=>k.id);
@@ -409,9 +409,9 @@ function visFind(){const by=SF.by,M=D.cafe.filter(c=>!SF.mine||(SF.mine==='vil'?
  <h2 class="p" style="margin:30px 0 10px">Mine steder</h2>${D.cafe.length?`<div class="chips">${[['','Alle'],['har','Besøgt'],['vil','Vil besøge']].map(([a,b])=>`<button class="chip" data-a="minefilter" data-v="${a}" aria-pressed="${SF.mine===a}">${b}</button>`).join('')}</div>${M.map(c=>stedLinje(c)).join('')||'<p class="tomt">Ingen steder her endnu.</p>'}`:'<p class="p dim">Gem de steder, du kan lide eller vil besøge. Er et sted ikke på kortet, tilføjer du det selv.</p>'}`}
 // Efter hver tegning får kortet sin plads igen
 function kortKlar(){const e=$('#view .kort');if(!e||!SF.by)return;if(paaClaude){e.innerHTML='<p>Kortet vises på din egen side.</p>';return}const lille=SF.del==='nyt',hen=SF.hen||lille!==kortKlar.lille;kortKlar.lille=lille;SF.hen=0;const c=!lille&&SF.syn&&!hen?SF.syn.c:SF.by;
- Kort.vist(e,c,lille?naermest(SF.by,40):kortSteder(),{fast:lille,hen,zoom:lille?12.6:13.6,fejl:()=>{if(!e.querySelector('.maplibregl-canvas')||navigator.onLine===false)e.dataset.fejl=1},valgt:x=>{SF.valgt=x;const v=$('#kvalgt');if(v)v.innerHTML=kortValgt()},flyttet:(g,selv)=>{if(SF.del!=='find'||fane!=='opdag')return;SF.syn=g;const l=$('#stedliste');if(l)l.innerHTML=stedListe();const s=$('#soegher');if(s&&selv&&Steder.afstand(g.c,SF.by)>1500)s.hidden=false}}).catch(()=>{e.innerHTML='<p>Kortet kræver, at du er på nettet.</p>'})}
+ Kort.vist(e,c,lille?naermest(SF.by,40):kortSteder(),{fast:lille,hen,zoom:lille?12.6:13.6,fejl:()=>{if(!e.querySelector('.maplibregl-canvas')||navigator.onLine===false)e.dataset.fejl=1},valgt:x=>{SF.valgt=x;const v=$('#kvalgt');if(v)v.innerHTML=kortValgt()},flyttet:(g,selv)=>{if(SF.del!=='find'||fane!=='opdag')return;SF.syn=g;const l=$('#stedliste');if(l)l.innerHTML=stedListe();const s=$('#soegher');if(s&&selv&&Steder.afstand(g.c,SF.by)>1500)s.hidden=false}}).catch(x=>{console.warn(x);e.innerHTML=`<p>${x?.message==='kort'?'Kortet kræver, at du er på nettet.':'Kortet kan ikke vises i denne browser. Listen herunder virker stadig.'}</p>`})}
 if(HER){SF.by=HER;if(HER.her)Kort.saetJeg(HER)}
-const hentDK=()=>Steder.DK?Promise.resolve():Steder.dk().then(()=>{if(HER&&!HER.n&&iDK(HER))HER.n=Steder.byNavn(HER);if(fane==='opdag'&&!lag.length)tegn()}).catch(()=>{});
+const hentDK=()=>Steder.DK?Promise.resolve():Steder.dk().then(()=>{if(HER&&!HER.n&&iDK(HER))HER.n=Steder.byNavn(HER);if(fane==='opdag'&&!lag.length&&document.activeElement?.id!=='sq')tegn()}).catch(()=>{});
 async function soegSted(by){saetHer(by);SF.q='';SF.forslag=[];SF.fst=[];SF.res=null;SF.msg='';
  if(iDK(by)){if(!Steder.DK){SF.msg='Henter steder…';tegn();try{await Steder.dk();SF.msg=''}catch(e){SF.msg='Stederne kunne ikke hentes. Er du på nettet?'}}if(by.her&&!by.n&&Steder.DK){by.n=Steder.byNavn(by);saetHer(by)}return tegn()}
  if(paaClaude){SF.msg='Søgning i udlandet virker først, når appen ligger på din egen side.';return tegn()}
@@ -702,7 +702,7 @@ document.addEventListener('scroll',e=>{const b=e.target;if(!b.classList?.contain
 document.addEventListener('input',e=>{if(e.target.id==='ls')saetRing(tilKlik(e.target.value,kv(val('lq'))))});
 const flet=(t,f)=>String(t).replace(/\{([\d.]+)\}/g,(_,x)=>dk(x*f,x*f<10?1:0));
 // Hæves ved hver udgivelse. Tallet efter punktummet er det samme som i sw.js
-const VERSION='1.34',UDGIVET='2026-12-23';
+const VERSION='1.35',UDGIVET='2026-12-23';
 const paaClaude=/claude/.test(location.hostname)||!!window.claude;
 const qr=t=>{const q=qrcode(0,'L');q.addData(t,'Byte');q.make();return q.createSvgTag({cellSize:4,margin:0,scalable:true})};
 const delInfo=r=>{const k=kaffe(r.kid)||(r.boenne&&{...r.boenne});return[k?[k.name,k.roaster||'',k.origin||'',k.process||'',k.variety||'',k.notes||'',k.no||0,/^https:\/\//.test(k.url||'')?k.url:'']:0,[r.ude??-1,r.stj||r.stjDelt||0,r.kvt||'',tmp[r.id]&&r.delt?r.delt:D.navn||'']]};
