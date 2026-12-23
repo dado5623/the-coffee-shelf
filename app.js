@@ -174,7 +174,7 @@ function motiv(k,W,H){let h=hash((k.name||'')+(k.origin||'')+(k.roaster||'')),r=
  else if(/natur|tør|bær/.test(p)){const n=3,b=W/n,m=Math.ceil(H/b);for(let y=0;y<m;y++)for(let x=0;x<n;x++){const c=r()>.7?C:B,q=b*(.3+r()*.16);o+=`<circle cx="${x*b+b/2}" cy="${y*b+b/2}" r="${q}" fill="${c}"/>`;if(r()>.5)o+=`<path d="M${x*b+b/2} ${y*b+b/2-q}v${q*2}" stroke="${A}" stroke-width="3"/>`}}
  else if(/ferment|anaer|macer/.test(p)){const x=W*(.25+r()*.5),y=H*(.3+r()*.3);for(let i=7;i>0;i--)o+=`<circle cx="${x}" cy="${y}" r="${i*W/7.5}" fill="${i%2?(i===3?C:B):A}"/>`}
  else{const n=3,b=W/n,m=Math.ceil(H/b);for(let y=0;y<m;y++)for(let x=0;x<n;x++){const X=x*b,Y=y*b,t=Math.floor(r()*4),c=r()>.72?C:B;o+=[`<path d="M${X} ${Y}h${b}a${b} ${b} 0 0 1-${b} ${b}z" fill="${c}"/>`,`<path d="M${X} ${Y+b}h${b}v-${b}z" fill="${c}"/>`,`<path d="M${X} ${Y}a${b/2} ${b/2} 0 0 0 ${b} 0z" fill="${c}"/>`,''][t]}}
- return{o,A,B}}
+ return{o,A,B,C}}
 // Forklaringen på farver og mønstre. Samme rækkefølge som SMAG ovenfor og testene i motiv()
 const SMAGN=[['Vinrød','rosin, blomme og vin'],['Lilla','blomster og te'],['Orange','citrus, fersken og abrikos'],['Rust','krydderier'],['Rød','bær'],['Koral','anden frugt'],['Mørkebrun','chokolade og kakao'],['Lysebrun','nødder'],['Gylden','karamel, vanilje og honning']];
 const MOENS=[['Bølger','Vasket','vasket','Frugten er vasket af bønnen. Ofte en ren og frisk smag.',/vask|wash/],['Dryp','Honey','honey','Noget af frugtkødet sidder på, mens bønnen tørrer. Ofte sødere.',/honey|honning/],['Kaffebær','Natural','natural','Bønnen tørrer inde i hele bærret. Ofte frugtig og kraftig.',/natur|tør|bær/],['Ringe','Fermenteret','anaerob','Bønnen har gæret ekstra, tit uden ilt. Ofte vild og anderledes.',/ferment|anaer|macer/],['Former','Ukendt','','Processen står ikke på kaffen.',/^/]];
@@ -464,11 +464,16 @@ async function aarBillede(Y){const a=aaret(Y),c=document.createElement('canvas')
  const im=new Image();im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="700" viewBox="0 0 540 350">${motiv(a.fav?.k||{name:'aar'+Y,process:'natural'},540,350).o}</svg>`);await im.decode();x.drawImage(im,0,0,1080,700);
  x.fillStyle='#fff';x.font='700 104px Familjen';x.fillText('Mit kaffeår '+Y,72,850);let y=970;for(const[k,v]of resume(a)){x.fillStyle='#b9d3bd';x.font='500 38px Schibsted';x.fillText(k,72,y);x.fillStyle='#fff';let z=68;do{x.font=`700 ${z}px Familjen`;z-=2}while(x.measureText(v).width>936&&z>34);x.fillText(v,72,y+70);y+=142}x.fillStyle='#f28c28';x.fillRect(72,1836,120,8);x.fillStyle='#b9d3bd';x.font='500 34px Schibsted';x.fillText('The Coffee Shelf',216,1851);return c}
 
+// Væggen bag posen: kaffens eget mønster i stort og i lyse toner af dens egen farve, så posen stadig står frem
+const bland=(a,b,n)=>'#'+[1,3,5].map(i=>Math.round(parseInt(a.substr(i,2),16)*n+parseInt(b.substr(i,2),16)*(1-n)).toString(16).padStart(2,'0')).join('');
+const vaeg=k=>{const m=motiv(k,170,200),T={[m.C]:bland(m.A,m.B,.5),[m.B]:m.B,[m.A]:bland(m.A,m.B,.24)};return`<div class="vaeg" aria-hidden="true"><svg viewBox="0 0 170 200" preserveAspectRatio="xMidYMid slice">${m.o.replace(/#[0-9a-f]{6}/g,c=>T[c]||c)}</svg></div>`};
 // Kaffens side: den samme pose eller bøtte som på hylden, bare tæt på. Navnet står på etiketten
 function naer(k,p,und){const f=p?form(p):'pose',[W,H]=f==='boks'?[96,62]:[128,Math.round(54+Math.min(1,(p?.g||250)/500)*76)],m=motiv(k,W,H),fyld=p?Math.max(0,Math.min(1,num(p.g)/Math.max(p.g0||0,250))):0;
- return`<section class="naer n-${f}${p&&frys(p)?' frys':''}"><div class="nt">${f==='boks'?'<div class="nh"></div><div class="nl"></div>':''}<div class="nk"><div class="nm">${k.foto?`<img src="${esc(k.foto)}" alt="Billede af posen">`:`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${m.o}</svg>`}</div><div class="ne"><h1>${esc(k.name)}</h1>${und}${p?`<div class="row sp ng"><span>${gaet(p)?'ca. ':''}${dk(rest(p),0)} g</span><span>${esc(p.kode||'')}</span></div>`:''}</div>${f==='boks'?`<i class="nf" style="--f:${Math.round(fyld*100)}%"></i>`:''}</div></div><div class="braet"></div></section>`}
+ return`<section class="naer n-${f}${p&&frys(p)?' frys':''}">${vaeg(k)}<div class="nt">${f==='boks'?'<div class="nh"></div><div class="nl"></div>':''}<div class="nk"><div class="nm">${k.foto?`<img src="${esc(k.foto)}" alt="Billede af posen">`:`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${m.o}</svg>`}</div><div class="ne"><h1>${esc(k.name)}</h1>${und}${p?`<div class="row sp ng"><span>${gaet(p)?'ca. ':''}${dk(rest(p),0)} g</span><span>${esc(p.kode||'')}</span></div>`:''}</div>${f==='boks'?`<i class="nf" style="--f:${Math.round(fyld*100)}%"></i>`:''}</div></div><div class="braet"></div></section>`}
+// Toppen er gennemsigtig over væggen og fast, når man er rullet forbi den
+document.addEventListener('scroll',e=>{const l=e.target;if(l.dataset?.k==='kaffe'){const n=l.querySelector('.naer');if(n)l.querySelector('.bar').classList.toggle('fast',l.scrollTop>n.offsetTop+n.offsetHeight-60)}},true);
 // Posen vokser fra sin plads på hylden
-function taettere(e){const a=e?.querySelector?.('svg')?.getBoundingClientRect();return()=>{const n=$('.naer .nt');if(!a||!n?.animate||matchMedia('(prefers-reduced-motion:reduce)').matches)return;const b=n.getBoundingClientRect();n.animate([{transformOrigin:'0 0',transform:`translate(${a.x-b.x}px,${a.y-b.y}px) scale(${a.width/b.width})`},{transformOrigin:'0 0',transform:'none'}],{duration:340,easing:'cubic-bezier(.2,.8,.2,1)'})}}
+function taettere(e){const a=e?.querySelector?.('svg')?.getBoundingClientRect();return()=>{const n=$('.naer .nt');if(!a||!n?.animate||matchMedia('(prefers-reduced-motion:reduce)').matches)return;const b=n.getBoundingClientRect();$('.vaeg').animate([{opacity:0},{opacity:1}],{duration:260});n.animate([{transformOrigin:'0 0',transform:`translate(${a.x-b.x}px,${a.y-b.y}px) scale(${a.width/b.width})`},{transformOrigin:'0 0',transform:'none'}],{duration:340,easing:'cubic-bezier(.2,.8,.2,1)'})}}
 
 // ---------- Lag
 const LAG={
@@ -615,7 +620,7 @@ function visStat(){const L=D.log,g=L.reduce((s,l)=>s+(l.c||0),0),pr=D.portioner.
 const stj=n=>[1,2,3,4,5].map(i=>`<button type="button" data-a="stj" data-v="${i}" class="${i<=(n||0)?'on':''}" aria-label="${i} af 5 stjerner">★</button>`).join('');
 const flet=(t,f)=>String(t).replace(/\{([\d.]+)\}/g,(_,x)=>dk(x*f,x*f<10?1:0));
 // Hæves ved hver udgivelse. Tallet efter punktummet er det samme som i sw.js
-const VERSION='1.29',UDGIVET='2026-12-23';
+const VERSION='1.30',UDGIVET='2026-12-23';
 const paaClaude=/claude/.test(location.hostname)||!!window.claude;
 const qr=t=>{const q=qrcode(0,'L');q.addData(t,'Byte');q.make();return q.createSvgTag({cellSize:4,margin:0,scalable:true})};
 const delInfo=r=>{const k=kaffe(r.kid)||(r.boenne&&{...r.boenne});return[k?[k.name,k.roaster||'',k.origin||'',k.process||'',k.variety||'',k.notes||'',k.no||0,/^https:\/\//.test(k.url||'')?k.url:'']:0,[r.ude??-1,r.stj||r.stjDelt||0,r.kvt||'',tmp[r.id]&&r.delt?r.delt:D.navn||'']]};
