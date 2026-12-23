@@ -37,6 +37,14 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 .pose{flex:none;width:128px;scroll-snap-align:start;display:block}
 .pose svg{display:block;width:100%}
 .braet{height:9px;background:var(--ask);margin:0}
+/* En hylde set forfra: overbræt, sider, bagvæg og et bræt med dybde, som poserne står på */
+.reol{--front:light-dark(#b78a55,#725739);--flade:light-dark(#dcbd8f,#94744c);--mork:light-dark(#8d6537,#4c3823);--vaegg:light-dark(#eadfca,#2b2620);--skyg:light-dark(#4a321838,#00000080);position:relative;margin-top:10px;border-top:10px solid var(--front);box-shadow:0 9px 10px -5px var(--skyg)}
+.reol::before,.reol::after{content:"";position:absolute;z-index:1;top:0;bottom:15px;width:9px;background:var(--front);pointer-events:none}.reol::before{left:0;box-shadow:inset -1.5px 0 var(--mork),5px 0 7px -2px var(--skyg)}.reol::after{right:0;box-shadow:inset 1.5px 0 var(--mork),-5px 0 7px -2px var(--skyg)}
+.reol .poser,.reol .tomt{padding-top:30px;padding-bottom:5px;background:linear-gradient(var(--mork) 1.5px,var(--skyg) 1.5px,transparent 20px),linear-gradient(to top,var(--flade) 11px,var(--mork) 11px,var(--mork) 12px,transparent 12px),linear-gradient(to top,var(--skyg),transparent 34px),var(--vaegg)}
+.reol .tomt{min-height:112px;display:flex;align-items:center}
+.reol .pose{position:relative}.reol .pose::before{content:"";position:absolute;inset:auto -5px -4px 3px;height:9px;border-radius:50%;background:#2a1a0a;opacity:.42;filter:blur(3px)}.reol .pose svg{position:relative}
+.reol .braet{position:relative;z-index:2;height:15px;background:linear-gradient(#ffffff4d 1.5px,transparent 1.5px calc(100% - 2px),#0000002e calc(100% - 2px)),linear-gradient(#0000 5px,#0000001c 5px 6px,#0000 6px 9px,#00000014 9px 10px,#0000 10px),var(--front)}
+.frys .reol{--front:light-dark(#e6f0f4,#5f7f8b);--flade:light-dark(#ffffff,#86a5b0);--mork:light-dark(#a3c2cd,#35505b);--vaegg:light-dark(#bfd8e1,#1d2e35);--skyg:light-dark(#2b566630,#00000070)}.frys .reol .braet{background:linear-gradient(#ffffff80 1.5px,transparent 1.5px calc(100% - 2px),#2b566633 calc(100% - 2px)),var(--front)}
 .under{display:flex;gap:12px;overflow:hidden;padding:0 20px}
 .meta{padding:9px 0 0;font-size:14px;line-height:1.35}
 .tomt{padding:22px 20px 16px;color:var(--dim)}
@@ -96,7 +104,7 @@ video{width:100%;aspect-ratio:1;object-fit:cover;background:#0e2b1f;display:bloc
 .fors{border-top:1.5px solid #ffffff59;padding-top:11px;margin-top:10px}.fors b{color:var(--hav);font:700 23px Familjen}
 summary::-webkit-details-marker{display:none}summary{list-style:none;cursor:pointer}
 /* kaffe, der er med på tur */
-.hylde.tur{background:light-dark(#dfe4c6,#32381f);padding-top:14px;padding-bottom:12px}.hylde.tur+.hylde.tur{margin-top:0}.hylde.tur .braet{background:repeating-linear-gradient(90deg,var(--ask) 0 26px,transparent 26px 32px)}
+.hylde.tur{background:light-dark(#dfe4c6,#32381f);padding-top:14px;padding-bottom:12px}.hylde.tur+.hylde.tur{margin-top:0}.hylde.tur .reol{--vaegg:light-dark(#cfd6ae,#262b17)}.hylde.tur .braet{background:repeating-linear-gradient(90deg,var(--ask) 0 26px,transparent 26px 32px)}
 /* kaffeåret */
 .aar{position:fixed;inset:0;z-index:30;color:#fff;display:flex;flex-direction:column;padding-top:calc(env(safe-area-inset-top) + 10px)}.aar>.row:nth-child(2){padding-top:2px!important}
 .aar>*{width:100%;max-width:620px;margin-inline:auto}.aarm{flex:1 1 38%;min-height:0;display:block;margin-block:10px 0}.aart{flex:1 1 40%;padding:24px 20px;display:flex;flex-direction:column;gap:8px;font-size:19px;overflow-y:auto}.aart h1{overflow-wrap:anywhere;line-height:1}.aart h1+p{margin-top:6px}
