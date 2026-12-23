@@ -32,20 +32,21 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 /* hylden */
 .hylde{margin-top:26px}.hylde.frys{background:var(--is);padding-top:18px;margin-top:30px;padding-bottom:12px}
 .hylde.frys+.hylde.frys{margin-top:0}
-.poser{display:flex;gap:12px;overflow-x:auto;align-items:flex-end;padding:14px 20px 0;scrollbar-width:none;scroll-padding-left:20px;scroll-snap-type:x proximity}
-.poser::-webkit-scrollbar{display:none}
+.rul{--side:9px;--luft:9px;overflow-x:auto;scrollbar-width:none;scroll-padding-left:calc(20px + var(--side) + var(--luft));scroll-snap-type:x proximity}.rul::-webkit-scrollbar{display:none}
+.poser{display:flex;gap:12px;align-items:flex-end}
 .pose{flex:none;width:128px;scroll-snap-align:start;display:block}
 .pose svg{display:block;width:100%}
 .braet{height:9px;background:var(--ask);margin:0}
 /* En hylde set forfra: overbræt, sider, bagvæg og et bræt med dybde, som poserne står på */
-.reol{--front:light-dark(#b78a55,#725739);--flade:light-dark(#dcbd8f,#94744c);--mork:light-dark(#8d6537,#4c3823);--vaegg:light-dark(#eadfca,#2b2620);--skyg:light-dark(#4a321838,#00000080);position:relative;margin-top:10px;border-top:10px solid var(--front);box-shadow:0 9px 10px -5px var(--skyg)}
-.reol::before,.reol::after{content:"";position:absolute;z-index:1;top:0;bottom:15px;width:9px;background:var(--front);pointer-events:none}.reol::before{left:0;box-shadow:inset -1.5px 0 var(--mork),5px 0 7px -2px var(--skyg)}.reol::after{right:0;box-shadow:inset 1.5px 0 var(--mork),-5px 0 7px -2px var(--skyg)}
-.reol .poser,.reol .tomt{padding-top:30px;padding-bottom:5px;background:linear-gradient(var(--mork) 1.5px,var(--skyg) 1.5px,transparent 20px),linear-gradient(to top,var(--flade) 11px,var(--mork) 11px,var(--mork) 12px,transparent 12px),linear-gradient(to top,var(--skyg),transparent 34px),var(--vaegg)}
+.reol{--front:light-dark(#b78a55,#725739);--flade:light-dark(#dcbd8f,#94744c);--mork:light-dark(#8d6537,#4c3823);--vaegg:light-dark(#eadfca,#2b2620);--skyg:light-dark(#4a321838,#00000080);position:relative;box-sizing:border-box;width:calc(var(--n)*140px - 12px + 2*(var(--side) + var(--luft)));margin:10px 20px 0;border-top:10px solid var(--front);box-shadow:0 9px 10px -5px var(--skyg)}
+.reol::before,.reol::after{content:"";position:absolute;z-index:1;top:0;bottom:15px;width:var(--side);background:var(--front);pointer-events:none}.reol::before{left:0;box-shadow:inset -1.5px 0 var(--mork),5px 0 7px -2px var(--skyg)}.reol::after{right:0;box-shadow:inset 1.5px 0 var(--mork),-5px 0 7px -2px var(--skyg)}
+.reol .poser,.reol .tomt{padding:30px calc(var(--side) + var(--luft)) 5px;background:linear-gradient(var(--mork) 1.5px,var(--skyg) 1.5px,transparent 20px),linear-gradient(to top,var(--flade) 11px,var(--mork) 11px,var(--mork) 12px,transparent 12px),linear-gradient(to top,var(--skyg),transparent 34px),var(--vaegg)}
+.rul{display:grid;grid-template-columns:max-content;justify-content:start}
 .reol .tomt{min-height:112px;display:flex;align-items:center}
 .reol .pose{position:relative}.reol .pose::before{content:"";position:absolute;inset:auto -5px -4px 3px;height:9px;border-radius:50%;background:#2a1a0a;opacity:.42;filter:blur(3px)}.reol .pose svg{position:relative}
 .reol .braet{position:relative;z-index:2;height:15px;background:linear-gradient(#ffffff4d 1.5px,transparent 1.5px calc(100% - 2px),#0000002e calc(100% - 2px)),linear-gradient(#0000 5px,#0000001c 5px 6px,#0000 6px 9px,#00000014 9px 10px,#0000 10px),var(--front)}
 .frys .reol{--front:light-dark(#e6f0f4,#5f7f8b);--flade:light-dark(#ffffff,#86a5b0);--mork:light-dark(#a3c2cd,#35505b);--vaegg:light-dark(#bfd8e1,#1d2e35);--skyg:light-dark(#2b566630,#00000070)}.frys .reol .braet{background:linear-gradient(#ffffff80 1.5px,transparent 1.5px calc(100% - 2px),#2b566633 calc(100% - 2px)),var(--front)}
-.under{display:flex;gap:12px;overflow:hidden;padding:0 20px}
+.under{display:flex;gap:12px;width:max-content;padding:0 calc(20px + var(--side) + var(--luft))}
 .meta{padding:9px 0 0;font-size:14px;line-height:1.35}
 .tomt{padding:22px 20px 16px;color:var(--dim)}
 .eks{margin:18px 20px 0;padding:12px 14px;border:1.5px dashed var(--dim);font-size:15px}
