@@ -11,7 +11,7 @@ def kerne(s,by=''):
     b=set(norm(by).split());o=[w for w in norm(s).split() if w not in FYLD and w not in b and len(w)>1];return set(o)
 def afst(a,b):
     r=math.pi/180;return math.hypot((b[1]-a[1])*r*math.cos((a[0]+b[0])/2*r),(b[0]-a[0])*r)*6371000
-UD=re.compile(r'netværk|vandpibe|shisha|hookah|repair|internet|arbejdstøj|kantine|personale|hundeca|gaming|bridge|varmestue|fodbold|idrætsfor|menighed|zoneterapi|catering|idrætsskole|højskole|studiecaf|værested|aktiv ?centr|klubhus|bonaparte|fredagscaf|fredagsbar',re.I)
+UD=re.compile(r'netværk|vandpibe|shisha|hookah|repair|internet|arbejdstøj|kantine|personale|hundeca|gaming|bridge|varmestue|fodbold|idrætsfor|menighed|zoneterapi|catering|idrætsskole|højskole|studiecaf|værested|aktiv ?centr|klubhus|bonaparte|fredagscaf|fredagsbar|cafeteria|marketender|politi',re.I)
 def typ(n,k):
     x=n.lower()
     if k=='coffee_roastery' or re.search(r'risteri|roaster|roastery|kafferist',x):return'risteri'
@@ -30,7 +30,7 @@ def main():
     for n,ka,co,la,lo,ad,by,url,st in R:
         if not n or UD.search(n) or(st and'closed'in st)or re.search(r'clothing|bonaparte|fashion',url or''):continue
         ad=(ad or'').strip();ad=ad.title() if ad.isupper() else ad
-        L.append(dict(n=n.strip()[:80].replace('CafÉ','Café'),t=typ(n,ka),c=co,p=(la,lo),a=ad[:80],b=((by or'').strip().title()if(by or'').isupper()or(by or'').islower()else(by or'').strip()),u=url or'',h='',k=kerne(n,by or'')))
+        L.append(dict(n=re.sub(r',\s*'+re.escape((by or'-').strip())+'$','',n.strip()[:80].replace('CafÉ','Café').replace('´',"'"),flags=re.I),t=typ(n,ka),c=co,p=(la,lo),a=ad[:80],b=((by or'').strip().title()if(by or'').isupper()or(by or'').islower()else(by or'').strip()),u=url or'',h='',k=kerne(n,by or'')))
     O=[]
     q='[out:json][timeout:180];area["ISO3166-1"="DK"][admin_level=2]->.a;(nwr["amenity"="cafe"](area.a);nwr["craft"="coffee_roaster"](area.a);nwr["shop"="coffee"](area.a););out center tags;'
     for s in['https://overpass-api.de/api/interpreter','https://overpass.private.coffee/api/interpreter','https://overpass-api.de/api/interpreter']:
@@ -40,7 +40,7 @@ def main():
         t=e.get('tags',{});p=e.get('center',e);n=t.get('name')
         if not n or'lat'not in p or UD.search(n):continue
         ty='risteri'if t.get('craft')=='coffee_roaster'or t.get('microroasting')=='yes'else'butik'if t.get('shop')=='coffee'else'bar'if'coffee'in t.get('cuisine','')else typ(n,'')
-        L.append(dict(n=n[:80],t=ty,c=2,p=(float(p['lat']),float(p['lon'])),a=' '.join(filter(None,[t.get('addr:street'),t.get('addr:housenumber')])),b=t.get('addr:city',''),u=t.get('website')or t.get('contact:website')or'',h=t.get('opening_hours','')[:120],k=kerne(n,t.get('addr:city',''))))
+        L.append(dict(n=n[:80].replace('´',"'"),t=ty,c=2,p=(float(p['lat']),float(p['lon'])),a=' '.join(filter(None,[t.get('addr:street'),t.get('addr:housenumber')])),b=t.get('addr:city',''),u=t.get('website')or t.get('contact:website')or'',h=t.get('opening_hours','')[:120],k=kerne(n,t.get('addr:city',''))))
     # Samme sted, hvis de ligger tæt og navnene deler det vigtige ord, eller adresse og hjemmeside er ens
     L.sort(key=lambda x:-x['c']);G={};U=[]
     felt=lambda p:(round(p[0]*400),round(p[1]*220))
