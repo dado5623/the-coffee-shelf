@@ -140,7 +140,7 @@ svg.mi{flex:none;display:block;border-radius:3px}
 .ne{background:#fbfbf7;color:#17241d;padding:16px 20px 14px}.ne h1{font-size:clamp(27px,8vw,36px);line-height:1.05}.ne p{color:#56615b;margin-top:5px}.ng{font:500 19px Familjen;margin-top:16px}
 .n-pose .nk{clip-path:polygon(14px 0,calc(100% - 14px) 0,100% 24px,100% 100%,0 100%,0 24px)}.n-pose .nm::before{content:"";position:absolute;inset:0 0 auto;height:24px;background:#00000026}
 .n-vakuum .nk{clip-path:polygon(0 0,100% 0,100% 42px,calc(100% - 11px) 62px,calc(100% - 4px) 88px,calc(100% - 4px) 100%,4px 100%,4px 88px,11px 62px,0 42px)}.n-vakuum .nm::before{content:"";position:absolute;inset:0 0 auto;height:42px;background:repeating-linear-gradient(#17241d00 0 9px,#17241d55 9px 11px),#ffffffb8}
-.nh{width:128px;height:24px;margin:0 auto;border:10px solid var(--laag);border-bottom:0;border-radius:13px 13px 0 0}.nl{height:36px;border-radius:8px;background:linear-gradient(#ffffff40,#ffffff40) 14px 9px/calc(100% - 28px) 3px no-repeat,var(--laag)}
+.nl{height:36px;border-radius:8px;background:linear-gradient(#ffffff40,#ffffff40) 14px 9px/calc(100% - 28px) 3px no-repeat,var(--laag)}
 .n-boks .nk{margin:0 9px;padding:24px 24px 26px;background:#111314;border-radius:0 0 20px 20px;box-shadow:inset 0 7px #000}.n-boks .nm img{height:180px}.nf{position:absolute;right:9px;top:30px;bottom:28px;width:5px;border-radius:3px;background:linear-gradient(to top,#f28c28 var(--f),#ffffff2e var(--f))}
 @media(max-width:350px){.btn.g{font-size:14.5px;padding-left:4px;padding-right:4px}}
 .lag[data-k=kaffe] .bar{background:none;pointer-events:none}.lag[data-k=kaffe] .bar button{pointer-events:auto;background:var(--bg);border-radius:4px}.lag[data-k=kaffe] .bar.fast{background:var(--bg);box-shadow:0 -60px var(--bg)}
