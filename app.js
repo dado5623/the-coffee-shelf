@@ -634,12 +634,9 @@ async function aarBillede(Y){const a=aaret(Y),c=document.createElement('canvas')
  const im=new Image();im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="700" viewBox="0 0 540 350">${motiv(a.fav?.k||{name:'aar'+Y,process:'natural'},540,350).o}</svg>`);await im.decode();x.drawImage(im,0,0,1080,700);
  x.fillStyle='#fff';x.font='700 104px Familjen';x.fillText('Mit kaffeår '+Y,72,850);let y=970;for(const[k,v]of resume(a)){x.fillStyle='#b9d3bd';x.font='500 38px Schibsted';x.fillText(k,72,y);x.fillStyle='#fff';let z=68;do{x.font=`700 ${z}px Familjen`;z-=2}while(x.measureText(v).width>936&&z>34);x.fillText(v,72,y+70);y+=142}x.fillStyle='#f28c28';x.fillRect(72,1836,120,8);x.fillStyle='#b9d3bd';x.font='500 34px Schibsted';x.fillText('The Coffee Shelf',216,1851);return c}
 
-// Væggen bag posen: kaffens eget mønster i stort og i lyse toner af dens egen farve, så posen stadig står frem
-const bland=(a,b,n)=>'#'+[1,3,5].map(i=>Math.round(parseInt(a.substr(i,2),16)*n+parseInt(b.substr(i,2),16)*(1-n)).toString(16).padStart(2,'0')).join('');
-const vaeg=k=>{const m=motiv(k,170,200),T={[m.C]:bland(m.A,m.B,.5),[m.B]:m.B,[m.A]:bland(m.A,m.B,.24)};return`<div class="vaeg" aria-hidden="true"><svg viewBox="0 0 170 200" preserveAspectRatio="xMidYMid slice">${m.o.replace(/#[0-9a-f]{6}/g,c=>T[c]||c)}</svg></div>`};
 // Kaffens side: den samme pose eller bøtte som på hylden, bare tæt på. Navnet står på etiketten
 function naer(k,p,und){const f=p?form(p):'pose',[W,H]=f==='boks'?[96,62]:[128,Math.round(54+Math.min(1,(p?.g||250)/500)*76)],m=motiv(k,W,H),fyld=p?Math.max(0,Math.min(1,num(p.g)/Math.max(p.g0||0,250))):0;
- return`<section class="naer n-${f}${p&&frys(p)?' frys':''}">${vaeg(k)}<div class="nt">${f==='boks'?'<div class="nl"></div>':''}<div class="nk"><div class="nm">${k.foto?`<img src="${esc(k.foto)}" alt="Billede af posen">`:`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${m.o}</svg>`}</div><div class="ne"><h1>${esc(k.name)}</h1>${und}${p?`<div class="row sp ng"><span>${gaet(p)?'ca. ':''}${dk(rest(p),0)} g</span><span>${esc(p.kode||'')}</span></div>`:''}</div>${f==='boks'?`<i class="nf" style="--f:${Math.round(fyld*100)}%"></i>`:''}</div></div><div class="braet"></div></section>`}
+ return`<section class="naer n-${f}${p&&frys(p)?' frys':p?.tur?' tur':''}"><div class="vaeg" aria-hidden="true"></div><div class="nt">${f==='boks'?'<div class="nl"></div>':''}<div class="nk"><div class="nm">${k.foto?`<img src="${esc(k.foto)}" alt="Billede af posen">`:`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${m.o}</svg>`}</div><div class="ne"><h1>${esc(k.name)}</h1>${und}${p?`<div class="row sp ng"><span>${gaet(p)?'ca. ':''}${dk(rest(p),0)} g</span><span>${esc(p.kode||'')}</span></div>`:''}</div>${f==='boks'?`<i class="nf" style="--f:${Math.round(fyld*100)}%"></i>`:''}</div></div><div class="braet"></div></section>`}
 // Toppen er gennemsigtig over væggen og fast, når man er rullet forbi den
 document.addEventListener('scroll',e=>{const l=e.target;if(l.dataset?.k==='kaffe'){const n=l.querySelector('.naer');if(n)l.querySelector('.bar').classList.toggle('fast',l.scrollTop>n.offsetTop+n.offsetHeight-60)}},true);
 // Posen vokser fra sin plads på hylden
@@ -832,7 +829,7 @@ document.addEventListener('scroll',e=>{const b=e.target;if(!b.classList?.contain
 document.addEventListener('input',e=>{if(e.target.id==='ls')saetRing(tilKlik(e.target.value,kv(val('lq'))))});
 const flet=(t,f)=>String(t).replace(/\{([\d.]+)\}/g,(_,x)=>dk(x*f,x*f<10?1:0));
 // Hæves ved hver udgivelse. Tallet efter punktummet er det samme som i sw.js
-const VERSION='1.49',UDGIVET='2026-12-23';
+const VERSION='1.50',UDGIVET='2026-12-23';
 const paaClaude=/claude/.test(location.hostname)||!!window.claude;
 const qr=t=>{const q=qrcode(0,'L');q.addData(t,'Byte');q.make();return q.createSvgTag({cellSize:4,margin:0,scalable:true})};
 const delInfo=r=>{const k=kaffe(r.kid)||(r.boenne&&{...r.boenne});return[k?[k.name,k.roaster||'',k.origin||'',k.process||'',k.variety||'',k.notes||'',k.no||0,/^https:\/\//.test(k.url||'')?k.url:'']:0,[r.ude??-1,r.stj||r.stjDelt||0,r.kvt||'',tmp[r.id]&&r.delt?r.delt:D.navn||'']]};
