@@ -4,6 +4,7 @@
 // est: true = kilden giver ikke alle klokkeslæt, så trinene er vejledende. tag: vm, let, is, stor
 const METODER=[
  {id:'v60',n:'V60',k:'0.5.3–0.9.2',q:'1.2.0–2.0.1'},
+ {id:'neo',n:'V60 Neo',k:'0.5.3–0.9.2',q:'1.2.0–2.0.1',o:'Vandet løber hurtigere igennem end i en almindelig V60. Bruger du en V60-opskrift, så prøv at male lidt finere.'},
  {id:'aero',n:'AeroPress',k:'0.4.3–1.2.6',q:'0.9.2–2.8.0'},
  {id:'zuppa',n:'Zuppa',k:'0.4.3–1.2.6',q:'0.9.2–2.8.0'},
  {id:'esp',n:'Espresso',k:'0.2.4–0.5.0',q:'0.5.1–1.1.0'},
@@ -30,6 +31,9 @@ const OPSKRIFTER=[
 {id:'v11',m:'v60',n:'VM-finalen 2024',by:'Martin Wölfl, VM 2024',c:17,w:270,t:93,g:'Middel',tot:143,tag:['vm'],src:HG,s:[[0,'Hæld',60,''],[40,'Hæld',120,''],[80,'Hæld',170,''],[120,'Hæld resten',270,'']],o:'Lavet til OREA V4 med hurtig bund. I V60 tager det typisk længere.'},
 {id:'v12',m:'v60',n:'Filter fra Berry & Bean',by:'Risteriets tal, trin foreslået',c:20,w:300,t:92,g:'Middelfin',tot:220,est:true,src:BB,s:[[0,'Bloom',60,''],[45,'Hæld',180,''],[90,'Hæld resten',300,'Kaffen skal være løbet igennem senest 3:40.']]},
 {id:'v13',m:'v60',n:'To hæld',by:'Home Grounds',c:15,w:225,t:93,g:'Middelfin',tot:210,tag:['let'],src:HG,s:[[0,'Bloom',30,''],[45,'Hæld resten',225,'Langsomt i cirkler.']]},
+{id:'n1',m:'neo',n:'To hæld til lyse bønner',by:'The Word Coffee',c:15,w:240,t:93,g:'Fin-middel',tot:150,tag:['let'],src:'https://thewordcoffee.com/en/pages/how-to-brew-v60-neo-dripper',s:[[0,'Bloom',48,'Gør al kaffen våd, og sving tragten let.'],[45,'Hæld resten',240,'I cirkler. Sving let til sidst, og lad det løbe.']],o:'Lavet til Neo. Kilden angiver forholdet 1:15 til 1:16, og grammene er regnet ud fra det. Det kan være færdigt på under 2 minutter. Til mellemristet kaffe: mal lidt grovere, og brug 90 °C.'},
+{id:'n2',m:'neo',n:'Harios egen, to kopper',by:'Hario',c:24,w:240,t:null,g:'Middelfin',tot:180,est:true,src:'https://www.hario.com/product/VDN.pdf',s:[[0,'Bloom',48,'Hæld langsomt fra midten, til al kaffen er våd.'],[30,'Hæld resten',240,'I cirkler fra midten og ud. Undgå at ramme papiret.']],o:'Hario siger 10-12 g til 120 ml pr. kop og højst 3 minutter. Brug vand, der har kogt og lige er faldet til ro. Mængden i første hæld er foreslået.'},
+{id:'n3',m:'neo',n:'Kraftigt og roligt hæld',by:'Quality Life Coffee',c:15,w:240,t:92,g:'Middelfin',tot:150,est:true,src:'https://www.qualitylife.coffee/en/pages/hario-neo-v60-recipe',s:[[0,'Bloom',40,'Sving indefra og ud.'],[35,'Hæld kraftigt',144,'I cirkler. Lad vandet synke lidt bagefter.'],[75,'Hæld resten',240,'Roligt i midten.']],o:'Lavet til Neo. 93 °C til lyse og 90 °C til mørke bønner. Tiden for sidste hæld er foreslået.'},
 {id:'v14',m:'v60',n:'Iskaffe på V60',by:'James Hoffmann',c:32.5,w:300,t:100,g:'Finere end til varm',tot:165,tag:['is'],src:HG,s:[[0,'Bloom',81,'Kom først cirka {200} g is i kanden.'],[45,'Hæld resten',300,'Langsomt.'],[165,'Rør',null,'Rør, til isen er smeltet, og server over frisk is.']]},
 // ---------- AeroPress
 {id:'a1',m:'aero',n:'Ultimate AeroPress',by:'James Hoffmann',c:11,w:200,t:100,g:'Fin-middel',tot:180,tag:['let'],src:HG,s:[[0,'Hæld alt vandet',200,'Opret position. Sæt stemplet 1 cm i, så det ikke drypper.'],[120,'Sving',null,'Hold på både kammer og stempel.'],[150,'Pres roligt',null,'Cirka 30 sekunder, helt i bund.']]},
