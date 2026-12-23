@@ -3,18 +3,18 @@
 // s = trin: [start i sekunder, titel, vand i alt på vægten eller null, note]. {70} i en note skaleres med dosen.
 // est: true = kilden giver ikke alle klokkeslæt, så trinene er vejledende. tag: vm, let, is, stor
 const METODER=[
- {id:'v60',n:'V60',k:'0.5.3–0.9.2',q:'1.2.0–2.0.1'},
- {id:'neo',n:'V60 Neo',k:'0.5.3–0.9.2',q:'1.2.0–2.0.1',o:'Vandet løber hurtigere igennem end i en almindelig V60. Bruger du en V60-opskrift, så prøv at male lidt finere.'},
- {id:'aero',n:'AeroPress',k:'0.4.3–1.2.6',q:'0.9.2–2.8.0'},
- {id:'zuppa',n:'Zuppa',k:'0.4.3–1.2.6',q:'0.9.2–2.8.0'},
- {id:'esp',n:'Espresso',k:'0.2.4–0.5.0',q:'0.5.1–1.1.0'},
- {id:'flair',n:'Flair Pro 2',k:'0.2.4–0.5.0',q:'0.5.1–1.1.0'},
- {id:'moka',n:'Mokkakande',k:'0.4.8–0.8.6',q:'1.0.2–1.9.1'},
- {id:'chemex',n:'Chemex',k:'0.5.4–1.2.2',q:'1.2.1–2.7.1'},
- {id:'french',n:'Stempel',k:'0.9.1–1.7.0',q:'2.0.1–3.8.0'},
- {id:'switch',n:'Hario Switch',k:'0.5.4–1.2.2',q:'1.3.1–2.4.0'},
- {id:'clever',n:'Clever Dripper',k:'0.5.4–1.2.2',q:'1.3.1–2.4.0'},
- {id:'cold',n:'Kold kaffe',k:'',q:'2.3.2–4.0.0'}];
+ {id:'v60',n:'V60'},
+ {id:'neo',n:'V60 Neo',o:'Vandet løber hurtigere igennem end i en almindelig V60. Bruger du en V60-opskrift, så prøv at male lidt finere.'},
+ {id:'aero',n:'AeroPress'},
+ {id:'zuppa',n:'Zuppa'},
+ {id:'esp',n:'Espresso'},
+ {id:'flair',n:'Flair Pro 2'},
+ {id:'moka',n:'Mokkakande'},
+ {id:'chemex',n:'Chemex'},
+ {id:'french',n:'Stempel'},
+ {id:'switch',n:'Hario Switch'},
+ {id:'clever',n:'Clever Dripper'},
+ {id:'cold',n:'Kold kaffe'}];
 const HG='https://www.homegrounds.co/coffee-brew-timer/',HC='https://honestcoffeeguide.com/brew-recipes/',WAC='https://worldaeropresschampionship.com/pages/recipes',CB='https://coffeebros.com/blogs/coffee/most-popular-espresso-shot-ratios-or-recipes',FL='https://www.flairespresso.com/advanced',DJ='https://djjondent.blogspot.com/2024/07/v60-recipe.html',BB='https://www.berrybean.dk/02-2700-manedens-honey-aquiares-red-honey-costa-rica';
 const OPSKRIFTER=[
 // ---------- V60

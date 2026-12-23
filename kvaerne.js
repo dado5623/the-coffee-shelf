@@ -218,7 +218,10 @@ const KVREGN=(()=>{
   return{s,v:q[1],lo:q[0],hi:q[2],langt:s<b.fra-.2||s>b.til+.35||s<a.fra-.2||s>a.til+.35,fin:s<b.fra-.2,grov:s>b.til+.6}}
  // Metoder, som tallet passer til på den fælles skala
  const passer=s=>Object.entries(R).filter(([m])=>m!=='tyrk').map(([m,x])=>[m,Math.abs(x-s)]).sort((a,b)=>a[1]-b[1]).filter(([,d],i)=>i<3&&d<.22).map(x=>x[0]);
- return{R,K,omregn,tilSkala,fraSkala,passer,rund,med,midt}})();
+ // Anbefaling til en metode i appen. Metoder uden egne tal låner fra den, de ligner mest
+ const SOM={neo:'v60',zuppa:'aero',flair:'esp',switch:'clever'};
+ function anbefal(g,m){const s=R[SOM[m]||m],k=K[rod(g)];if(s==null||s<k.fra-.2||s>k.til+.6)return null;const[lo,v,hi]=[s-USIK,s,s+USIK].map(x=>rund(fraSkala(g,x),g));return{v,lo,hi}}
+ return{R,K,anbefal,omregn,tilSkala,fraSkala,passer,rund,med,midt}})();
 // Finder brugerens egen kværn i databasen ud fra mærke og model. Et præcist match vinder, dernæst den længste model, så Encore ESP ikke bliver til Encore
 const kvFind=q=>{const r=x=>String(x||'').toLowerCase().replace(/ö/g,'o').replace(/[^a-z0-9]/g,''),m=r(q.mk),n=r(q.n);if(n.length<2)return null;
  const L=Object.entries(KVDB).filter(([,k])=>!m||r(k.mk)===m).flatMap(([id,k])=>(k.a||[r(k.n)]).map(a=>[id,a])).filter(([,a])=>n.includes(a)||(a.startsWith(n)&&n.length>3));const v=a=>a===n?99:n.includes(a)?a.length:-a.length;return L.sort((a,b)=>v(b[1])-v(a[1]))[0]?.[0]||null};
