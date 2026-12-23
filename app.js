@@ -236,7 +236,8 @@ function boksSvg(k,p){const H=184,id='c'+uid++,m=motiv(k,96,62),L=linjer(k.name|
  return`<svg viewBox="0 12 128 ${H-12}" role="img" aria-label="${esc(k.name)}, ${esc(p.g)} gram, ${esc(p.i)}"><path d="M8 27H120V${H-9}a9 9 0 0 1-9 9H17a9 9 0 0 1-9-9z" fill="#111314"/><rect x="4" y="12" width="120" height="16" rx="3.5" fill="var(--laag)"/><rect x="9" y="15.5" width="110" height="1.8" rx=".9" fill="#ffffff45"/><path d="M8 30.5H120" stroke="#000" stroke-width="3"/><rect x="11" y="34" width="2.5" height="${H-48}" rx="1.2" fill="#ffffff30"/><path d="M8.7 28V${H-9}a8.3 8.3 0 0 0 8.3 8.3H111a8.3 8.3 0 0 0 8.3-8.3V28" fill="none" stroke="#ffffff26" stroke-width="1.4"/>
  <svg x="16" y="42" width="96" height="62" viewBox="0 0 96 62">${m.o}</svg><rect x="16" y="104" width="96" height="66" fill="#fbfbf7"/><g fill="#17241d" font-family="Familjen,sans-serif">${L.map((t,i)=>`<text x="22" y="${121+i*15}" font-size="14.5" font-weight="700" letter-spacing="-.2">${esc(t)}</text>`).join('')}<text x="22" y="162" font-size="13.5">${p.ca?'ca. ':''}${esc(p.g||0)} g</text>${p.kode?`<text x="106" y="162" font-size="13.5" text-anchor="end">${esc(String(p.kode).slice(0,5))}</text>`:''}</g>
  <rect x="114" y="45" width="3" height="122" rx="1.5" fill="#ffffff2e"/><rect x="114" y="${167-h}" width="3" height="${h}" rx="1.5" fill="#f28c28"/></svg>`}
-function poseSvg(k,p){if(form(p)==='boks')return boksSvg(k,p);const W=128,H=Math.round(118+Math.min(1,(p.g||0)/500)*76),m=motiv(k,W,H-64),id='c'+uid++,L=linjer(k.name||'Uden navn',13,2),f=form(p),
+const poseH=p=>form(p)==='boks'?172:Math.round(118+Math.min(1,(p.g||0)/500)*76);
+function poseSvg(k,p){if(form(p)==='boks')return boksSvg(k,p);const W=128,H=poseH(p),m=motiv(k,W,H-64),id='c'+uid++,L=linjer(k.name||'Uden navn',13,2),f=form(p),
   sti={pose:`M5 0H123L128 9V${H}H0V9z`,vakuum:`M0 0H128V17Q121 24 125 36V${H}H3V36Q7 24 0 17z`}[f],
   detalje={pose:'<rect width="128" height="9" fill="#00000026"/>',vakuum:'<rect width="128" height="17" fill="#ffffffb0"/><path d="M0 5H128M0 9H128M0 13H128" stroke="#17241d55" stroke-width="1.2"/>'}[f],
   x=9;
@@ -277,16 +278,17 @@ function kopStart(){const V=kopValg(),l=[...D.log].sort((a,b)=>b.ts-a.ts)[0],x=V
 function hurtig(A){const L=lavt();
  return(A.length||D.log.length?`<div class="p" style="margin-top:18px"><button class="btn h w" data-a="logkop">Log en kop kaffe</button></div>`:'')
  +(L.length?`<section class="p" style="margin-top:20px"><div class="kasse stack" style="gap:12px">${L.map(x=>`<button data-a="kaffe" data-v="${x.k.id}"><b>${esc(x.k.name)} er snart tom</b><br>Cirka ${dk(x.g,0)} g, ${x.kop<1?'ikke helt nok til en kop':x.kop===1?'nok til en kop':`nok til ${x.kop} kopper`}. ${x.f?`Du har ${dk(x.f,0)} g i fryseren.`:'Det er det sidste, du har.'}</button>`).join('')}</div></section>`:'')}
-function visHylde(){const A=aktive(),g=A.reduce((s,p)=>s+rest(p),0),old=p=>{const a=alder(p);return a?-a.ude:1};
- const st=[...D.steder];for(const p of A)if(!p.tur&&!st.some(s=>s.n===p.sted))st.push({n:p.sted||'Uden sted'});
+// Hylderne, som de står på Oversigt: ældste først på hver hylde. Den med flest poser bestemmer bredden (N) på dem alle
+function hylder(A=aktive()){const old=p=>{const a=alder(p);return a?-a.ude:1},st=[...D.steder];for(const p of A)if(!p.tur&&!st.some(s=>s.n===p.sted))st.push({n:p.sted||'Uden sted'});
  for(const n of new Set(A.filter(p=>p.tur).map(p=>p.tur.n)))st.unshift({n,tur:1});
- // Hylden med flest poser bestemmer bredden på dem alle
- const paa=s=>A.filter(p=>s.tur?p.tur?.n===s.n:!p.tur&&(p.sted||'Uden sted')===s.n),N=Math.max(2,...st.map(s=>paa(s).length));
+ for(const[i,s]of st.entries())st[i]={s,P:A.filter(p=>s.tur?p.tur?.n===s.n:!p.tur&&(p.sted||'Uden sted')===s.n).sort((a,b)=>old(a)-old(b)||rest(a)-rest(b))};
+ return{st,N:Math.max(2,...st.map(x=>x.P.length))}}
+function visHylde(){const A=aktive(),g=A.reduce((s,p)=>s+rest(p),0),{st,N}=hylder(A);
  return`<header class="p row sp"><h1 style="white-space:nowrap;font-size:min(40px,9.8vw)">The Coffee Shelf</h1><button class="ic" data-a="ind" aria-label="${navngivet()?esc(mig().n)+'. ':''}Skift bruger og indstillinger">${avatar(mig(),40)}</button></header>
  <p class="p dim">${A.length?`${dk(g/1000,2)} kg kaffe i ${A.length} ${A.length===1?'pose':'poser'}. Ældste står først.`:'Du har ingen bønner endnu.'}</p>${A.length?'':`<div class="p stack" style="margin-top:18px"><button class="btn h w" data-a="scan">Tilføj din første kaffe</button><button class="btn o w" data-a="tab" data-v="bryg">Bryg uden at tilføje noget</button></div>`}
  ${D.demo?`<div class="eks row sp"><span>Det her er eksempler.</span><button class="lnk" data-a="ryd">Fjern eksemplerne</button></div>`:''}
  ${gemFejl?`<section class="p" style="margin-top:18px"><div class="kasse" style="box-shadow:inset 5px 0 var(--fejl)"><b>Det sidste er ikke gemt</b><p class="sm">Telefonen har ikke mere plads til appen. Gem en kopi nu, før du lukker den.</p><button class="btn w" style="margin-top:10px" data-a="baknu">Gem kopi</button></div></section>`:''}${hurtig(A)}${bakTid()}
- ${st.map(s=>{const P=paa(s).sort((a,b)=>old(a)-old(b)||rest(a)-rest(b));if(!P.length&&!s.tur&&!D.steder.some(x=>x.n===s.n))return'';
+ ${st.map(({s,P})=>{if(!P.length&&!s.tur&&!D.steder.some(x=>x.n===s.n))return'';
  return`<section class="hylde${s.f?' frys':s.tur?' tur':''}"><div class="p row sp"><h2>${esc(s.n)}</h2>${s.tur?`<button class="lnk" data-a="hjem" data-v="${esc(s.n)}">Hjem igen</button>`:`<span class="dim sm">${dk(P.reduce((t,p)=>t+rest(p),0),0)} g</span>`}</div>${s.tur?`<p class="p dim sm">På tur siden ${datoTxt(P.map(p=>p.tur.fra).sort()[0])}. ${dk(P.reduce((t,p)=>t+rest(p),0),0)} g med.</p>`:''}
  <div class="rul" style="--n:${N}"><div class="reol">${P.length?`<div class="poser">${P.map(p=>{const k=kaffe(p.kid)||{name:'Ukendt'};return`<button class="pose" data-a="kaffe" data-v="${p.kid}" data-p="${p.id}">${poseSvg(k,{...p,g:rest(p),ca:gaet(p)})}</button>`}).join('')}</div><div class="braet"></div></div><div class="under">${P.map(p=>{const a=alder(p);return`<div class="meta" style="flex:0 0 128px">${p.i?`<span class="dim">${esc(p.i)}</span><br>`:''}${a?(a.ude>=D.graense?'<b>Brug snart</b><br>':'')+(s.f?`${a.ude} dage før frost`:a.f?`${a.ude} dage ude<br><span class="dim">ristet for ${a.a}</span>`:`${a.a} dage gammel`)+(!s.f&&hvilT(kaffe(p.kid))>a.ude?`<br><b>Klar om ${hvilT(kaffe(p.kid))-a.ude} ${hvilT(kaffe(p.kid))-a.ude===1?'dag':'dage'}</b>`:''):'Uden ristedato'}${(l=>l?`<br><span class="dim">${esc(kv(l.kv).n)} ${esc(l.set)}</span>`:'')(logs(p.kid).find(l=>l.set))}</div>`}).join('')}</div>`:`<p class="tomt">Ingen kaffe her.</p><div class="braet"></div></div>`}</div></section>`}).join('')}`}
 const prik=k=>`<svg viewBox="0 0 64 64" width="64" height="64" style="flex:none" aria-hidden="true">${motiv(k,64,64).o}</svg>`;
@@ -636,7 +638,9 @@ async function aarBillede(Y){const a=aaret(Y),c=document.createElement('canvas')
 
 // Kaffens side: den samme pose eller bøtte som på hylden, bare tæt på. Navnet står på etiketten
 function naer(k,p,und){const f=p?form(p):'pose',[W,H]=f==='boks'?[96,62]:[128,Math.round(54+Math.min(1,(p?.g||250)/500)*76)],m=motiv(k,W,H),fyld=p?Math.max(0,Math.min(1,num(p.g)/Math.max(p.g0||0,250))):0;
- return`<section class="naer n-${f}${p&&frys(p)?' frys':p?.tur?' tur':''}"><div class="vaeg" aria-hidden="true"></div><div class="nt">${f==='boks'?'<div class="nl"></div>':''}<div class="nk"><div class="nm">${k.foto?`<img src="${esc(k.foto)}" alt="Billede af posen">`:`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${m.o}</svg>`}</div><div class="ne"><h1>${esc(k.name)}</h1>${und}${p?`<div class="row sp ng"><span>${gaet(p)?'ca. ':''}${dk(rest(p),0)} g</span><span>${esc(p.kode||'')}</span></div>`:''}</div>${f==='boks'?`<i class="nf" style="--f:${Math.round(fyld*100)}%"></i>`:''}</div></div><div class="braet"></div></section>`}
+ // Som at gå tæt på hylden: rammen ses kun, hvor hylden slutter, og naboerne stikker ind fra siden
+ const H0=p&&hylder(),R0=H0?.st.find(x=>x.P.includes(p))?.P||[],pl=R0.indexOf(p),nabo=(q,c)=>q?`<div class="nabo ${c}" aria-hidden="true">${poseSvg(kaffe(q.kid)||{name:'Ukendt'},{...q,g:rest(q),ca:gaet(q)})}</div>`:'';
+ return`<section class="naer n-${f}${p&&frys(p)?' frys':p?.tur?' tur':''}${pl===0?' vs':''}${pl>=0&&pl===H0.N-1?' hs':''}"><div class="vaeg" aria-hidden="true"></div>${pl>=0?`<i class="nplads" style="aspect-ratio:128/${Math.max(1,...[R0[pl-1],R0[pl+1]].filter(Boolean).map(q=>poseH({...q,g:rest(q)})))}"></i>`:''}<div class="nt">${pl>0?nabo(R0[pl-1],'nv1'):''}${pl>=0?nabo(R0[pl+1],'nh1'):''}${f==='boks'?'<div class="nl"></div>':''}<div class="nk"><div class="nm">${k.foto?`<img src="${esc(k.foto)}" alt="Billede af posen">`:`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${m.o}</svg>`}</div><div class="ne"><h1>${esc(k.name)}</h1>${und}${p?`<div class="row sp ng"><span>${gaet(p)?'ca. ':''}${dk(rest(p),0)} g</span><span>${esc(p.kode||'')}</span></div>`:''}</div>${f==='boks'?`<i class="nf" style="--f:${Math.round(fyld*100)}%"></i>`:''}</div></div><div class="braet"></div></section>`}
 // Toppen er gennemsigtig over væggen og fast, når man er rullet forbi den
 document.addEventListener('scroll',e=>{const l=e.target;if(l.dataset?.k==='kaffe'){const n=l.querySelector('.naer');if(n)l.querySelector('.bar').classList.toggle('fast',l.scrollTop>n.offsetTop+n.offsetHeight-60)}},true);
 // Posen vokser fra sin plads på hylden
@@ -829,7 +833,7 @@ document.addEventListener('scroll',e=>{const b=e.target;if(!b.classList?.contain
 document.addEventListener('input',e=>{if(e.target.id==='ls')saetRing(tilKlik(e.target.value,kv(val('lq'))))});
 const flet=(t,f)=>String(t).replace(/\{([\d.]+)\}/g,(_,x)=>dk(x*f,x*f<10?1:0));
 // Hæves ved hver udgivelse. Tallet efter punktummet er det samme som i sw.js
-const VERSION='1.51',UDGIVET='2026-12-23';
+const VERSION='1.52',UDGIVET='2026-12-23';
 const paaClaude=/claude/.test(location.hostname)||!!window.claude;
 const qr=t=>{const q=qrcode(0,'L');q.addData(t,'Byte');q.make();return q.createSvgTag({cellSize:4,margin:0,scalable:true})};
 const delInfo=r=>{const k=kaffe(r.kid)||(r.boenne&&{...r.boenne});return[k?[k.name,k.roaster||'',k.origin||'',k.process||'',k.variety||'',k.notes||'',k.no||0,/^https:\/\//.test(k.url||'')?k.url:'']:0,[r.ude??-1,r.stj||r.stjDelt||0,r.kvt||'',tmp[r.id]&&r.delt?r.delt:D.navn||'']]};
