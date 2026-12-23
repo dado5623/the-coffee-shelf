@@ -121,3 +121,10 @@ svg.mi{flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:ro
 .trin button.tal{min-height:44px;margin:-10px 0;text-align:left}.lnk{min-width:44px;text-align:left}
 .metg button[aria-pressed=true]{box-shadow:inset 0 0 0 2.5px var(--skov)}
 .afs{border-top:1px solid var(--line)}.afs summary{display:flex;justify-content:space-between;align-items:center;min-height:60px}.afs summary h2{font-size:21px}.afs summary::after{content:"";width:10px;height:10px;margin-right:6px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}.afs[open] summary::after{transform:rotate(-135deg)}
+
+.sw{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.swa{position:absolute;inset:0 0 0 auto;display:flex}.swa button{width:88px;padding:6px;font-size:14px;font-weight:600;line-height:1.2;text-align:center;color:#fff;background:#17402f}.swa .sw-set{background:#2c5f7c}.swa .sw-nej{background:#6d2440}.swa .sw-ny{background:#3a423e}
+@media(max-width:359px){.swa button{width:76px;font-size:13px}}
+.swf{position:relative;display:flex;align-items:center;background:var(--bg);touch-action:pan-y;transition:transform .2s;padding:0 6px 0 20px}.swf a{color:inherit;text-decoration:none;gap:14px;padding:13px 0;min-width:0;align-items:center;-webkit-user-select:none;user-select:none}
+.swf .vb{flex:0 0 124px}.swt{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;line-height:1.25;margin-bottom:3px}
+@media(prefers-reduced-motion:reduce){.swf{transition:none}}
