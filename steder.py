@@ -4,14 +4,14 @@ import duckdb,json,math,re,sys,time,unicodedata,urllib.parse,urllib.request
 UA={'User-Agent':'the-coffee-shelf (github.com/dado5623/the-coffee-shelf)'}
 def hent(u,data=None,t=200):return json.load(urllib.request.urlopen(urllib.request.Request(u,data=data,headers=UA),timeout=t))
 def norm(s):
-    s=s.lower().replace('å','aa').replace('æ','ae').replace('ø','oe').replace('ö','oe')
+    s=re.sub(r"[´`'’]",'',s.lower()).replace('å','aa').replace('æ','ae').replace('ø','oe').replace('ö','oe')
     s=unicodedata.normalize('NFD',s);return re.sub(r'[^a-z0-9]+',' ',''.join(c for c in s if not unicodedata.combining(c))).strip()
 FYLD=set('cafe cafeen caffe kaffe kaffebar kaffebaren coffee coffeeshop bar aps as ivs i s og the den det bageri bager bageriet kafferisteri risteri konditori restaurant v ved'.split())
 def kerne(s,by=''):
     b=set(norm(by).split());o=[w for w in norm(s).split() if w not in FYLD and w not in b and len(w)>1];return set(o)
 def afst(a,b):
     r=math.pi/180;return math.hypot((b[1]-a[1])*r*math.cos((a[0]+b[0])/2*r),(b[0]-a[0])*r)*6371000
-UD=re.compile(r'netværk|vandpibe|shisha|hookah|repair|internet|arbejdstøj|kantine|personale|hundeca|gaming|bridge|varmestue|fodbold|idrætsfor|menighed|zoneterapi|catering',re.I)
+UD=re.compile(r'netværk|vandpibe|shisha|hookah|repair|internet|arbejdstøj|kantine|personale|hundeca|gaming|bridge|varmestue|fodbold|idrætsfor|menighed|zoneterapi|catering|idrætsskole|højskole|studiecaf|værested|aktiv ?centr|klubhus|bonaparte|fredagscaf|fredagsbar',re.I)
 def typ(n,k):
     x=n.lower()
     if k=='coffee_roastery' or re.search(r'risteri|roaster|roastery|kafferist',x):return'risteri'
@@ -28,9 +28,9 @@ def main():
       and taxonomy.primary in('cafe','coffee_shop','coffee_roastery','coffee_and_tea_supplies','tea_room','bakery','patisserie_cake_shop')""").fetchall()
     print('Overture',ver,len(R));L=[]
     for n,ka,co,la,lo,ad,by,url,st in R:
-        if not n or UD.search(n) or(st and'closed'in st):continue
+        if not n or UD.search(n) or(st and'closed'in st)or re.search(r'clothing|bonaparte|fashion',url or''):continue
         ad=(ad or'').strip();ad=ad.title() if ad.isupper() else ad
-        L.append(dict(n=n.strip()[:80],t=typ(n,ka),c=co,p=(la,lo),a=ad[:80],b=(by or'').strip(),u=url or'',h='',k=kerne(n,by or'')))
+        L.append(dict(n=n.strip()[:80].replace('CafÉ','Café'),t=typ(n,ka),c=co,p=(la,lo),a=ad[:80],b=((by or'').strip().title()if(by or'').isupper()or(by or'').islower()else(by or'').strip()),u=url or'',h='',k=kerne(n,by or'')))
     O=[]
     q='[out:json][timeout:180];area["ISO3166-1"="DK"][admin_level=2]->.a;(nwr["amenity"="cafe"](area.a);nwr["craft"="coffee_roaster"](area.a);nwr["shop"="coffee"](area.a););out center tags;'
     for s in['https://overpass-api.de/api/interpreter','https://overpass.private.coffee/api/interpreter','https://overpass-api.de/api/interpreter']:
