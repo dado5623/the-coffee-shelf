@@ -128,3 +128,6 @@ svg.mi{flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:ro
 .swf{position:relative;display:flex;align-items:center;background:var(--bg);touch-action:pan-y;transition:transform .2s;padding:0 6px 0 20px}.swf a{color:inherit;text-decoration:none;gap:14px;padding:13px 0;min-width:0;align-items:center;-webkit-user-select:none;user-select:none}
 .swf .vb{flex:0 0 124px}.swt{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;line-height:1.25;margin-bottom:3px}
 @media(prefers-reduced-motion:reduce){.swf{transition:none}}
+.vid a{color:inherit;text-decoration:none;min-width:0}.vid .ic{margin:-6px -8px 0 0}.vbx{position:relative}
+.vvalg{position:absolute;inset:0;display:grid;grid-auto-rows:1fr;gap:1px}.vvalg button{color:#fff;font-weight:600;font-size:15.5px;text-align:center;background:#17402f}.vvalg .sw-set{background:#2c5f7c}.vvalg .sw-nej{background:#6d2440}
+.vvalg{background:#fff}
