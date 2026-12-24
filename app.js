@@ -759,7 +759,7 @@ async function aarBillede(Y){const a=aaret(Y),c=document.createElement('canvas')
 // Kaffens side: den samme pose eller bøtte som på hylden, bare tæt på. Navnet står på etiketten
 const hyldePl=p=>{const H=p?hylder():{st:[],N:0},R0=H.st.find(x=>x.P.includes(p))?.P||[];return{R0,pl:R0.indexOf(p),N:H.N}};
 // Billedet af posen i sit udsnit. Hele billedet bliver gemt, og udsnittet er kun tal, så det altid kan laves om. a er bredde over højde, og resten er andele af billedet
-const bld=k=>{const u=k.udsnit;return`<span class="bld" style="--a:${u?.a||1}"><img src="${esc(k.foto)}" alt="Billede af posen" draggable="false"${u?` style="width:${100/u.w}%;height:${100/u.h}%;left:${-u.x/u.w*100}%;top:${-u.y/u.h*100}%"`:''}></span>`};
+const bld=k=>{const u=k.udsnit;return`<span class="bld" style="--a:${u?.a||1}"><b><img src="${esc(k.foto)}" alt="Billede af posen" draggable="false"${u?` style="width:${100/u.w}%;height:${100/u.h}%;left:${-u.x/u.w*100}%;top:${-u.y/u.h*100}%"`:''}></b></span>`};
 function naer(k,p,und){const f=p?form(p):'pose',[W,H]=f==='boks'?[96,62]:[128,Math.round(54+Math.min(1,(p?.g||250)/500)*76)],m=motiv(k,W,H),fyld=p?Math.max(0,Math.min(1,num(p.g)/Math.max(p.g0||0,250))):0;
  // Som at gå tæt på hylden: hele hylden ligger omkring posen, så rammen kun ses, hvor den slutter, og naboerne stikker ind fra siden. --k er antal pladser fra posen
  const {R0,pl,N}=hyldePl(p),fra=(i,h)=>Math.abs(i-pl)<3?h(i-pl):'',hylde=pl<0?'':R0.map((q,i)=>q===p?'':fra(i,n=>`<button class="nabo" style="--k:${n}" data-a="nabo" data-v="${n}" tabindex="${Math.abs(n)===1?0:-1}" aria-label="${n<0?'Forrige':'Næste'} kaffe: ${esc(kaffe(q.kid)?.name)}">${poseSvg(kaffe(q.kid)||{name:'Ukendt'},{...q,g:rest(q),ca:gaet(q)})}</button>`)).join('')+fra(0,n=>`<i class="kant v" style="--k:${n}"></i>`)+fra(N-1,n=>`<i class="kant h" style="--k:${n}"></i>`);
@@ -1007,7 +1007,7 @@ document.addEventListener('scroll',e=>{const b=e.target;if(!b.classList?.contain
 document.addEventListener('input',e=>{if(e.target.id==='lkl'){const x=e.target.value.replace(/\D/g,'');$('#ls').value=x?fraKlik(+x,kv(val('lq'))):'';if(x)saetRing(+x)}else if(e.target.id==='ls')saetRing(tilKlik(e.target.value,kv(val('lq'))))});
 const flet=(t,f)=>String(t).replace(/\{([\d.]+)\}/g,(_,x)=>dk(x*f,x*f<10?1:0));
 // Hæves ved hver udgivelse. Tallet efter punktummet er det samme som i sw.js
-const VERSION='1.73',UDGIVET='2026-12-24';
+const VERSION='1.74',UDGIVET='2026-12-24';
 const paaClaude=/claude/.test(location.hostname)||!!window.claude;
 const qr=t=>{const q=qrcode(0,'L');q.addData(t,'Byte');q.make();return q.createSvgTag({cellSize:4,margin:0,scalable:true})};
 const delInfo=r=>{const k=kaffe(r.kid)||(r.boenne&&{...r.boenne});return[k?[k.name,k.roaster||'',k.origin||'',k.process||'',k.variety||'',k.notes||'',k.no||0,/^https:\/\//.test(k.url||'')?k.url:'']:0,[r.ude??-1,r.stj||r.stjDelt||0,r.kvt||'',tmp[r.id]&&r.delt?r.delt:D.navn||'']]};

@@ -79,7 +79,10 @@ details.fold{border-top:1px solid var(--line)}.fold>summary{display:flex;align-i
 .klf{flex:0 0 auto;display:flex;align-items:center;gap:5px;padding-right:12px;background:var(--etiket);color:var(--dim);font-size:15px}.step .klf input{width:3.1ch;height:62px;padding:0;border:0;background:none;text-align:right;font:700 22px Familjen;color:var(--ink)}
 .klt{font-size:16px;font-weight:650;margin-bottom:8px}
 /* billede på posen: mønstret er rammen */
-.bld{position:relative;display:block;width:min(100%,calc(var(--a)*var(--h,190px)));aspect-ratio:var(--a);overflow:hidden}.bld img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover}.bld img[style]{inset:auto;object-fit:fill}
+.bld{position:relative;display:block;width:min(100%,calc(var(--a)*var(--h,190px)));aspect-ratio:var(--a)}.bld>b{position:absolute;inset:0;overflow:hidden}
+/* mod kanten bliver billedet gennemsigtigt, så mønstret fortsætter ind over det */
+.nm.mfoto .bld>b{-webkit-mask:radial-gradient(ellipse 71% 71%,#000000f0 32%,#0000002b);mask:radial-gradient(ellipse 71% 71%,#000000f0 32%,#0000002b)}
+.bld img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover}.bld img[style]{inset:auto;object-fit:fill}
 .nm.mfoto{position:relative;display:grid;place-items:center;padding:36px 20px 18px}.n-vakuum .nm.mfoto{padding-top:56px}.n-boks .nm.mfoto{padding:14px;--h:160px}.nm.mfoto>svg{position:absolute;inset:0;width:100%;height:100%;max-height:none}.nm.mfoto>button{position:relative;display:grid;place-items:center;width:100%}.nm.mfoto .bld{box-shadow:0 0 0 4px #fbfbf7}.n-boks .nm.mfoto img,.nm.mfoto img{height:100%}
 .besk{position:relative;height:min(86vw,380px);overflow:hidden;touch-action:none;cursor:grab;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;background:#17241d}.besk>svg{position:absolute;inset:0;width:100%;height:100%}.besk>img{position:absolute;left:0;top:0;max-width:none;opacity:0;pointer-events:none}.besk>i{position:absolute;box-shadow:0 0 0 3px #fbfbf7,0 0 0 999px #17241db8;pointer-events:none}
 [data-stil=pose] input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;padding:0;border:0;background:linear-gradient(var(--ink),var(--ink)) 50%/100% 2px no-repeat;touch-action:pan-y}
