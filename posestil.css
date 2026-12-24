@@ -1,6 +1,6 @@
-/* Posestil: knapper, kasser og menuer har kaffeposernes form med skrå hjørner og en fold øverst. Ingen mønstre, og en dæmpet orange, så farverne hører til på poserne. Slås til i indstillingerne */
-:root[data-stil=pose]{--hav:#d9904f;--etiket:light-dark(#fbfbf7,#2c322f);--fold:polygon(5px 0,calc(100% - 5px) 0,100% 7px,100% 100%,0 100%,0 7px);--b:7px;--e:var(--etiket)}
-[data-stil=pose] :is(.btn,.kasse,.bru,.valg button,.eks,.aarb,.chip,.seg button,.scan,#toast,.nv button,.balg button,.lkb button,.notp,.kvalgt,.afs summary){border:0 solid transparent;border-top-width:var(--b);border-radius:0;clip-path:var(--fold);box-shadow:none;background:linear-gradient(#0000001f,#0000001f) 0 0/100% var(--b) no-repeat border-box,var(--e) border-box}
+/* Appens udseende: knapper, kasser og menuer er rene flader uden ramme, og den orange er dæmpet, så farverne hører til på poserne */
+:root[data-stil=pose]{--hav:#d9904f;--etiket:light-dark(#fbfbf7,#2c322f);--e:var(--etiket)}
+[data-stil=pose] :is(.btn,.kasse,.bru,.valg button,.eks,.aarb,.chip,.seg button,.scan,#toast,.nv button,.balg button,.lkb button,.notp,.kvalgt,.afs summary){border:0;border-radius:0;box-shadow:none;background:var(--e)}
 [data-stil=pose] :is(.btn,.chip,.valg button,.bru,.seg button,.scan,.nv button,.balg button,.lkb button,.aarb,.afs summary):focus-visible{outline-offset:-4px}
 /* knapper */
 [data-stil=pose] .btn{min-height:56px;font:700 18px Familjen,sans-serif;letter-spacing:-.01em;--e:var(--skov)}
@@ -8,7 +8,7 @@
 [data-stil=pose] .btn.lille{min-height:50px;font-size:16px}[data-stil=pose] .btn:active{transform:translateY(1px)}
 [data-stil=pose] .kv .btn.o{--e:#fbfbf7;color:#17241d}
 /* kasser og valg. Det valgte er grønt */
-[data-stil=pose] .aarb{--e:#17402f}[data-stil=pose] .kv{border-top:7px solid #0e2b1f}
+[data-stil=pose] .aarb{--e:#17402f}
 [data-stil=pose] .nv button{--e:#24523e}[data-stil=pose] .nv button[aria-pressed=true]{--e:#0e2b1f}
 [data-stil=pose] :is(.bru,.valg button)[aria-pressed=true]{--e:light-dark(#d6e3d8,#1f3b2e)}
 [data-stil=pose] :is(.chip,.balg button){min-height:48px;font-weight:650}
