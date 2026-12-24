@@ -94,6 +94,7 @@ input[type=checkbox]{width:24px;height:24px;accent-color:#17402f}
 .guide h2{font-size:38px}.maal{font-size:62px;color:var(--hav)}
 .naeste{border-top:1.5px solid #ffffff66;padding-top:12px;margin-top:auto}
 video{width:100%;aspect-ratio:1;object-fit:cover;background:#0e2b1f;display:block}
+.sigte{position:relative}.sigte::after{content:"";position:absolute;inset:22%;pointer-events:none;--h:linear-gradient(#fff,#fff);background:var(--h) 0 0/34px 4px,var(--h) 0 0/4px 34px,var(--h) 100% 0/34px 4px,var(--h) 100% 0/4px 34px,var(--h) 0 100%/34px 4px,var(--h) 0 100%/4px 34px,var(--h) 100% 100%/34px 4px,var(--h) 100% 100%/4px 34px;background-repeat:no-repeat}
 #toast{position:fixed;inset:auto 16px calc(env(safe-area-inset-bottom) + 82px);z-index:40;max-width:588px;margin:auto;background:var(--ink);color:var(--bg);padding:12px 16px;display:none;justify-content:space-between;gap:16px;align-items:center;border-radius:4px;font-weight:600}
 #toast.on{display:flex}#toast button{color:inherit;text-decoration:underline;min-height:36px}
 .qr{background:#fff;padding:18px;max-width:280px;margin:auto}.qr svg{display:block;width:100%;height:auto}
