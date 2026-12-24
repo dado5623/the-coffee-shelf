@@ -22,10 +22,12 @@ const navn=(n,s)=>{n=n.replace(/[\p{Extended_Pictographic}\uFE0F]/gu,'').replace
 function noter(kort){const m=kort.match(/(?:noter|nuancer|smag)\s+af\s+([^.]+)/i);if(!m)return'';const L=m[1].split(/\s*,\s*|\s+(?:og|samt)\s+/i).map(x=>x.replace(/^(?:og|samt|en|et|af|med|noter af|milde?|søde?|friske?|tydelige?|klare?)\s+/gi,'').replace(/^(?:et )?(?:let )?(?:strejf|hint) af\s+/i,'').trim()).filter(x=>x&&x.length<=28);const s=L.join(', ');return s&&s[0].toUpperCase()+s.slice(1)}
 function fakta(n,kort,lang){const alt=kort+' '+lang,o={origin:LANDE.find(l=>n.toLowerCase().startsWith(l.toLowerCase()))||'',process:'',variety:SORTER.find(v=>n.toLowerCase().includes(v.toLowerCase()))||'',notes:noter(kort),oeko:/økologisk/i.test(n+' '+kort)};
  const P=[['Natural',/\bnatural\b|\bnaturel\b/i],['Honey',/\bhoney\b/i],['Vasket',/\bvasket\b|\bwashed\b/i],['Anaerob',/\banaerob/i]].filter(p=>p[1].test(n)||p[1].test(alt));if(P.length===1)o.process=P[0][0];return o}
+// Hjemmesiden skriver nogle gange PHP-advarsler før selve listen
+const json=t=>{const i=t.search(/\[\s*(?:\{\s*"|\]\s*$)/);if(i<0)throw Error('Svaret er ikke en liste: '+t.slice(0,120));return JSON.parse(t.slice(i))};
 let gl={kaffer:[]};try{gl=JSON.parse(readFileSync(FIL,'utf8'))}catch{}
 const M=new Map((gl.kaffer||[]).map(k=>[k.slug,k])),raekke=[];let sider=1,nye=0;
 for(let s=1;s<=sider&&s<=30;s++){const r=await hent(`${API}?per_page=50&page=${s}&_fields=name,slug,permalink,prices,is_in_stock,categories,short_description,description`);sider=+r.headers.get('x-wp-totalpages')||1;
- for(const v of await r.json()){const til=(v.categories||[]).map(c=>TIL[c.slug]).find(Boolean),slug=decodeURIComponent(String(v.slug||'')).replace(/[^\w-]/g,'').toLowerCase();if(!til||!slug||spring(slug,tekst(v.name)))continue;
+ for(const v of json(await r.text())){const til=(v.categories||[]).map(c=>TIL[c.slug]).find(Boolean),slug=decodeURIComponent(String(v.slug||'')).replace(/[^\w-]/g,'').toLowerCase();if(!til||!slug||spring(slug,tekst(v.name)))continue;
   const kort=tekst(v.short_description),lang=tekst(v.description),n=navn(tekst(v.name),slug),g=M.get(slug),mrk=createHash('sha1').update(kort).digest('hex').slice(0,10),e=10**(v.prices?.currency_minor_unit??2),pr=v.prices?.price_range,kr=x=>x&&+x?Math.round(+x/e):null,url=String(v.permalink||'');
   // Julekaffen genbruger måske den samme adresse næste år. Er teksten skrevet om, læses kaffen forfra. Er kun lidt ændret, står de samme noter der stadig
   const nyTekst=g?.mrk&&g.mrk!==mrk&&noter(kort)&&g.raa!==noter(kort),f=!g||nyTekst?fakta(n,kort,lang):{};if(!g)nye++;
