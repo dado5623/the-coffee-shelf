@@ -910,7 +910,7 @@ document.addEventListener('scroll',e=>{const b=e.target;if(!b.classList?.contain
 document.addEventListener('input',e=>{if(e.target.id==='ls')saetRing(tilKlik(e.target.value,kv(val('lq'))))});
 const flet=(t,f)=>String(t).replace(/\{([\d.]+)\}/g,(_,x)=>dk(x*f,x*f<10?1:0));
 // Hæves ved hver udgivelse. Tallet efter punktummet er det samme som i sw.js
-const VERSION='1.57',UDGIVET='2026-12-24';
+const VERSION='1.58',UDGIVET='2026-12-24';
 const paaClaude=/claude/.test(location.hostname)||!!window.claude;
 const qr=t=>{const q=qrcode(0,'L');q.addData(t,'Byte');q.make();return q.createSvgTag({cellSize:4,margin:0,scalable:true})};
 const delInfo=r=>{const k=kaffe(r.kid)||(r.boenne&&{...r.boenne});return[k?[k.name,k.roaster||'',k.origin||'',k.process||'',k.variety||'',k.notes||'',k.no||0,/^https:\/\//.test(k.url||'')?k.url:'']:0,[r.ude??-1,r.stj||r.stjDelt||0,r.kvt||'',tmp[r.id]&&r.delt?r.delt:D.navn||'']]};
@@ -1083,8 +1083,10 @@ const H={
  bak:async()=>{if(DEMO)return;await hentFotos();D.bakdato=iso();D.baknr=(D.aendret||0)+1;delete D.baksoevn;gem();tegn();const t=JSON.stringify(D),n=`coffee-shelf-backup-${iso()}.json`;if(paaClaude)return aabn('baktxt',{ud:1});await gemFil(t,n,'application/json')},
  bakkop:()=>kopi(val('bt')),hent:()=>aabn('baktxt'),
  opdater:async(v,e)=>{const m=t=>{const x=$('#vstat');if(x)x.textContent=t};if(e.dataset.klar)return location.reload();e.disabled=true;m('Søger…');
-  try{const h=u=>fetch(u,{cache:'reload'}).then(r=>{if(!r.ok)throw 0;return r}),ny=(await(await h('app.js')).text()).match(/VERSION='([\d.]+)'/)?.[1];if(!ny)throw 0;
-   if(ny===VERSION)m('Du har den nyeste version.');else{await Promise.all(['./',...[...document.querySelectorAll('script[src],link[rel=stylesheet]')].map(x=>x.src||x.href)].map(h));m(`Version ${ny} er klar.`);e.textContent='Opdatér nu';e.dataset.klar=1}}catch(x){m('Kunne ikke søge. Er du på nettet?')}e.disabled=false},
+  // Et kald, der aldrig svarer, må ikke låse knappen
+  const af=new AbortController,ur=setTimeout(()=>af.abort(),15e3);
+  try{const h=u=>fetch(u,{cache:'reload',signal:af.signal}).then(r=>{if(!r.ok)throw 0;return r.blob()}),ny=(await(await h('app.js')).text()).match(/VERSION='([\d.]+)'/)?.[1];if(!ny)throw 0;
+   if(ny===VERSION)m('Du har den nyeste version.');else{await Promise.all(['./',...[...document.querySelectorAll('script[src],link[rel=stylesheet]')].map(x=>x.src||x.href)].map(h));m(`Version ${ny} er klar.`);e.textContent='Opdatér nu';e.dataset.klar=1}}catch(x){m(af.signal.aborted?'Det tager for lang tid. Luk appen helt, og åbn den igen, så henter den selv den nyeste version. Dine kaffer og bryg bliver, hvor de er.':'Kunne ikke søge. Er du på nettet?')}clearTimeout(ur);e.disabled=false},
  'beh+':()=>{D.beholdere.push({n:'Ny beholder',t:'boks'});gem();tegn()},behx:v=>{const b=D.beholdere[v];if(aktive().some(p=>p.i===b.n))return toast(`Der ligger kaffe i ${b.n}`);if(D.beholdere.length<2)return toast('Der skal være mindst én beholder');medFortryd('Beholderen er fjernet',()=>D.beholdere.splice(v,1));tegn()},
  greb:()=>{},skift:v=>{skiftBruger(v);lag=[];fane='hylde';tegn();scrollTo(0,0);toast(D.bruger==='gaest'?'Nu brygger en gæst':`Nu brygger ${fornavn(mig())}`)},nybruger:()=>{top().nyb=1;tegn();$('#bn')?.focus()},brx:v=>{const b=brug(v);if(D.bruger===v)skiftBruger(ejer().id);medFortryd(`${b.n} og ${ejes(b)} bryg er fjernet`,()=>{D.brugere=D.brugere.filter(x=>x.id!==v);delete D.pers[v]});tegn()},'sted+':()=>{D.steder.push({n:navnFri('Ny plads')});gem();tegn()},stedx:v=>{const s=D.steder[v];if(aktive().some(p=>p.sted===s.n))return toast(`Flyt kaffen fra ${s.n} først`);if(D.steder.length<2)return toast('Der skal være mindst én plads');medFortryd('Pladsen er fjernet',()=>D.steder.splice(v,1));tegn()},
  'met+':()=>{D.metoder.push({id:'m'+nyId(),n:'Ny metode',egen:1});gem();tegn()}
