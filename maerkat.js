@@ -18,5 +18,6 @@ function find(tekst,K){const T=ord(tekst).filter(x=>/\D/.test(x)),har=x=>T.some(
  const df={};for(const k of K)for(const w of new Set(ord(k.name+' '+k.origin+' '+k.process+' '+k.notes)))df[w]=(df[w]||0)+1;
  return K.map(k=>{let s=0,m=0;for(const[f,v]of felter(k))for(const w of ord(f||'')){if(!/\D/.test(w))continue;const q=v*(fyld.test(w)?.25:1)*(1+Math.log(K.length/(df[w]||1)))/(1+Math.log(K.length));m+=q;if(har(w))s+=q}
   let p=m?s/m*Math.min(1,s/2.2):0;if(k.no&&nr.includes(k.no))p=Math.min(1,p+.45);
+  if(p>.22&&k.rm?.test(tekst))p=Math.min(1,p+.15);// Risteriets navn står på etiketten
   if(k.mrk?.length>3){const f=k.mrk.filter(har).length/k.mrk.length;p=Math.max(p,f*1.05)}return{k,p}}).filter(x=>x.p>.22).sort((a,b)=>b.p-a.p)}
 return{laes,find,ord:t=>ord(t).filter(x=>/\D/.test(x)&&x.length>3).slice(0,50)}})();

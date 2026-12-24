@@ -1,0 +1,25 @@
+# Læser Ideal Kaffes butik én gang i døgnet og opdaterer idealkaffe.json.
+# Kaffer, der er udsolgt eller taget af hjemmesiden, bliver liggende i filen.
+name: Hent Ideal Kaffe
+on:
+  schedule:
+    - cron: '41 4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: idealkaffe
+jobs:
+  hent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node idealkaffe.mjs
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add idealkaffe.json
+          git diff --cached --quiet || (git commit -m "Opdaterer kaffer fra Ideal Kaffe" && git pull --rebase && git push)

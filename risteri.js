@@ -6,7 +6,7 @@ const sek=v=>{const[a,b]=String(v).split(/[:.]/).map(Number);return a*60+(b||0)}
 function laes(t){
  t=String(t).replace(/\u00a0/g,' ');
  const g=r=>t.match(r)?.[1]?.trim()||'',L=t.split(/\n+/).map(x=>x.trim()).filter(Boolean),felt=n=>g(new RegExp('(?:^|\\n)\\s*'+n+':\\s*\\n?\\s*([^\\n]+)','i'));
- const o={origin:felt('Oprindelse'),process:felt('Proces').replace(/^washed$/i,'Vasket'),variety:felt('Sort'),notes:felt('Kaffenoter').replace(/\s+-\s+/g,', '),roaster:/berry\s*&?\s*bean/i.test(t)?'Berry & Bean':felt('Brand'),no:+g(/NO\s*°\s*:?\s*(\d+)/i)||undefined};
+ const o={origin:felt('Oprindelse'),process:felt('Proces').replace(/^washed$/i,'Vasket'),variety:felt('Sort'),notes:felt('Kaffenoter').replace(/\s+-\s+/g,', '),roaster:/berry\s*&?\s*bean/i.test(t)?'Berry & Bean':/ideal\s*kaffe/i.test(t)?'Ideal Kaffe':felt('Brand'),no:+g(/NO\s*°\s*:?\s*(\d+)/i)||undefined};
  const i=L.findIndex(x=>/^Model\/Varenr/i.test(x));if(i>0)o.name=navn(L[i-1],o.origin);
  const rec={};
  // Hver linje for sig, så espresso- og filtertal ikke blandes
