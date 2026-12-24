@@ -47,7 +47,7 @@
 /* bryg */
 .dinet{margin-top:10px}.dine{display:grid;gap:6px;margin-top:8px;-webkit-user-select:none;user-select:none}.dine button{display:flex;align-items:center;min-height:54px;overflow:hidden;color:#fff}.dine svg.mi{border-radius:0;flex:none}
 .dine .g{display:grid;gap:1px;padding:4px 8px 4px 12px;line-height:1.2}.dine .g b{font:700 18px/1.1 Familjen}.dine span span,.dine .ds span{font-size:13px;opacity:.88}.ds{display:grid;flex:none;gap:1px;padding-right:14px;text-align:right}.ds b{font-size:20px;line-height:1.1}
-.metg.fire{grid-template-columns:repeat(4,1fr);gap:14px 8px}.metg.fire button{font-size:12.5px}.metg.fire span{margin-inline:-4px;padding-inline:0}@media(max-width:374px){.metg.fire{grid-template-columns:repeat(3,1fr)}}
+.metg.f4{grid-template-columns:repeat(4,1fr);gap:14px 8px}.metg.f4 button{font-size:12.5px}.metg.f4 span{margin-inline:-4px;padding-inline:0}@media(max-width:374px){.metg.f4{grid-template-columns:repeat(3,1fr)}}
 .soeg{width:100%;min-height:50px;padding:0 12px;background:var(--etiket);border-bottom:1.5px solid var(--ink);color:var(--dim)}
 /* opskrift */
 .opt{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 10px;margin-top:14px;font:700 24px Familjen;white-space:nowrap}.opt span{margin-left:5px;font:400 15px Schibsted;color:var(--dim)}
