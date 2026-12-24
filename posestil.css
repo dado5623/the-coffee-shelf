@@ -73,3 +73,4 @@ details.fold{border-top:1px solid var(--line)}.fold>summary{display:flex;align-i
 
 .dine .g{min-width:0;flex:1}.dine .g span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media(max-width:374px){.opt{gap:4px 8px}.opt div{font-size:18px}.opt span{font-size:12px}}
+#omr .lnk{flex:none}@media(max-width:374px){#omr h2{font-size:21px}}
