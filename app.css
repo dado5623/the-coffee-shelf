@@ -12,7 +12,7 @@ h1{font-size:40px}h2{font-size:25px}h3{font-size:19px;letter-spacing:-.01em}p{ma
 button,input,select,textarea{font:inherit;color:inherit}
 button{background:none;border:0;padding:0;cursor:pointer;text-align:inherit}
 :focus-visible{outline:3px solid var(--hav);outline-offset:2px}
-main{max-width:620px;margin:auto;padding:calc(env(safe-area-inset-top) + 20px) 0 calc(env(safe-area-inset-bottom) + 108px)}
+main{max-width:620px;margin:auto;padding:calc(env(safe-area-inset-top) + 32px) 0 calc(env(safe-area-inset-bottom) + 108px)}
 .p{padding-inline:20px}.row{display:flex;gap:12px;align-items:center}.sp{justify-content:space-between}.wrap{flex-wrap:wrap}.g{flex:1}
 .stack{display:grid;gap:12px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 20px;font-weight:650;background:var(--skov);color:var(--paa);border-radius:4px}
@@ -141,7 +141,7 @@ svg.mi{flex:none;display:block;border-radius:3px}
 .vid a{color:inherit;text-decoration:none;min-width:0}.vid .ic{margin:-6px -8px 0 0}.vbx{position:relative}
 .vvalg{position:absolute;inset:0;display:grid;grid-auto-rows:1fr;gap:1px}.vvalg button{color:#fff;font-weight:600;font-size:15.5px;text-align:center;background:#17402f}.vvalg .sw-set{background:#2c5f7c}.vvalg .sw-nej{background:#6d2440}
 .vvalg{background:#fff}
-.demo{position:sticky;top:0;z-index:4;display:flex;justify-content:space-between;align-items:center;gap:12px;margin:calc(-1*(env(safe-area-inset-top) + 20px)) 0 20px;padding:calc(env(safe-area-inset-top) + 6px) 20px 6px;background:var(--hav);color:#17241d}.demo button{min-height:44px;font-weight:700;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.demo{position:sticky;top:0;z-index:4;display:flex;justify-content:space-between;align-items:center;gap:12px;margin:calc(-1*(env(safe-area-inset-top) + 32px)) 0 20px;padding:calc(env(safe-area-inset-top) + 6px) 20px 6px;background:var(--hav);color:#17241d}.demo button{min-height:44px;font-weight:700;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
 .ava{display:inline-grid;place-items:center;flex:none;color:#fff;font-family:Familjen,sans-serif;font-weight:700;letter-spacing:.01em;border-radius:50%}.ava .i{width:58%;height:58%}
 .bru{display:flex;align-items:center;gap:14px;min-height:68px;padding:10px 14px;background:var(--top);border-radius:4px;text-align:left}.bru[aria-pressed=true]{box-shadow:inset 0 0 0 2.5px var(--skov)}
 .trinv{display:flex;align-items:center;gap:6px}.trinv button{width:48px;height:48px;font-size:24px;font-weight:600;text-align:center;border:1.5px solid currentColor;border-radius:4px}.trinv b{min-width:36px;text-align:center;font-size:22px}
