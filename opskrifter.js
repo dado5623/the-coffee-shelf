@@ -15,7 +15,8 @@ const METODER=[
  {id:'french',n:'Stempel'},
  {id:'switch',n:'Hario Switch'},
  {id:'clever',n:'Clever Dripper'},
- {id:'cold',n:'Kold kaffe'}];
+ {id:'cold',n:'Kold kaffe'},
+ {id:'instant',n:'Instant'}];
 const HG='https://www.homegrounds.co/coffee-brew-timer/',HC='https://honestcoffeeguide.com/brew-recipes/',WAC='https://worldaeropresschampionship.com/pages/recipes',CB='https://coffeebros.com/blogs/coffee/most-popular-espresso-shot-ratios-or-recipes',FL='https://www.flairespresso.com/advanced',DJ='https://djjondent.blogspot.com/2024/07/v60-recipe.html',BB='https://www.berrybean.dk/02-2700-manedens-honey-aquiares-red-honey-costa-rica';
 const OPSKRIFTER=[
 // ---------- V60
