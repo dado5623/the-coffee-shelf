@@ -76,3 +76,5 @@ details.fold{border-top:1px solid var(--line)}.fold>summary{display:flex;align-i
 .dine .g{min-width:0;flex:1}.dine .g span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media(max-width:374px){.opt{gap:4px 8px}.opt div{font-size:18px}.opt span{font-size:12px}}
 #omr .lnk{flex:none}@media(max-width:374px){#omr h2{font-size:21px}}
+.klf{flex:0 0 auto;display:flex;align-items:center;gap:5px;padding-right:12px;background:var(--etiket);color:var(--dim);font-size:15px}.step .klf input{width:3.1ch;height:62px;padding:0;border:0;background:none;text-align:right;font:700 22px Familjen;color:var(--ink)}
+.klt{font-size:16px;font-weight:650;margin-bottom:8px}
