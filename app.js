@@ -342,8 +342,7 @@ return yy&&aar().includes(yy)?`<div class="p" style="margin-top:18px"><button cl
 function kopValg(){const A=aktive(),U=A.filter(p=>!frys(p));return[...new Set((U.length?U:A).map(p=>p.kid))].filter(kaffe).flatMap(id=>{const L=pladser(id);return L.map(n=>({id,n,t:sidstFra(id,n),fl:L.length>1}))}).sort((a,b)=>b.t-a.t)}
 const kopGram=(kid,m)=>{const L=[...D.log].filter(l=>l.m===m&&l.c).sort((a,b)=>b.ts-a.ts),v=kid&&kaffe(kid)?.vane;return(L.find(l=>l.kid===kid)||(v?.m===m?v:null)||L[0]||{c:m==='esp'?18:m==='drip'?30:15}).c};
 function kopStart(){const V=kopValg(),l=D.log.filter(l=>!erInst(l)).sort((a,b)=>b.ts-a.ts)[0],x=V.find(x=>x.id===l?.kid&&x.n===l.fra)||V.find(x=>x.id===l?.kid)||V[0],kid=x?.id||'',m=l?.m||(kid&&erEsp(kaffe(kid))?'esp':'v60');return{kid,n:x?.n,m,c:kopGram(kid,m),d:0}}
-function hurtig(A){const x=A.length||D.log.length?kopStart():null,k=x&&kaffe(x.kid),l=k&&logs(k.id).find(l=>l.m===x.m&&l.set);
- return(x?`<div class="igen p"><button data-a="logkop">${mik(x.m,58)}<span class="g"><b>${esc(k?.name||'Ny kop')}</b><span>${esc(met(x.m).n)}, ${dk(x.c)} g${l?', '+esc(l.set):''}</span></span><span class="gaa">Log en kop</span></button></div>`:'')}
+const hurtig=A=>A.length||D.log.length?'<div class="igen p"><button class="btn h w" data-a="logkop">Log en kop kaffe</button></div>':'';
 function snartTom(){const L=lavt();return(L.length?`<section class="p" style="margin-top:20px"><div class="kasse stack" style="gap:12px">${L.map(x=>`<button data-a="kaffe" data-v="${x.k.id}"><b>${esc(x.k.name)} er snart tom</b><br>Cirka ${dk(x.g,0)} g, ${x.kop<1?'ikke helt nok til en kop':x.kop===1?'nok til en kop':`nok til ${x.kop} kopper`}. ${x.f?`Du har ${dk(x.f,0)} g i fryseren.`:'Det er det sidste, du har.'}</button>`).join('')}</div></section>`:'')}
 // Hylderne, som de står på Oversigt: ældste først på hver hylde. Den med flest poser bestemmer bredden (N) på dem alle
 function hylder(A=aktive()){const old=p=>{const a=alder(p);return a?-a.ude:1},st=[...D.steder];for(const p of A)if(!p.tur&&!st.some(s=>s.n===p.sted))st.push({n:p.sted||'Uden sted'});
@@ -352,7 +351,7 @@ function hylder(A=aktive()){const old=p=>{const a=alder(p);return a?-a.ude:1},st
  return{st,N:Math.max(2,...st.map(x=>x.P.length))}}
 // Sedlen på hyldens kant: dage siden ristning uden tid på frost, og det seneste kværntal
 function seddel(p,s,L){const k=kaffe(p.kid),a=alder(p),b=logs(p.kid),l=b.find(l=>l.set),snart=!s.f&&L.has(p.kid),nu=!s.f&&a&&a.ude>=D.graense,v=a&&!s.f?hvilT(k)-a.ude:0;
- return`<div class="seddel${nu||snart?' nu':''}"><b>${nu?`Brug nu, dag ${a.ude}`:snart?`Snart tom${a?', dag '+a.ude:''}`:!a?'Uden ristedato':s.f?`Frosset dag ${a.ude}`:v>0?`Klar om ${v} ${v===1?'dag':'dage'}`:`Dag ${a.ude}`}</b><span>${l?`${esc(kv(l.kv).n)} ${esc(l.set)}`:b.length?'Brygget '+sidenTxt(b[0].dato):'Ikke brygget endnu'}</span></div>`}
+ return`<div class="seddel${nu||snart?' nu':''}"><div><b>${nu?`Brug nu, dag ${a.ude}`:snart?'Snart tom':!a?'Uden ristedato':s.f?`Frosset dag ${a.ude}`:v>0?`Klar om ${v} ${v===1?'dag':'dage'}`:`Dag ${a.ude}`}</b><span>${l?`${esc(kv(l.kv).n)} ${esc(l.set)}`:b.length?'Brygget '+sidenTxt(b[0].dato):'Ikke brygget'}</span></div></div>`}
 function visHylde(){const LV=new Set(lavt().map(x=>x.k.id)),A=aktive(),g=A.reduce((s,p)=>s+rest(p),0),{st,N}=hylder(A),foerst=st.findIndex(x=>x.P.length);
  return`<header class="p row sp"><h1 style="white-space:nowrap;font-size:min(40px,9.8vw)">The Coffee Shelf</h1><button class="ic" data-a="ind" aria-label="${navngivet()?esc(mig().n)+'. ':''}Skift bruger og indstillinger">${avatar(mig(),40)}</button></header>
  <p class="p dim">${A.length?`${dk(g/1000,2)} kg kaffe i ${A.length} ${A.length===1?'pose':'poser'}`:'Du har ingen bønner endnu.'}</p>${A.length?'':`<div class="p stack" style="margin-top:18px"><button class="btn h w" data-a="scan">Tilføj din første kaffe</button><button class="btn o w" data-a="tab" data-v="bryg">Bryg uden at tilføje noget</button></div>`}
@@ -968,7 +967,7 @@ document.addEventListener('scroll',e=>{const b=e.target;if(!b.classList?.contain
 document.addEventListener('input',e=>{if(e.target.id==='ls')saetRing(tilKlik(e.target.value,kv(val('lq'))))});
 const flet=(t,f)=>String(t).replace(/\{([\d.]+)\}/g,(_,x)=>dk(x*f,x*f<10?1:0));
 // Hæves ved hver udgivelse. Tallet efter punktummet er det samme som i sw.js
-const VERSION='1.63',UDGIVET='2026-12-24';
+const VERSION='1.64',UDGIVET='2026-12-24';
 const paaClaude=/claude/.test(location.hostname)||!!window.claude;
 const qr=t=>{const q=qrcode(0,'L');q.addData(t,'Byte');q.make();return q.createSvgTag({cellSize:4,margin:0,scalable:true})};
 const delInfo=r=>{const k=kaffe(r.kid)||(r.boenne&&{...r.boenne});return[k?[k.name,k.roaster||'',k.origin||'',k.process||'',k.variety||'',k.notes||'',k.no||0,/^https:\/\//.test(k.url||'')?k.url:'']:0,[r.ude??-1,r.stj||r.stjDelt||0,r.kvt||'',tmp[r.id]&&r.delt?r.delt:D.navn||'']]};
