@@ -220,8 +220,12 @@ const KVREGN=(()=>{
  const passer=s=>Object.entries(R).filter(([m])=>m!=='tyrk').map(([m,x])=>[m,Math.abs(x-s)]).sort((a,b)=>a[1]-b[1]).filter(([,d],i)=>i<3&&d<.22).map(x=>x[0]);
  // Anbefaling til en metode i appen. Metoder uden egne tal låner fra den, de ligner mest
  const SOM={neo:'v60',zuppa:'aero',flair:'esp',switch:'clever'};
- function anbefal(g,m){const s=R[SOM[m]||m],k=K[rod(g)];if(s==null||s<k.fra-.2||s>k.til+.6)return null;const[lo,v,hi]=[s-USIK,s,s+USIK].map(x=>rund(fraSkala(g,x),g));return{v,lo,hi}}
+ function anbefal(g,m,s0){const s=s0??R[SOM[m]||m],k=K[rod(g)];if(s==null||s<k.fra-.2||s>k.til+.6)return null;const[lo,v,hi]=[s-USIK,s,s+USIK].map(x=>rund(fraSkala(g,x),g));return{v,lo,hi}}
  return{R,K,anbefal,omregn,tilSkala,fraSkala,passer,rund,med,midt}})();
+// Opskriftens maling som en plads på den fælles skala, så en grov 4:6 og en fin V60 ikke får det samme tal. Pladserne er et skøn,
+// holdt op mod tal fra bestemte opskrifter i KVOPS. Til espresso og mokkakande er ordene ment i forhold til det normale for metoden
+const MALSK=[[/^Finere end filter/,.8],[/^Finere end til varm/,.85],[/^Fin-middel/,.8],[/^Middelfin/,.95],[/^Middelgrov/,1.45],[/^Middel/,1.15],[/^Grov(,|$)/,1.6],[/^Fin(,|$)/,.55]],MALESP=[[/^Finere/,-.06],[/^Grovere, mod filter/,.45],[/^Grovere/,.15],[/^Lidt grovere/,.07],[/^Grov/,.3]];
+const opsSkala=(m,mal)=>{const f=L=>L.find(x=>x[0].test(mal||''))?.[1],R=KVREGN.R;if(m==='esp'||m==='flair'){const x=f(MALESP);return x==null?null:R.esp+x}if(m==='moka')return/^(Middel(,|$)|Lidt grovere)/.test(mal||'')?R.moka+.1:null;if(m==='cold'&&/^Grov/.test(mal||''))return 2;return f(MALSK)??null};
 // Finder brugerens egen kværn i databasen ud fra mærke og model. Et præcist match vinder, dernæst den længste model, så Encore ESP ikke bliver til Encore
 const kvFind=q=>{const r=x=>String(x||'').toLowerCase().replace(/ö/g,'o').replace(/[^a-z0-9]/g,''),m=r(q.mk),n=r(q.n);if(n.length<2)return null;
  const L=Object.entries(KVDB).filter(([,k])=>!m||r(k.mk)===m).flatMap(([id,k])=>(k.a||[r(k.n)]).map(a=>[id,a])).filter(([,a])=>n.includes(a)||(a.startsWith(n)&&n.length>3));const v=a=>a===n?99:n.includes(a)?a.length:-a.length;return L.sort((a,b)=>v(b[1])-v(a[1]))[0]?.[0]||null};
