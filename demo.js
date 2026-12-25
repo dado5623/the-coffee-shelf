@@ -33,7 +33,7 @@ function data(d,forDage,nu=Date.now()){
  b('huila',14,'esp','0.4.1',21,18,36,2,'sur',{...E,bal:{sur:2}});
  b('huila',13,'esp','0.3.8',26,18,36,4,'god',{...E,bal:{sur:1,soed:2},noter:['Appelsin']});
  b('huila',10,'esp','0.3.7',29,18,36,4.5,'god',{...E,bal:{ok:1,soed:3,krop:2},noter:['Karamel','Appelsin'],top:1});
- for(const[n,s]of[[8,4],[7,4.5],[5,4],[3,4.5],[0,4.5]])b('huila',n,'esp','0.3.7',28+n%3,18,36,s,'god',{...E,bal:{ok:1,soed:2,krop:2},noter:['Karamel']});
+ for(const[n,s]of[[8,4],[7,4.5],[5,4],[3,4.5],[0,4.5]])b('huila',n,'esp','0.3.7',28+n%3,18,36,s,'god',{...E,bal:{ok:1,soed:2,krop:2},noter:['Karamel'],...(n%7?{drik:n===5?'Flat white':'Cappuccino',maelk:1,mslags:n===5?'Havremælk':'Sødmælk'}:{drik:'Ren espresso',maelk:0})});
  for(const[n,s]of[[37,3.5],[33,4],[26,4],[12,3.5]])b('antigua',n,'aero','0.5.5',178,11,200,s,'god',{...A,bal:{ok:1,krop:2},noter:['Mørk chokolade']});
  b('antigua',30,'french','0.9.4',540,30,500,3.5,'god',{ops:'p1',t:98,bal:{ok:1,krop:3},noter:['Hasselnød']});
  // Kaffer fra tidligere på året, så dagbog, statistik og smag har noget at vise
@@ -47,10 +47,11 @@ function data(d,forDage,nu=Date.now()){
 
 // Rundvisningen. vis er de sider, der skal ligge åbne, og peg er det, der bliver rullet frem
 const trin=n=>[
- {fane:'hylde',peg:'.hylde',t:'Alle dine bønner på én hylde',p:'Hver pose står, hvor den ligger derhjemme. Sedlen viser, hvor gammel kaffen er, og hvornår du sidst bryggede den.'},
+ {fane:'hylde',peg:'.hylde',t:'Alle dine bønner på én hylde',p:'Hver pose står, hvor den ligger derhjemme. Sedlen viser, hvor gammel kaffen er, og hvornår du sidst bryggede den. Længere nede kan du skifte til en liste.'},
  {fane:'hylde',vis:[{k:'kaffe',id:'guji',vis:'p1'}],peg:'.bk',t:'Sådan kan du bedst lide den',p:'Appen husker kværnindstilling, gram, vand og tid fra dit bedste bryg af hver kaffe. Så kan du lave den samme kop igen.'},
  {fane:'hylde',vis:[{k:'kaffe',id:'nyeri',vis:'p2'}],peg:'.bk .nv',t:'Ikke helt i skabet?',p:'Den her blev for sur. Så foreslår appen, hvad du kan ændre næste gang, én ting ad gangen.'},
  {fane:'bryg',vis:[{k:'ops',id:'v2'}],t:'Bryg trin for trin',p:`Vælg mellem ${n} opskrifter. Skru på gram kaffe, så regnes vandet om, og uret siger til ved hvert hæld.`},
+ {fane:'bryg',gor:'logkop',t:'Log koppen med få tryk',p:'Giv stjerner, og sig, hvad du ville ændre. Kværn og gram er udfyldt fra sidst, og på espresso kan du vælge drik og mælk.'},
  {fane:'bryg',vis:[{k:'laer'}],t:'Prøv en ny metode',p:'Se, hvad hver bryggemetode smager som, og hvor svær den er. Tryk på en, så får du det vigtigste i teknikken og de typiske fejl.'},
  {fane:'bryg',vis:[{k:'kompas'}],t:'Lær at smage dig frem',p:'Find det ord, der passer til koppen. Coffee Compass viser, om du skal kværne finere, bruge mere kaffe eller noget tredje.'},
  {fane:'dagbog',db:'smag',t:'Se, hvad du er til',p:'Når du giver dine kopper stjerner, finder appen mønsteret i smag og brygning og peger på nye bønner, du måske vil kunne lide.'},

@@ -826,7 +826,7 @@ function slutDemo(){if(!DEMO)return;TUR=-1;HER=RHER;nulstil();D=DEMO;DEMO=null;i
 // Rundvisningen går gennem de rigtige sider. Kortet ligger nederst, og man kan trykke på alt imens
 const turTrin=()=>Demo.trin(OPSKRIFTER.length);
 function turGaa(i){const T=turTrin();if(i>=T.length){TUR=-1;fane='hylde';lag=[];DB={v:'kopper',md:0,ude:0};return aabn('demoende')}
- const x=T[TUR=Math.max(0,i)];fane=x.fane;brygSeg='ops';if(x.db)DB={v:x.db,md:0,ude:x.ude||0};lag=(x.vis||[]).map(v=>({...v}));$('#over').innerHTML='';tegn();scrollTo(0,0);
+ const x=T[TUR=Math.max(0,i)];fane=x.fane;brygSeg='ops';if(x.db)DB={v:x.db,md:0,ude:x.ude||0};lag=(x.vis||[]).map(v=>({...v}));$('#over').innerHTML='';tegn();if(x.gor)H[x.gor]();scrollTo(0,0);
  const e=x.peg&&$((lag.length?'#over ':'#view ')+x.peg),L=e?.closest('.lag')||document.scrollingElement;if(e)L.scrollTop+=e.getBoundingClientRect().top-Math.max(64,($('#tur').getBoundingClientRect().top-e.offsetHeight)/2)}
 function turVis(){let e=$('#tur');const paa=!!DEMO&&TUR>=0&&!G;document.body.classList.toggle('paatur',paa);if(!paa)return e?.remove();
  if(!e){e=document.createElement('section');e.id='tur';e.setAttribute('aria-label','Rundvisning');document.body.append(e)}if(e.dataset.i===''+TUR)return;e.dataset.i=TUR;const T=turTrin(),x=T[TUR];
@@ -1168,7 +1168,7 @@ document.addEventListener('input',e=>{if(e.target.id==='lkl'){const x=e.target.v
 document.addEventListener('focusin',e=>{if(!/^(ls|lkl)$/.test(e.target.id)||!$('#hjul')?.hidden)return;top().hjul=1;$('#hjul').hidden=false;$('#hjh')?.remove();ringKlar()});
 const flet=(t,f)=>String(t).replace(/\{([\d.]+)\}/g,(_,x)=>dk(x*f,x*f<10?1:0));
 // Hæves ved hver udgivelse. Tallet efter punktummet er det samme som i sw.js
-const VERSION='2.02',UDGIVET='2026-12-25';
+const VERSION='2.03',UDGIVET='2026-12-25';
 const paaClaude=/claude/.test(location.hostname)||!!window.claude;
 const qr=t=>{const q=qrcode(0,'L');q.addData(t,'Byte');q.make();return q.createSvgTag({cellSize:4,margin:0,scalable:true})};
 const delInfo=r=>{const k=kaffe(r.kid)||(r.boenne&&{...r.boenne});return[k?[k.name,k.roaster||'',k.origin||'',k.process||'',k.variety||'',k.notes||'',k.no||0,/^https:\/\//.test(k.url||'')?k.url:'']:0,[r.ude??-1,r.stj||r.stjDelt||0,r.kvt||'',tmp[r.id]&&r.delt?r.delt:D.navn||'']]};
