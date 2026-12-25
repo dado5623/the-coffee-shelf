@@ -709,7 +709,7 @@ function visProfil(){const p=profil(),A=KAT.filter(b=>(b.notes||b.process)&&!(b.
  ${A.length?`<h2 style="margin:30px 0 4px">Måske noget for dig</h2><p class="dim sm">Fra Berry & Bean og Ideal Kaffe, ud fra dine stjerner.</p></div>${A.map(({b,x})=>`<a class="ops" style="color:inherit;text-decoration:none" href="${esc(fraBB(b).url)}" target="_blank" rel="noopener"><h3>${esc(b.name)}</h3><span class="dim sm">${risNavn(b)}${b.no?' NO° '+b.no:''}, du giver ${esc(x.hvorfor.toLowerCase())} ★ ${dk(x.snit)}</span></a>`).join('')}<div class="p">`:''}</div>`}
 
 // ---------- Sådan kan man bedst lide kaffen: ét bryg for hver metode. Mærket "bedst" vinder, ellers flest stjerner og så det nyeste
-const godt=l=>!!l.top||l.smag==='god'||l.stj>=4,bPoint=l=>l.stj||(l.top?4.5:4);
+const godt=l=>!!l.top||(l.stj?l.stj>=4:l.smag==='god'),bPoint=l=>l.stj||(l.top?4.5:4);
 function bedst(kid){const M=new Map;for(const l of logs(kid))if(godt(l)&&(l.set||l.sek||l.c)){const x=M.get(l.m);if(!x||(l.top||0)>(x.top||0)||!x.top&&!l.top&&bPoint(l)>bPoint(x))M.set(l.m,l)}return[...M.values()].sort((a,b)=>bPoint(b)-bPoint(a)||b.ts-a.ts)}
 const forhold=l=>l.c&&l.w?'1:'+dk(l.w/l.c):'',tidK=s=>s>=3600?tid(s):s<60?dk(s)+' sek.':mmss(s);
 const kortBryg=l=>[!D.malet&&l.set,l.c&&(l.w?`${dk(l.c)} g til ${dk(l.w)} g`:dk(l.c)+' g'),l.t&&dk(l.t)+' °C',l.sek&&tidK(l.sek)].filter(Boolean).join(', ');
@@ -1106,7 +1106,7 @@ document.addEventListener('scroll',e=>{const b=e.target;if(!b.classList?.contain
 document.addEventListener('input',e=>{if(e.target.id==='lkl'){const x=e.target.value.replace(/\D/g,'');$('#ls').value=x?fraKlik(+x,kv(val('lq'))):'';if(x)saetRing(+x)}else if(e.target.id==='ls')saetRing(tilKlik(e.target.value,kv(val('lq'))))});
 const flet=(t,f)=>String(t).replace(/\{([\d.]+)\}/g,(_,x)=>dk(x*f,x*f<10?1:0));
 // Hæves ved hver udgivelse. Tallet efter punktummet er det samme som i sw.js
-const VERSION='1.86',UDGIVET='2026-12-25';
+const VERSION='1.87',UDGIVET='2026-12-25';
 const paaClaude=/claude/.test(location.hostname)||!!window.claude;
 const qr=t=>{const q=qrcode(0,'L');q.addData(t,'Byte');q.make();return q.createSvgTag({cellSize:4,margin:0,scalable:true})};
 const delInfo=r=>{const k=kaffe(r.kid)||(r.boenne&&{...r.boenne});return[k?[k.name,k.roaster||'',k.origin||'',k.process||'',k.variety||'',k.notes||'',k.no||0,/^https:\/\//.test(k.url||'')?k.url:'']:0,[r.ude??-1,r.stj||r.stjDelt||0,r.kvt||'',tmp[r.id]&&r.delt?r.delt:D.navn||'']]};
