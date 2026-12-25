@@ -53,8 +53,8 @@ const trin=n=>[
  {fane:'bryg',vis:[{k:'ops',id:'v2'}],t:'Bryg trin for trin',p:`Vælg mellem ${n} opskrifter. Skru på gram kaffe, så regnes vandet om, og uret siger til ved hvert hæld.`},
  {fane:'bryg',vis:[{k:'laer'}],t:'Prøv en ny metode',p:'Se, hvad hver bryggemetode smager som, og hvor svær den er. Tryk på en, så får du det vigtigste i teknikken og de typiske fejl.'},
  {fane:'bryg',vis:[{k:'kompas'}],t:'Lær at smage dig frem',p:'Find det ord, der passer til koppen. Coffee Compass viser, om du skal kværne finere, bruge mere kaffe eller noget tredje.'},
- {fane:'kaffe',vis:[{k:'smag'}],t:'Se, hvad du er til',p:'Når du giver dine kopper stjerner, finder appen mønsteret i smag og brygning og peger på nye bønner, du måske vil kunne lide.'},
- {fane:'opdag',del:'kopper',t:'Husk også kopperne ude',p:'Tjek en kop ind med sted, bønne og stjerner. Under Steder er der et kort over kaffebarer og risterier.'}];
+ {fane:'dagbog',db:'smag',t:'Se, hvad du er til',p:'Når du giver dine kopper stjerner, finder appen mønsteret i smag og brygning og peger på nye bønner, du måske vil kunne lide.'},
+ {fane:'dagbog',db:'kopper',ude:1,t:'Husk også kopperne ude',p:'Tjek en kop ind med sted, bønne og stjerner. Under Opdag er der et kort over kaffebarer og risterier.'}];
 const LOGO=(p,b)=>`<div class="dhylde" aria-hidden="true"><div class="poser">${p}</div>${b}</div>`;
 return{data,trin,
  start:(poser,link)=>`<div class="dstart">${LOGO(poser,'<div class="dbraet"></div>')}<div class="p stack" style="gap:18px"><div><h1>The Coffee Shelf</h1><p style="font-size:19px;margin-top:8px">Hold styr på dine bønner, og find ud af, hvordan du bedst kan lide at brygge dem.</p></div>
