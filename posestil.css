@@ -92,7 +92,9 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;heigh
 .bilv{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.bilv .chip{padding:0 2px;text-align:center}#b0[hidden]{display:none}
 .nm.mfoto::before{z-index:1}.nm.mfoto>.fb{z-index:2}
 /* Sådan kan du bedst lide den, sammenligning og lær metoden */
-.bed>h2{margin:28px 0 10px}.bed .kasse,.kasse.bed{padding:16px 18px}.bset{display:flex;align-items:center;gap:14px;margin-top:12px}.bset .tal{font-size:46px;line-height:1;letter-spacing:-.03em}
+.bed>h2{margin:28px 0 10px}.bed .kasse,.kasse.bed{padding:16px 18px}.bl{display:flex;align-items:center;gap:12px;min-height:72px;padding:10px 0;border-top:1px solid var(--line)}.bl .mi{flex:none}.bl .g{min-width:0;text-align:left}.bl .ss{margin-left:6px}.bl .btn{flex:none}
 .bed dl{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;margin:14px 0 10px;padding-top:12px;border-top:1px solid var(--line)}.bed dt{font-size:14px;color:var(--dim)}.bed dd{margin:0;font:700 19px Familjen}
 .saml{width:100%;border-collapse:collapse;table-layout:fixed}.saml :is(th,td){text-align:left;padding:10px 6px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:break-word;font-size:15px}.saml tbody th{font-weight:400;color:var(--dim);padding-left:8px}.saml thead th{font-size:14px}.saml .ny{background:light-dark(#f3dcc3,#4a3521)}.saml .ny :is(td,th){font-weight:700;color:var(--ink)}
 .laer ol{margin:6px 0 0;padding-left:22px;display:grid;gap:8px}.laer dl{margin:6px 0 0}.laer dt{font-weight:600;margin-top:10px}.laer dd{margin:2px 0 0}
+/* Log: kafferne at skifte mellem, og hjulet, som først kommer frem, når man trykker på tallet */
+.bvalg{margin-inline:-20px}.bvalg .chip{display:flex;align-items:center;gap:10px;padding:0 14px 0 8px;min-height:46px}.lg #ls::placeholder{font-size:18px}.kvs:has(+#hjul[hidden]){border-bottom:1.5px solid var(--ink);border-radius:0}
