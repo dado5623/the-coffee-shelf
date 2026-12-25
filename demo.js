@@ -24,7 +24,7 @@ function data(d,forDage,nu=Date.now()){
  const rist={guji:19,nyeri:15,huila:24,antigua:47};
  // Et bryg: n er dage siden. x er resten: smag, noter, temperatur, opskrift og andet
  let nr=0;const b=(kid,n,m,set,sek,c,w,stj,smag,x={})=>d.log.push({id:'b'+ ++nr,kid,m,kv:'k',set,sek,c,w,stj,smag,ude:rist[kid]==null?null:Math.max(0,rist[kid]-n),dato:forDage(n),ts:nu-n*DAG-nr*6e4,...x});
- const vand='Filtreret vand',V={ops:'v2',t:96,vand},E={ops:'e2',vand,bar:9},A={ops:'a1',t:95};
+ const vand='Filtreret vand',V={ops:'v2',t:96,vand,bloom:1,bsek:45,bw:50},E={ops:'e2',vand,bar:9},A={ops:'a1',t:95};
  b('guji',9,'v60','0.7.5',152,15,250,3,'tynd',{...V,bal:{tynd:2}});
  b('guji',6,'v60','0.7.2',171,15,250,4,'god',{...V,bal:{sur:1,soed:2},noter:['Citron','Fersken']});
  b('guji',4,'v60','0.7.0',182,15,250,5,'god',{...V,bal:{ok:1,syre:2,soed:3,klar:3},noter:['Jasmin','Fersken'],top:1,note:'Som iste med fersken. Den her skal jeg huske'});

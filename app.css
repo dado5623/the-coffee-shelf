@@ -180,3 +180,5 @@ svg.mi{flex:none;display:block;border-radius:3px}
 .metg.flyt button{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}.metg.om button{touch-action:none;cursor:grab}.metg.om svg{outline:2px dashed var(--dim);outline-offset:1px}.metg.om button:active{opacity:1}.metg .loeftet{position:relative;z-index:3}.metg .loeftet svg{outline:3px solid var(--ink)}
 
 .nv{display:grid;gap:8px;margin-top:12px}.nv button{display:grid;gap:1px;min-height:60px;align-content:center;padding:9px 14px;border:1.5px solid #ffffff59;border-radius:4px;color:#fff}.nv button b{font:650 17px Schibsted;color:#fff}.nv span{font-size:14px;opacity:.85}.nv button[aria-pressed=true]{border-color:var(--hav);box-shadow:inset 0 0 0 1.5px var(--hav)}.nv button[aria-pressed=true] b{color:var(--hav)}
+
+.blo .row{gap:8px;margin-top:6px}.blo .chip{min-width:68px;text-align:center}.blo .to{margin-top:12px}.blo .to[hidden]{display:none}
