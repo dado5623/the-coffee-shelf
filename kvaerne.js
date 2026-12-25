@@ -219,7 +219,7 @@ const KVREGN=(()=>{
  // Metoder, som tallet passer til på den fælles skala
  const passer=s=>Object.entries(R).filter(([m])=>m!=='tyrk').map(([m,x])=>[m,Math.abs(x-s)]).sort((a,b)=>a[1]-b[1]).filter(([,d],i)=>i<3&&d<.22).map(x=>x[0]);
  // Anbefaling til en metode i appen. Metoder uden egne tal låner fra den, de ligner mest
- const SOM={neo:'v60',zuppa:'aero',flair:'esp',switch:'clever'};
+ const SOM={neo:'v60',kalita:'v60',origami:'v60',orea:'v60',zuppa:'aero',flair:'esp',switch:'clever'};
  function anbefal(g,m,s0){const s=s0??R[SOM[m]||m],k=K[rod(g)];if(s==null||s<k.fra-.2||s>k.til+.6)return null;const[lo,v,hi]=[s-USIK,s,s+USIK].map(x=>rund(fraSkala(g,x),g));return{v,lo,hi}}
  return{R,K,anbefal,omregn,tilSkala,fraSkala,passer,rund,med,midt}})();
 // Opskriftens maling som en plads på den fælles skala, så en grov 4:6 og en fin V60 ikke får det samme tal. Pladserne er et skøn,
