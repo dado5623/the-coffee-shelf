@@ -1,0 +1,11 @@
+/* Demoen: startsiden, slutsiden og kortet med rundvisningen */
+.dstart .btn+.btn{margin-top:-8px}
+.dhylde{margin:calc(env(safe-area-inset-top) + 12px) 20px 26px;overflow:hidden;background:light-dark(#eadfca,#2b2620);border:10px solid light-dark(#b78a55,#725739);border-bottom:0}
+.dhylde .poser{justify-content:center;gap:14px;padding:26px 12px 0}.dhylde .poser>span{flex:0 1 112px}.dhylde svg{display:block;width:100%}
+.dbraet{height:16px;background:linear-gradient(#ffffff4d 1.5px,transparent 1.5px),light-dark(#b78a55,#725739);margin:0 -10px}
+#tur{position:fixed;inset:auto 0 calc(env(safe-area-inset-bottom) + 69px);z-index:25;width:100%;max-width:620px;margin:auto;padding:6px 20px 16px;display:grid;gap:10px;background:#17402f;color:#fff;border-top:5px solid var(--hav);box-shadow:0 -8px 24px #0003}
+#tur h2{font-size:23px;margin-bottom:5px}#tur p{line-height:1.42}#tur .lnk{color:#fff}#tur .btn{min-height:50px}#tur .btn.o{background:#0e2b1f;color:#fff}
+.ilag #tur{bottom:0;padding-bottom:calc(env(safe-area-inset-bottom) + 16px)}
+/* Siden kan rulles fri af kortet */
+.paatur main{padding-bottom:calc(env(safe-area-inset-bottom) + 330px)}.paatur .lag>.in{padding-bottom:calc(env(safe-area-inset-bottom) + 300px)}
+.paatur #toast,.paatur.ilag #toast{bottom:auto;top:calc(env(safe-area-inset-top) + 12px)}

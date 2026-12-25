@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="da" data-stil="pose"><head><meta charset="utf-8">
+<base href="../">
+<title>The Coffee Shelf, demo</title>
+<meta name="description" content="Hold styr på dine kaffebønner, og find ud af, hvordan du bedst kan lide at brygge dem. Se dig om i en demo uden at oprette noget.">
+<meta property="og:type" content="website"><meta property="og:locale" content="da_DK"><meta property="og:site_name" content="The Coffee Shelf">
+<meta property="og:title" content="Prøv The Coffee Shelf"><meta property="og:description" content="Hold styr på dine kaffebønner, og find ud af, hvordan du bedst kan lide at brygge dem.">
+<meta property="og:url" content="https://dado5623.github.io/the-coffee-shelf/demo/"><meta property="og:image" content="https://dado5623.github.io/the-coffee-shelf/demo/deling.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#edf0ec" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#1c201e" media="(prefers-color-scheme:dark)">
+<link rel="apple-touch-icon" href="ikon-180.png?v=3"><link rel="icon" href="ikon-180.png?v=3">
+<link rel="stylesheet" href="app.css"><link rel="stylesheet" href="posestil.css"><link rel="stylesheet" href="demo.css">
+</head><body><noscript><p style="padding:20px">Demoen kræver JavaScript.</p></noscript>
+<script>
+// Demoen er appen selv. Siden og filerne hentes fra appens index.html, så de to altid passer sammen
+self.DEMOLINK=1;
+fetch('index.html').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{const d=new DOMParser().parseFromString(t,'text/html'),S=[...d.querySelectorAll('script[src]')].map(s=>s.getAttribute('src'));
+ for(const l of d.querySelectorAll('link[rel=stylesheet]'))if(!document.querySelector(`link[href="${l.getAttribute('href')}"]`))document.head.append(document.importNode(l));
+ for(const s of d.querySelectorAll('script'))s.remove();document.body.innerHTML=d.body.innerHTML;
+ for(const src of S){const s=document.createElement('script');s.src=src;s.async=false;document.body.append(s)}
+}).catch(()=>{document.body.innerHTML='<p style="padding:40px 20px">Demoen kunne ikke hentes. Tjek, om du er på nettet, og prøv igen.</p>'});
+</script>
+</body></html>
