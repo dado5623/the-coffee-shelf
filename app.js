@@ -1161,7 +1161,7 @@ document.addEventListener('input',e=>{if(e.target.id==='lkl'){const x=e.target.v
 document.addEventListener('focusin',e=>{if(!/^(ls|lkl)$/.test(e.target.id)||!$('#hjul')?.hidden)return;top().hjul=1;$('#hjul').hidden=false;$('#hjh')?.remove();ringKlar()});
 const flet=(t,f)=>String(t).replace(/\{([\d.]+)\}/g,(_,x)=>dk(x*f,x*f<10?1:0));
 // Hæves ved hver udgivelse. Tallet efter punktummet er det samme som i sw.js
-const VERSION='1.99',UDGIVET='2026-12-25';
+const VERSION='2.00',UDGIVET='2026-12-25';
 const paaClaude=/claude/.test(location.hostname)||!!window.claude;
 const qr=t=>{const q=qrcode(0,'L');q.addData(t,'Byte');q.make();return q.createSvgTag({cellSize:4,margin:0,scalable:true})};
 const delInfo=r=>{const k=kaffe(r.kid)||(r.boenne&&{...r.boenne});return[k?[k.name,k.roaster||'',k.origin||'',k.process||'',k.variety||'',k.notes||'',k.no||0,/^https:\/\//.test(k.url||'')?k.url:'']:0,[r.ude??-1,r.stj||r.stjDelt||0,r.kvt||'',tmp[r.id]&&r.delt?r.delt:D.navn||'']]};
@@ -1433,7 +1433,8 @@ document.addEventListener('change',e=>{const t=e.target,c=t.dataset.c,v=t.datase
  else if(c==='omfra'||c==='omtil'){const l=top();if(c==='omfra')l.v='';l[c.slice(2)]=t.value;D.omr={fra:l.fra,til:l.til};gem();tegn()}
  else if(c==='gc'){top().c=Math.max(1,num(t.value)||1);tegn()}
  else if(c==='hvdag'){if(e.target.value)top().d=dage(e.target.value,iso())}else if(c==='logny'){const l=top(),foer={...l.v};laesLog(l);if(l.v.m==='instant'){const d=dage(l.v.dato,iso());lag.pop();return nyInst({kop:1,d,tid:d>1?1:0})}if(l.ny){const u=l.v;if(!l.slut&&u.kid&&u.kid!==foer.kid&&u.m===foer.m&&!logs(u.kid).some(x=>x.m===u.m))u.m=sidstMet(u.kid,u.m);genfyld(l,foer)};l.sk=1;tegnBliv()}
- else if(c==='bsort'){D.bsort=t.value;D.bvend=0;gem();tegn();$('[data-c=bsort]')?.focus({preventScroll:true})}
+ else if(c==='bsort'){// Den samme menu bliver stående. Får en ny menu fokus, åbner iPhone den igen
+  D.bsort=t.value;D.bvend=0;gem();tegn();$('[data-c=bsort]')?.replaceWith(t)}
  else if(c==='arks'){AF.s=t.value;$('#ark').innerHTML=arkListe()}
  else if(c==='etiket'&&t.files[0]){etiket(t.files[0]);t.value=''}
  else if(c==='bilfil'&&t.files[0]){const l=top();mini(t.files[0],1200,.75).then(f=>{Object.assign(l,bilStart({foto:f}));if(top()===l)tegnBliv()}).catch(()=>toast('Billedet kunne ikke åbnes'))}
