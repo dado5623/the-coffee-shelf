@@ -1,5 +1,5 @@
 // Gør appen tilgængelig uden net. Tekstlæseren (ocr-filerne) gemmes, første gang den bruges. Hæv tallet, når filerne ændres.
-const V='hylde-85',F=['./','index.html','app.css','posestil.css','app.js','demo.js','demo.css','opskrifter.js','laer.js','risteri.js','maerkat.js','steder.js','kort.js','kvaerne.js','kompas.js','byer.js','jsqr.js','zxing.js','zxing.wasm','qrcode.js','familjen.woff2','schibsted.woff2','manifest.json','ikon-180.png','ikon-512.png'];
+const V='hylde-86',F=['./','index.html','app.css','posestil.css','app.js','demo.js','demo.css','opskrifter.js','laer.js','risteri.js','maerkat.js','steder.js','kort.js','kvaerne.js','kompas.js','byer.js','jsqr.js','zxing.js','zxing.wasm','qrcode.js','familjen.woff2','schibsted.woff2','manifest.json','ikon-180.png','ikon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(F)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V&&x.startsWith('hylde-')).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 // Nettet først, så en ny version kommer med det samme. Svarer det ikke inden for tre sekunder, åbner appen med det, der er gemt,

@@ -48,11 +48,12 @@ function data(d,forDage,nu=Date.now()){
 // Rundvisningen. vis er de sider, der skal ligge åbne, og peg er det, der bliver rullet frem
 const trin=n=>[
  {fane:'hylde',peg:'.hylde',t:'Alle dine bønner på én hylde',p:'Hver pose står, hvor den ligger derhjemme. Sedlen viser, hvor gammel kaffen er, og hvornår du sidst bryggede den.'},
- {fane:'hylde',vis:[{k:'kaffe',id:'guji',vis:'p1'}],peg:'.bk',t:'Sådan kan du bedst lide den',p:'Appen husker kværnindstilling, gram, vand og tid for hver kaffe. Næste kop starter dér, hvor den sidste var god.'},
+ {fane:'hylde',vis:[{k:'kaffe',id:'guji',vis:'p1'}],peg:'.bed',t:'Sådan kan du bedst lide den',p:'Appen husker kværnindstilling, gram, vand og tid fra dit bedste bryg af hver kaffe. Så kan du lave den samme kop igen.'},
  {fane:'hylde',vis:[{k:'kaffe',id:'nyeri',vis:'p2'}],peg:'.bk .nv',t:'Ikke helt i skabet?',p:'Den her blev for sur. Så foreslår appen, hvad du kan ændre næste gang, én ting ad gangen.'},
  {fane:'bryg',vis:[{k:'ops',id:'v2'}],t:'Bryg trin for trin',p:`Vælg mellem ${n} opskrifter. Skru på gram kaffe, så regnes vandet om, og uret siger til ved hvert hæld.`},
+ {fane:'bryg',vis:[{k:'laer'}],t:'Prøv en ny metode',p:'Se, hvad hver bryggemetode smager som, og hvor svær den er. Tryk på en, så får du det vigtigste i teknikken og de typiske fejl.'},
  {fane:'bryg',vis:[{k:'kompas'}],t:'Lær at smage dig frem',p:'Find det ord, der passer til koppen. Coffee Compass viser, om du skal kværne finere, bruge mere kaffe eller noget tredje.'},
- {fane:'kaffe',vis:[{k:'smag'}],t:'Se, hvad du er til',p:'Når du giver dine kopper stjerner, finder appen mønsteret og peger på nye bønner, du måske vil kunne lide.'},
+ {fane:'kaffe',vis:[{k:'smag'}],t:'Se, hvad du er til',p:'Når du giver dine kopper stjerner, finder appen mønsteret i smag og brygning og peger på nye bønner, du måske vil kunne lide.'},
  {fane:'opdag',del:'kopper',t:'Husk også kopperne ude',p:'Tjek en kop ind med sted, bønne og stjerner. Under Steder er der et kort over kaffebarer og risterier.'}];
 const LOGO=(p,b)=>`<div class="dhylde" aria-hidden="true"><div class="poser">${p}</div>${b}</div>`;
 return{data,trin,
