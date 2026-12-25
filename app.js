@@ -1168,7 +1168,7 @@ document.addEventListener('input',e=>{if(e.target.id==='lkl'){const x=e.target.v
 document.addEventListener('focusin',e=>{if(!/^(ls|lkl)$/.test(e.target.id)||!$('#hjul')?.hidden)return;top().hjul=1;$('#hjul').hidden=false;$('#hjh')?.remove();ringKlar()});
 const flet=(t,f)=>String(t).replace(/\{([\d.]+)\}/g,(_,x)=>dk(x*f,x*f<10?1:0));
 // Hæves ved hver udgivelse. Tallet efter punktummet er det samme som i sw.js
-const VERSION='2.01',UDGIVET='2026-12-25';
+const VERSION='2.02',UDGIVET='2026-12-25';
 const paaClaude=/claude/.test(location.hostname)||!!window.claude;
 const qr=t=>{const q=qrcode(0,'L');q.addData(t,'Byte');q.make();return q.createSvgTag({cellSize:4,margin:0,scalable:true})};
 const delInfo=r=>{const k=kaffe(r.kid)||(r.boenne&&{...r.boenne});return[k?[k.name,k.roaster||'',k.origin||'',k.process||'',k.variety||'',k.notes||'',k.no||0,/^https:\/\//.test(k.url||'')?k.url:'']:0,[r.ude??-1,r.stj||r.stjDelt||0,r.kvt||'',tmp[r.id]&&r.delt?r.delt:D.navn||'']]};

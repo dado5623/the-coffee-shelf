@@ -1,6 +1,6 @@
 /* Appens udseende: knapper, kasser og menuer er rene flader uden ramme, og den orange er dæmpet, så farverne hører til på poserne */
 :root[data-stil=pose]{--hav:#d9904f;--etiket:light-dark(#fbfbf7,#2c322f);--e:var(--etiket)}
-[data-stil=pose] :is(.btn,.kasse,.bru,.valg button,.eks,.aarb,.chip,.seg button,.scan,#toast,.nv button,.balg button,.lkb button,.notp,.kvalgt,.afs summary){border:0;border-radius:0;box-shadow:none;background:var(--e)}
+[data-stil=pose] :is(.btn,.kasse,.bru,.valg button,.eks,.aarb,.chip,.seg button,.scan,#toast,.nv button,.balg button,.lkb button,.notp,.kvalgt,.afs summary){border:0;box-shadow:none;background:var(--e)}
 [data-stil=pose] :is(.btn,.chip,.valg button,.bru,.seg button,.scan,.nv button,.balg button,.lkb button,.aarb,.afs summary):focus-visible{outline-offset:-4px}
 /* knapper */
 [data-stil=pose] .btn{min-height:56px;font:700 18px Familjen,sans-serif;letter-spacing:-.01em;--e:var(--skov)}
@@ -104,3 +104,8 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;heigh
 .skyd{display:flex;align-items:center;margin-left:-8px}.skyd button{min-height:44px;padding:0 8px;font-weight:600;color:var(--dim)}.skyd:not(.h) button:first-child,.skyd.h button:last-child{color:var(--ink);font-weight:700}
 .skyd .spor{--x:0px;position:relative;width:72px;touch-action:pan-y;-webkit-user-select:none;user-select:none;cursor:pointer}.skyd.h .spor{--x:24px}.spor::before{content:'';position:absolute;inset:7px 8px;border-radius:15px;background:var(--skov)}
 .spor i{position:absolute;top:10px;left:11px;width:24px;height:24px;border-radius:50%;background:light-dark(#fff,#14201a);box-shadow:0 1px 3px #0005;transform:translateX(var(--x));transition:transform .2s ease-out}.spor[data-traek] i{transition:none}@media(prefers-reduced-motion:reduce){.spor i{transition:none}}
+/* Alle knapper har samme runding som bryggemetodernes ikoner. Fanerne øverst på en side står på en streg og er kun runde foroven */
+:root{--rund:3px}svg.mi{border-radius:var(--rund)}
+[data-stil=pose] :is(.btn,.bru,.valg button,.aarb,.chip,.scan,.nv button,.balg button,.lkb button,.afs summary,.step,.trinv button,.dine button,.kd,.kortlille>span,.sjreg summary,.lag[data-k=kaffe] .bar button){border-radius:var(--rund)}
+[data-stil=pose] :is(.kasse,.eks,#toast,.notp,.kvalgt){border-radius:0}
+[data-stil=pose] .seg button{border-radius:var(--rund) var(--rund) 0 0}[data-stil=pose] .kvs:has(+#hjul:not([hidden])){border-radius:var(--rund) var(--rund) 0 0}
