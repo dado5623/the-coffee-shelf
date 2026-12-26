@@ -59,7 +59,7 @@ const LOGO=(p,b)=>`<div class="dhylde" aria-hidden="true"><div class="poser">${p
 return{data,trin,
  start:(poser,link)=>`<div class="dstart">${LOGO(poser,'<div class="dbraet"></div>')}<div class="p stack" style="gap:18px"><div><h1>The Coffee Shelf</h1><p style="font-size:19px;margin-top:8px">Hold styr på dine bønner, og find ud af, hvordan du bedst kan lide at brygge dem.</p></div>
   <button class="btn h w" data-a="tur" data-v="0">Vis mig rundt</button><button class="btn o w" data-a="luk">Kig selv rundt</button>
-  <p class="dim sm">Det her er en demo. Kaffen, risterierne og caféerne er opdigtede, så prøv bare løs. ${link?'Intet bliver gemt.':'Dine egne kaffer bliver ikke rørt.'}</p></div></div>`,
+  <p class="dim sm">Det her er en demo. Kaffen på hylden og kopperne i dagbogen er opdigtede, så prøv bare løs. Under Opdag kan du se rigtige risterier og caféer. ${link?'Intet bliver gemt.':'Dine egne kaffer bliver ikke rørt.'}</p></div></div>`,
  slut:(link,lukker)=>`${lukker}<div class="p stack" style="gap:12px"><h1>Prøv det selv</h1><p style="margin-bottom:6px">Du kan ikke ødelægge noget her.</p>
   ${[['bryg','Bryg en kop','Trin for trin med V60'],['log','Giv en kop stjerner','Og få et råd til den næste'],['find','Find kaffe på kortet','Kaffebarer og risterier, by for by']].map(([v,a,c])=>`<button class="bru" data-a="demoproev" data-v="${v}"><span class="g"><b>${a}</b><br><span class="dim sm">${c}</span></span></button>`).join('')}
   <button class="lnk" data-a="tur" data-v="0">Tag rundvisningen</button>
