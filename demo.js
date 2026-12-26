@@ -6,7 +6,7 @@ const DAG=864e5;
 function data(d,forDage,nu=Date.now()){
  const R1='Demoristeriet',R2='Eksempel Kafferisteri';
  d.navn='';d.steder=[{n:'Skuffen'},{n:'Fryseren',f:1}];
- d.kvaerne=[{id:'k',mk:'1Zpresso',n:'K-Ultra',tal:10,pr:10,s:2},{id:'c',mk:'Comandante',n:'C40',pr:0}];d.kvsidst='k';d.vand=[{n:'Filtreret vand',h:'6',hc:110}];
+ d.kvaerne=[{id:'k',mk:'1Zpresso',n:'K-Ultra',tal:10,pr:10,s:2},{id:'c',mk:'Comandante',n:'C40',pr:0}];d.kvsidst='k';d.smagsv={f:{s:'frugt',y:'meget',k:'mellem'},e:{s:'choko',y:'lidt',k:'mellem'}};d.vand=[{n:'Filtreret vand',h:'6',hc:110}];
  const k=(id,name,roaster,origin,process,notes,grad,variety)=>({id,name,roaster,origin,process,notes,grad,variety});
  d.kaffe=[
   k('guji','Etiopien Guji',R1,'Etiopien','Vasket','Jasmin, fersken, citron','Lys','Heirloom'),
