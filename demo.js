@@ -29,8 +29,8 @@ function data(d,forDage,nu=Date.now()){
  b('guji',6,'v60','0.7.2',171,15,250,4,'god',{...V,bal:{sur:1,soed:2},noter:['Citron','Fersken']});
  b('guji',4,'v60','0.7.0',182,15,250,5,'god',{...V,bal:{ok:1,syre:2,soed:3,klar:3},noter:['Jasmin','Fersken'],top:1,note:'Som iste med fersken. Den her skal jeg huske'});
  b('guji',1,'v60','0.7.0',184,15,250,5,'god',{...V,bal:{ok:1,syre:2,soed:2},noter:['Jasmin']});
- // Nybegynderens bryg: stempel uden kværntal, og den blev for sur. Rundvisningen viser rådet til næste kop
- b('nyeri',2,'french','',240,30,500,2.5,'sur',{ops:'p1',t:92,bal:{sur:2}});
+ // Nybegynderens bryg: en V60, der blev for sur. Rundvisningen viser rådet til næste kop
+ b('nyeri',2,'v60','0.7.2',176,15,250,2.5,'sur',{...V,t:92,bal:{sur:2}});
  b('huila',14,'esp','0.4.1',21,18,36,2,'sur',{...E,bal:{sur:2}});
  b('huila',13,'esp','0.3.8',26,18,36,4,'god',{...E,bal:{sur:1,soed:2},noter:['Appelsin']});
  b('huila',10,'esp','0.3.7',29,18,36,4.5,'god',{...E,bal:{ok:1,soed:3,krop:2},noter:['Karamel','Appelsin'],top:1});
@@ -44,26 +44,26 @@ function data(d,forDage,nu=Date.now()){
  for(const[n,s]of[[125,3],[133,2.5],[140,3],[146,3]])b('cerrado',n,'esp','0.3.9',25+n%4,18,36,s,n===133?'bitter':'god',{...E,bal:n===133?{bitter:2}:{ok:1,krop:3},noter:['Kakao']});
  d.cafe=[{id:'s1',n:'Kaffebaren på hjørnet',type:'bar',by:'',adr:'',stj:4.5,dato:forDage(11),fik:'V60 fra Kenya',note:'God til filter, og de fortæller gerne om bønnerne.'},{id:'s2',n:'Det lille risteri',type:'risteri',by:'',adr:'',stj:4,dato:forDage(35),fik:'Cortado'},{id:'s3',n:'Eksempelcaféen',type:'cafe',by:'',adr:'',vil:1}];
  let kn=0;const u=(n,sted,drik,boenne,origin,process,stj,smag,note,pris)=>({id:'u'+ ++kn,ts:nu-n*DAG-kn*6e4,dato:forDage(n),sted,drik,boenne,risteri:R2,origin,process,stj,smag,note,pris});
- d.kopper=[u(11,'s1','V60','Kenya Nyeri','Kenya','Vasket',5,['Solbær','Citrus'],'Her blev jeg solgt. Købte en pose med hjem',52),u(35,'s2','Cortado','Husets espresso','Brasilien','Natural',3.5,['Chokolade','Nødder'],'',38),u(63,'s1','Filter','Etiopien Sidamo','Etiopien','Natural',4.5,['Blåbær'],'',42),u(101,'s2','Flat white','Husets espresso','Brasilien','Natural',3,['Kakao'],'',44)];
+ d.kopper=[u(11,'s1','V60','Kenya Nyeri','Kenya','Vasket',5,['Solbær','Citrus'],'Den var så god, at jeg købte en pose med hjem',52),u(35,'s2','Cortado','Husets espresso','Brasilien','Natural',3.5,['Chokolade','Nødder'],'',38),u(63,'s1','Filter','Etiopien Sidamo','Etiopien','Natural',4.5,['Blåbær'],'',42),u(101,'s2','Flat white','Husets espresso','Brasilien','Natural',3,['Kakao'],'',44)];
  d.fav=['v2','e2'];d.sidst='e2';return d}
 
 // Rundvisningen. vis er de sider, der skal ligge åbne, og peg er det, der bliver rullet frem
 // Fem stop i hverdagssprog, så en helt ny kaffedrikker kan følge med. Coffee Compass, statistik og kværntal finder man selv
 const trin=()=>[
  {fane:'hylde',peg:'.hylde',t:'Her står dine bønner',p:'Du kan se, hvad du har derhjemme, og hvilken pose du skal bruge først.'},
- {fane:'bryg',vis:[{k:'ops',id:'p1'}],peg:'.trin',t:'Følg en opskrift',p:'Appen viser dig, hvad du skal gøre, og hvornår. Her er det en stempelkande.'},
+ {fane:'bryg',vis:[{k:'ops',id:'v2'}],peg:'.trin',t:'Følg en opskrift',p:'Appen viser dig, hvad du skal gøre, og hvornår. Her er det en V60, som er nem og billig at starte med.'},
  {fane:'bryg',gor:'nylog',t:'Hvordan smagte den?',p:'Giv koppen stjerner. Var den for sur eller for bitter, så tryk på det.'},
  {fane:'hylde',vis:[{k:'kaffe',id:'nyeri',vis:'p2'}],peg:'.bk',t:'Få et råd til næste kop',p:'Den her blev for sur, så appen foreslår én ting at ændre. Når koppen smager godt, husker den, hvad du gjorde.'},
  {fane:'dagbog',db:'kopper',peg:'.kal',t:'Husk de gode kopper',p:'Alle dine kopper ligger i dagbogen. Du kan også gemme dem, du får på café.'}];
 const LOGO=(p,b)=>`<div class="dhylde" aria-hidden="true"><div class="poser">${p}</div>${b}</div>`;
 return{data,trin,
  start:(poser,link)=>`<div class="dstart">${LOGO(poser,'<div class="dbraet"></div>')}<div class="p stack" style="gap:18px"><div><h1>The Coffee Shelf</h1><p style="font-size:19px;margin-top:8px">Hold styr på dine bønner, og find ud af, hvordan du bedst kan lide at brygge dem.</p></div>
-  <button class="btn h w" data-a="tur" data-v="0">Vis mig rundt</button><button class="btn o w" data-a="luk">Se mig om selv</button>
-  <p class="dim sm">Det her er en demo. Kafferne, risterierne og caféerne på hylden er opdigtede, så prøv alt af. ${link?'Intet bliver gemt.':'Dine egne kaffer bliver ikke rørt.'}</p></div></div>`,
+  <button class="btn h w" data-a="tur" data-v="0">Vis mig rundt</button><button class="btn o w" data-a="luk">Kig selv rundt</button>
+  <p class="dim sm">Det her er en demo. Kaffen, risterierne og caféerne er opdigtede, så prøv bare løs. ${link?'Intet bliver gemt.':'Dine egne kaffer bliver ikke rørt.'}</p></div></div>`,
  slut:(link,lukker)=>`${lukker}<div class="p stack" style="gap:12px"><h1>Prøv det selv</h1><p style="margin-bottom:6px">Du kan ikke ødelægge noget her.</p>
-  ${[['bryg','Bryg en kop','Trin for trin med stempelkande'],['log','Giv en kop stjerner','Og få et råd til den næste'],['find','Find kaffe på kortet','Kaffebarer og risterier, by for by']].map(([v,a,c])=>`<button class="bru" data-a="demoproev" data-v="${v}"><span class="g"><b>${a}</b><br><span class="dim sm">${c}</span></span></button>`).join('')}
+  ${[['bryg','Bryg en kop','Trin for trin med V60'],['log','Giv en kop stjerner','Og få et råd til den næste'],['find','Find kaffe på kortet','Kaffebarer og risterier, by for by']].map(([v,a,c])=>`<button class="bru" data-a="demoproev" data-v="${v}"><span class="g"><b>${a}</b><br><span class="dim sm">${c}</span></span></button>`).join('')}
   <button class="lnk" data-a="tur" data-v="0">Tag rundvisningen</button>
   <p class="dim sm">Vil du nørde mere, er der flere opskrifter og værktøjer under Bryg.</p>
   <div class="kv" style="margin:14px 0 0">${link?`<h2>Vil du bruge appen?</h2><p>Det er den samme app, bare med en tom hylde. Den ligger i browseren, og dine data bliver på din egen telefon.</p><a class="btn h w" style="text-decoration:none" href="./">Start med dine egne bønner</a><p class="sm">Læg den på hjemmeskærmen, før du fylder den. På iPhone: åbn den i Safari, tryk Del og så Føj til hjemmeskærm.</p>`:`<h2>Færdig med demoen?</h2><button class="btn h w" data-a="demoslut">Tilbage til min egen app</button>`}</div>
-  <h2 style="margin-top:22px">Det kan den ikke endnu</h2><p>Der er ikke noget login, og du kan ikke følge dine venner eller se, hvad andre drikker. Det er planen på sigt.</p>${link?'<p class="dim sm">Har du ris, ros eller en god idé, så skriv til den, du fik linket af.</p>':''}</div>`}
+  <h2 style="margin-top:22px">Det kan den ikke endnu</h2><p>Der er ikke noget login, og du kan ikke følge dine venner eller se, hvad andre drikker. Det er planen, at det kommer senere.</p>${link?'<p class="dim sm">Har du ris, ros eller en god idé, så skriv til den, du fik linket af.</p>':''}</div>`}
 })();
