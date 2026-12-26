@@ -65,22 +65,23 @@ function akser(k){const F=k.fam||[],fr=F.filter(x=>FRUGT.includes(x)).length,ch=
 const V=VAEGTE,svarFor=(svar,g)=>svar?.[g]||svar?.[g==='e'?'f':'e']||null,LOEFT=.5;// Folk køber selv deres bønner, så de ligger lidt over blindsmagningen. Løftet er et skøn
 function smag0(sv){const a=V.svar[sv?.s]||V.svar.soed.map((_,i)=>Object.values(V.svar).reduce((s,x)=>s+x[i],0)/4),b=V.styrke[sv?.k]||[0,0,0,0],s={meget:.2,ingen:-.2}[sv?.y]||0;return[a[0]+b[0]+LOEFT,a[1]+b[1]+s,a[2]+b[2]+s/2,a[3]+b[3]-s/2]}
 // Hvor man ligger i forhold til en almindelig opskrift, før man har bedømt noget. Minus i S betyder, at man oftest savner styrke
-function ideal(sv,g){const T=g==='e'?{frugt:[-.35,0],choko:[0,0],soed:[-.15,0],kraft:[.1,-.45]}:{frugt:[0,-.3],choko:[0,.3],soed:[.3,0],kraft:[-.3,-.3]},[a,b]=T[sv?.s]||[0,0];return{E:a+({meget:.35,ingen:-.4}[sv?.y]||0),S:b+({let:.35,kraft:-.35}[sv?.k]||0),U:0}}
+function ideal(sv,g){const T=g==='e'?{frugt:[-.35,0],choko:[0,0],soed:[-.15,0],kraft:[.1,-.45]}:{frugt:[0,-.3],choko:[0,.3],soed:[.3,0],kraft:[-.3,-.3]},[a,b]=T[sv?.s]||[0,0];return{E:a+({meget:.35,ingen:-.4}[sv?.y]||0),S:b+({let:.35,kraft:-.35}[sv?.k]||0),U:0,syre:sv?.y==='meget'||sv?.s==='frugt'&&sv?.y!=='ingen'?.65:1}}
 // Hvad en fejl koster i stjerner. Tallene er trænet, og svarene vægter dem: Er man til frugt, koster tabt syre mere end lidt for meget
 function straffe(sv,g){const[y,b]=V.haeld[sv?.s]||[-.15,-.35],q=y+({meget:.25,ingen:-.25}[sv?.y]||0),s=V.straf,e=g==='e'?.6:1;/* Espresso er kraftig i forvejen, så et trin mere eller mindre koster ikke så meget. Det er et skøn */return{sur:s.sur*kl(1-.8*q,.6,1.6),over:s.bitter*kl(-b/.35,.6,1.3)+s.flad*kl(.35+q,0,.9),kraftig:s.kraftig*e,tynd:s.tynd*e,u:s.toer}}
 // En kop med en tydelig fejl siger mindre om bønnen
 const fejlgrad=b=>Math.max(0,...['sur','bitter','tynd','staerk','toer'].map(k=>b?.[k]||0));
 const LOFT=3,koster=(P,E,S,U)=>{const x=(E<0?P.sur:P.over)*E*E+(S>0?P.kraftig:P.tynd)*S*S+(U>0?P.u*U*U:0);return LOFT*(1-Math.exp(-x/LOFT))};
 // ---------- Hvad en bedømmelse siger om koppen: et tal og en usikkerhed for hver af de tre
-function set(b,stj){const s=b.sur||0,B=b.bitter||0,T=b.toer||0,o=Math.max(B,.8*T),st=(b.staerk||0)-(b.tynd||0),fejl=s||B||T||st,ok=b.ok||b.god;let E=null,S=null,U=null;
+const hold1=(x,g)=>Math.max(-g,Math.min(g,x));
+function set(b,stj,id){const s=b.sur||0,B=b.bitter||0,T=b.toer||0,o=Math.max(B,.8*T),st=(b.staerk||0)-(b.tynd||0),fejl=s||B||T||st,ok=b.ok||b.god;let E=null,S=null,U=null;
  if(!fejl&&!ok&&!stj&&!['syre','soed','krop','klar','efter'].some(k=>b[k]))return{};
- // Ville man ikke ændre noget, men gav under fire stjerner, er koppen kun næsten rigtig, og så må smagsprofilen trække lidt
- const naer=stj&&stj<4;
+ // Ville man ikke ændre noget, men gav under fire stjerner, mangler koppen noget, man ikke selv kan sætte ord på. Smagsprofilen siger, i hvilken retning det nok er
+ const naer=stj&&stj<4,mod=v=>[hold1(2*v*Math.min(1,4.5-stj),.8),v?.35:.55];
  // Er brygget tæt på, var fejlen mindre, end ordet siger
- const t=(stj>=4?.7:1)*(b.soed>=2?.8:1);
- if(s&&o){E=[(o-s)*.5,.5];U=[Math.min(s,o)*t,.35]}else if(s){E=[-s*t,.25];U=[0,.6]}else if(o){E=[(T>B?.6*T:B)*t,.3];U=T?[.75*T*t,.4]:[0,.6]}
- else if(fejl)E=[0,.6],U=[0,.6];else if(ok)E=[0,naer?.55:.2],U=[0,.35];else if(stj>=4)E=[0,.4],U=[0,.5];
- if(st)S=[st*t,.25];else if(fejl)S=[0,.5];else if(ok)S=[0,naer?.55:.2];else if(stj>=4)S=[0,.4];
+ const t=(stj>=4?.7:1)*(b.soed>=2?.8:1),ts=t*(id?.syre||1);// Er man til syre, skal der kun rettes lidt, når koppen er for sur, så syren ikke forsvinder
+ if(s&&o){E=[(o-s)*.5,.5];U=[Math.min(s,o)*t,.35]}else if(s){E=[-s*ts,.25];U=[0,.6]}else if(o){E=[(T>B?.6*T:B)*t,.3];U=T?[.75*T*t,.4]:[0,.6]}
+ else if(fejl)E=[0,.6],U=[0,.6];else if(ok)E=naer?mod(id?.E||0):[0,.2],U=[0,.35];else if(stj>=4)E=[0,.4],U=[0,.5];
+ if(st)S=[st*t,.25];else if(fejl)S=[0,.5];else if(ok)S=naer?mod(id?.S||0):[0,.2];else if(stj>=4)S=[0,.4];
  // Beskrivelsen peger kun svagt
  if(!s&&!o){const l=b.soed===1&&(b.syre===3||b.efter===1);if(l)E=[-.8,.6];if(!st&&b.krop===3&&b.klar===1)S=[.8,.6]}
  return{E,S,U}}
@@ -107,7 +108,7 @@ function byg({bryg,kopper=[],kaffe,svar={}}){
  const vg=(x,l,p)=>{const w=vaegt(fam(x.m),l,p),g=K(x.kid).grad;return p==='E'&&(l==='t'&&(g==='Lys'||g==='Mørk')||l==='u'&&g==='Lys')?[w[0]+(l==='t'?.22:.1),w[1]]:w};
  const mid=p=>x=>id[grp(x.m)][p]+(p==='U'?.15:p==='E'?{Lys:-.35,'Mørk':.45}[K(x.kid).grad]||0:0)+greb(x).reduce((s,[l,n])=>s+n*vg(x,l,p)[0],0);
  const ker=p=>{const q=SPR[p],a=q.alle**2,f=q.fam**2,k=q.kaffe**2,o=q.sted**2;return(x,y)=>{const fs=fam(x.m)===fam(y.m),ks=x.kid===y.kid&&!!x.kid,ss=ks&&x.m===y.m;let s=a+(fs?f:0)+(ks?k:0)+(ss&&x.kv===y.kv?o:0);if(fs){const G=greb(y);for(const[l,n]of greb(x)){const z=G.find(e=>e[0]===l);if(z)s+=n*z[1]*vaegt(fam(x.m),l,p)[1]**2*(ss?1:.5)}}return s}};
- const B=bryg.slice(0,140),M={};for(const p of['E','S','U'])M[p]=gp(B.flatMap(b=>{const o=(b.o||(b.o=set(b.bal||{},b.stj)))[p];return o?[{x:b,y:o[0],v:o[1]}]:[]}),ker(p),mid(p));
+ const B=bryg.slice(0,140),M={};for(const p of['E','S','U'])M[p]=gp(B.flatMap(b=>{const o=(b.o||(b.o=set(b.bal||{},b.stj,id[grp(b.m)])))[p];return o?[{x:b,y:o[0],v:o[1]}]:[]}),ker(p),mid(p));
  // Stjernerne uden det, fejlene kostede, siger noget om bønnen og om ens smag
  const pris=x=>{const P=st[grp(x.m)],e=M.E.punkt(x),s=M.S.punkt(x),u=M.U.punkt(x),c=P.sur*halv(-e.m,e.s2)+P.over*halv(e.m,e.s2)+P.kraftig*halv(s.m,s.s2)+P.tynd*halv(-s.m,s.s2)+P.u*halv(u.m,u.s2);return LOFT*(1-Math.exp(-c/LOFT))};
  const pos=x=>x._p||(x._p=['E','S'].map(p=>greb(x).reduce((s,[l,n])=>s+(l==='a'||l==='d'?0:n*vg(x,l,p)[0]),0)));

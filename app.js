@@ -327,7 +327,7 @@ function nytForslag(kid,m,kvId,Q){const q=kv(kvId),L=logs(kid).filter(l=>l.m===m
  // Rammer brygget rigtigt og får få stjerner alligevel, er det bønnen
  const boenne=!X.fejl&&b.ok&&st&&st<3.5&&bed<3.35||X.fejl&&Math.max(...F.map(k=>b[k]))<2&&bed<2.9&&T.nu.tab<.5;if(boenne)return ud(`Den fik ${dk(st,2)} ${st<=1?'stjerne':'stjerner'}, og brygget ser ud til at være tæt på. Så er det nok bønnen, der ikke er din smag. Behold brygget, og prøv næste gang en bønne, der ligner dem, du giver flest stjerner.`,{raad:1,boenne:1,kilder:['t94'],sik:'M',v:0,s:0});
  if(!V.length)return ud(X.fejl?`${hv[0]} Der er ikke ét greb, der ser klart bedst ud. Bryg den en gang til på samme måde, og smag, når den er lunken.`:`${hv[0]} Den er tæt på. Brug samme indstilling, og prøv en anden bønne, hvis den stadig mangler noget.`.trim(),{raad:1,v:0,s:0});
- if(!X.fejl&&!R)hv.push('Her er et lille skridt mod din smag.');if(X.imod)hv.push(`Den løb ${ret<0?'langsomt':'hurtigt'}, så lad kværnen være.`);
+ if(!X.fejl&&!R)hv.push(D.smagsv?'Her er et lille skridt mod din smag.':'Et lille skridt kan måske løfte den.');if(X.imod)hv.push(`Den løb ${ret<0?'langsomt':'hurtigt'}, så lad kværnen være.`);
  if(Math.abs(lang)>Math.max(15,r.sek*.12)&&lang>0)hv.push(`Den tog ${tid(Math.abs(l.sek-r.sek))} ${ret>0?'længere':'kortere'} end ${r.n}.`);if(skaev>=2)hv.push(`Vandet var ${dk(skaev)} ${skaev===1?'grad':'grader'} ${ret>0?'varmere':'køligere'} end i ${r.n}.`);if(mid?.taet)hv.push(`${mid.p.set} gav den modsatte fejl, så ret noget andet end kværnen.`);
  if(X.fejl&&Math.max(...F.map(k=>b[k]))===1)hv.push('Den var tæt på, så smag også, når den er lunken. Syre og bitterhed skifter, mens den køler.');
  {const x=vandRaad(l,ret);if(x)hv.push(x)}
@@ -1250,7 +1250,7 @@ document.addEventListener('input',e=>{if(e.target.id==='lkl'){const x=e.target.v
 document.addEventListener('focusin',e=>{if(!/^(ls|lkl)$/.test(e.target.id)||!$('#hjul')?.hidden)return;top().hjul=1;$('#hjul').hidden=false;$('#hjh')?.remove();ringKlar()});
 const flet=(t,f)=>String(t).replace(/\{([\d.]+)\}/g,(_,x)=>dk(x*f,x*f<10?1:0));
 // Hæves ved hver udgivelse. Tallet efter punktummet er det samme som i sw.js
-const VERSION='2.06',UDGIVET='2026-12-26';
+const VERSION='2.07',UDGIVET='2026-12-26';
 const paaClaude=/claude/.test(location.hostname)||!!window.claude;
 const qr=t=>{const q=qrcode(0,'L');q.addData(t,'Byte');q.make();return q.createSvgTag({cellSize:4,margin:0,scalable:true})};
 const delInfo=r=>{const k=kaffe(r.kid)||(r.boenne&&{...r.boenne});return[k?[k.name,k.roaster||'',k.origin||'',k.process||'',k.variety||'',k.notes||'',k.no||0,/^https:\/\//.test(k.url||'')?k.url:'']:0,[r.ude??-1,r.stj||r.stjDelt||0,r.kvt||'',tmp[r.id]&&r.delt?r.delt:D.navn||'']]};
