@@ -896,7 +896,7 @@ function visEfter(t){const l=D.log.find(x=>x.id===t.id);if(!l)return bar()+'<p c
  return`${bar('','x')}<div class="p"><div class="row" style="gap:14px">${mik(l.m,64)}<div class="g"><h1 style="font-size:29px">${esc(k?.name||met(l.m).n)}</h1><p class="dim">${esc([k&&met(l.m).n,!D.malet&&l.set,balTxt(l)].filter(Boolean).join(', '))}</p></div></div>${l.stj?stjVis(l.stj):''}</div>
  <section class="bk"><div class="bi"><h2>Næste gang</h2><div style="margin-top:8px">${f?tipKortet(f,l.id,tek?`<p><b>Teknikken.</b> ${esc(tek)}</p>`:''):`<p>${godt(l)?'Den sad godt. Gør det samme igen.':'Vælg, hvad du ville ændre ved kaffen, så får du et råd.'}</p>`}</div></div></section>
  <div class="p stack" style="gap:10px;margin-top:18px">${x?`<div class="kasse"><b>Siden sidst</b><p>${esc(dom(x,l))}</p><button class="lnk" data-a="samlign" data-v="${l.kid}" data-b="${l.id}">Sammenlign dem</button></div>`:''}${tipSvar(l)}${k?'':'<p class="dim">Vælg en kaffe på brygget, så husker appen, hvordan du bedst kan lide den.</p>'}
- ${gb?`<button class="btn o w" data-a="goertop" data-v="${l.id}">Gør det til dit bedste bryg af kaffen</button>`:l.top?'<p><b>Dit bedste bryg af kaffen.</b></p>':''}<button class="btn h w" data-a="luk">Færdig</button>${skud(l.m)?'':'<button class="lnk" data-a="kompas" style="text-align:center">Kan du ikke sætte ord på smagen? Se Coffee Compass</button>'}</div>`}
+ ${gb?`<button class="btn o w" data-a="goertop" data-v="${l.id}">Gør det til dit bedste bryg af kaffen</button>`:l.top?'<p><b>Dit bedste bryg af kaffen.</b></p>':''}<button class="btn h w" data-a="luk">Færdig</button>${skud(l.m)||DEMO?'':'<button class="lnk" data-a="kompas" style="text-align:center">Kan du ikke sætte ord på smagen? Se Coffee Compass</button>'}</div>`}
 // ---------- Sådan brygger man bedst: det, de gode bryg har til fælles, for hver metode
 function vaner(){const G=new Map;for(const l of D.log)if(l.stj&&!erInst(l)&&!l.hurtig)(G.get(l.m)||G.set(l.m,[]).get(l.m)).push(l);
  return[...G].map(([m,L])=>({m,n:L.length,snit:L.reduce((s,l)=>s+l.stj,0)/L.length,g:L.filter(l=>l.stj>=4)})).filter(x=>x.n>=3&&x.g.length>1).sort((a,b)=>b.n-a.n)}
@@ -936,14 +936,14 @@ let TUR=-1,RHER=null;
 function startDemo(){if(DEMO)return;RHER=HER;HER={n:'København',land:'DK',lat:55.6761,lon:12.5683};nulstil();DEMO=D;D=Demo.data(tom(),forDage);TUR=-1;aabn('demostart');scrollTo(0,0)}
 function slutDemo(){if(!DEMO)return;TUR=-1;HER=RHER;nulstil();D=DEMO;DEMO=null;if(NY)aabn('velkommen');else{tegn();toast('Du er tilbage ved dine egne kaffer')}scrollTo(0,0)}
 // Rundvisningen går gennem de rigtige sider. Kortet ligger nederst, og man kan trykke på alt imens
-const turTrin=()=>Demo.trin(OPSKRIFTER.length);
+const turTrin=()=>Demo.trin();
 function turGaa(i){const T=turTrin();if(i>=T.length){TUR=-1;fane='hylde';lag=[];DB={v:'kopper',md:0,ude:0};return aabn('demoende')}
- const x=T[TUR=Math.max(0,i)];fane=x.fane;brygSeg='ops';if(x.db)DB={v:x.db,md:0,ude:x.ude||0};lag=(x.vis||[]).map(v=>({...v}));$('#over').innerHTML='';tegn();if(x.gor)H[x.gor]();scrollTo(0,0);
+ const x=T[TUR=Math.max(0,i)];fane=x.fane;brygSeg='ops';if(x.db)DB={v:x.db,md:0,ude:x.ude||0};lag=(x.vis||[]).map(v=>({...v}));$('#over').innerHTML='';tegn();if(x.gor)H[x.gor]('nyeri',{dataset:{m:'french'}});scrollTo(0,0);
  const e=x.peg&&$((lag.length?'#over ':'#view ')+x.peg),L=e?.closest('.lag')||document.scrollingElement;if(e)L.scrollTop+=e.getBoundingClientRect().top-Math.max(64,($('#tur').getBoundingClientRect().top-e.offsetHeight)/2)}
 function turVis(){let e=$('#tur');const paa=!!DEMO&&TUR>=0&&!G;document.body.classList.toggle('paatur',paa);if(!paa)return e?.remove();
  if(!e){e=document.createElement('section');e.id='tur';e.setAttribute('aria-label','Rundvisning');document.body.append(e)}if(e.dataset.i===''+TUR)return;e.dataset.i=TUR;const T=turTrin(),x=T[TUR];
  e.innerHTML=`<div class="row sp"><span class="sm">${TUR+1} af ${T.length}</span><button class="lnk" data-a="turslut">Stop rundvisning</button></div><div aria-live="polite"><h2>${esc(x.t)}</h2><p>${esc(x.p)}</p></div><div class="row" style="gap:8px">${TUR?`<button class="btn o" data-a="tur" data-v="${TUR-1}">Tilbage</button>`:''}<button class="btn h g" data-a="tur" data-v="${TUR+1}">${TUR===T.length-1?'Prøv selv':'Næste'}</button></div>`}
-const demoProev={bryg:()=>{aabn('kaffe',{id:'nyeri',vis:'p2'});H.metode('v60',{dataset:{k:'nyeri'}})},log:()=>H.logkop(),find:()=>{fane='opdag';SF.del='find';tegn();scrollTo(0,0)},aar:()=>aabn('aar',{Y:flest([...D.log,...D.kopper],x=>x.dato.slice(0,4))[0][0],i:0})};
+const demoProev={bryg:()=>{aabn('kaffe',{id:'nyeri',vis:'p2'});H.metode('french',{dataset:{k:'nyeri'}})},log:()=>H.nylog('huila',{dataset:{m:'french'}}),find:()=>{fane='opdag';SF.del='find';tegn();scrollTo(0,0)}};
 
 // ---------- Første gang: hvad har man at brygge med
 const VM={m:new Set,mal:1};
@@ -1282,7 +1282,7 @@ document.addEventListener('input',e=>{if(e.target.id==='lkl'){const x=e.target.v
 document.addEventListener('focusin',e=>{if(!/^(ls|lkl)$/.test(e.target.id)||!$('#hjul')?.hidden)return;top().hjul=1;$('#hjul').hidden=false;$('#hjh')?.remove();ringKlar()});
 const flet=(t,f)=>String(t).replace(/\{([\d.]+)\}/g,(_,x)=>dk(x*f,x*f<10?1:0));
 // Hæves ved hver udgivelse. Tallet efter punktummet er det samme som i sw.js
-const VERSION='2.10',UDGIVET='2026-12-26';
+const VERSION='2.11',UDGIVET='2026-12-26';
 const paaClaude=/claude/.test(location.hostname)||!!window.claude;
 const qr=t=>{const q=qrcode(0,'L');q.addData(t,'Byte');q.make();return q.createSvgTag({cellSize:4,margin:0,scalable:true})};
 const delInfo=r=>{const k=kaffe(r.kid)||(r.boenne&&{...r.boenne});return[k?[k.name,k.roaster||'',k.origin||'',k.process||'',k.variety||'',k.notes||'',k.no||0,/^https:\/\//.test(k.url||'')?k.url:'']:0,[r.ude??-1,r.stj||r.stjDelt||0,r.kvt||'',tmp[r.id]&&r.delt?r.delt:D.navn||'']]};

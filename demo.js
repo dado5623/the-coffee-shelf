@@ -29,13 +29,15 @@ function data(d,forDage,nu=Date.now()){
  b('guji',6,'v60','0.7.2',171,15,250,4,'god',{...V,bal:{sur:1,soed:2},noter:['Citron','Fersken']});
  b('guji',4,'v60','0.7.0',182,15,250,5,'god',{...V,bal:{ok:1,syre:2,soed:3,klar:3},noter:['Jasmin','Fersken'],top:1,note:'Som iste med fersken. Den her skal jeg huske'});
  b('guji',1,'v60','0.7.0',184,15,250,5,'god',{...V,bal:{ok:1,syre:2,soed:2},noter:['Jasmin']});
- b('nyeri',2,'v60','0.7.4',176,15,250,2.5,'sur',{...V,t:92,bal:{sur:2,syre:3,soed:1},noter:['Grapefrugt']});
+ // Nybegynderens bryg: stempel uden kværntal, og den blev for sur. Rundvisningen viser rådet til næste kop
+ b('nyeri',2,'french','',240,30,500,2.5,'sur',{ops:'p1',t:92,bal:{sur:2}});
  b('huila',14,'esp','0.4.1',21,18,36,2,'sur',{...E,bal:{sur:2}});
  b('huila',13,'esp','0.3.8',26,18,36,4,'god',{...E,bal:{sur:1,soed:2},noter:['Appelsin']});
  b('huila',10,'esp','0.3.7',29,18,36,4.5,'god',{...E,bal:{ok:1,soed:3,krop:2},noter:['Karamel','Appelsin'],top:1});
  for(const[n,s]of[[8,4],[7,4.5],[5,4],[3,4.5],[0,4.5]])b('huila',n,'esp','0.3.7',28+n%3,18,36,s,'god',{...E,bal:{ok:1,soed:2,krop:2},noter:['Karamel'],...(n%7?{drik:n===5?'Flat white':'Cappuccino',maelk:1,mslags:n===5?'Havremælk':'Sødmælk'}:{drik:'Ren espresso',maelk:0})});
  for(const[n,s]of[[37,3.5],[33,4],[26,4],[12,3.5]])b('antigua',n,'aero','0.5.5',178,11,200,s,'god',{...A,bal:{ok:1,krop:2},noter:['Mørk chokolade']});
- b('antigua',30,'french','0.9.4',540,30,500,3.5,'god',{ops:'p1',t:98,bal:{ok:1,krop:3},noter:['Hasselnød']});
+ b('antigua',30,'french','0.7.4',540,30,500,3.5,'god',{ops:'p1',t:98,bal:{ok:1,krop:3},noter:['Hasselnød']});
+ b('huila',6,'french','0.7.4',540,30,500,3.5,'god',{ops:'p1',t:94,bal:{ok:1,krop:2},noter:['Karamel']});
  // Kaffer fra tidligere på året, så dagbog, statistik og smag har noget at vise
  for(const[n,s]of[[52,4],[57,4.5],[61,4],[68,3.5],[74,4],[79,4.5]])b('tarrazu',n,'v60','0.7.1',180+n%7,15,250,s,'god',{...V,bal:{ok:1,soed:2},noter:n%2?['Honning','Abrikos']:['Honning']});
  for(const[n,s]of[[88,4.5],[93,5],[97,4.5],[104,4.5],[111,5],[118,4]])b('sidamo',n,'v60','0.7.2',176+n%9,15,250,s,'god',{...V,bal:{ok:1,syre:2,soed:2},noter:n%2?['Blåbær']:['Blåbær','Jasmin']});
@@ -46,24 +48,22 @@ function data(d,forDage,nu=Date.now()){
  d.fav=['v2','e2'];d.sidst='e2';return d}
 
 // Rundvisningen. vis er de sider, der skal ligge åbne, og peg er det, der bliver rullet frem
-const trin=n=>[
- {fane:'hylde',peg:'.hylde',t:'Alle dine bønner på én hylde',p:'Hver pose står, hvor den ligger derhjemme. Sedlen viser, hvor gammel kaffen er, og hvornår du sidst bryggede den. Længere nede kan du skifte til en liste.'},
- {fane:'hylde',vis:[{k:'kaffe',id:'guji',vis:'p1'}],peg:'.bk',t:'Sådan kan du bedst lide den',p:'Appen husker kværnindstilling, gram, vand og tid fra dit bedste bryg af hver kaffe. Så kan du lave den samme kop igen.'},
- {fane:'hylde',vis:[{k:'kaffe',id:'nyeri',vis:'p2'}],peg:'.bk .nv',t:'Ikke helt i skabet?',p:'Den her blev for sur. Så foreslår appen, hvad du kan ændre næste gang, én ting ad gangen.'},
- {fane:'bryg',vis:[{k:'ops',id:'v2'}],t:'Bryg trin for trin',p:`Vælg mellem ${n} opskrifter. Skru på gram kaffe, så regnes vandet om, og uret siger til ved hvert hæld.`},
- {fane:'bryg',gor:'logkop',t:'Log koppen med få tryk',p:'Giv stjerner, og sig, hvad du ville ændre. Kværn og gram er udfyldt fra sidst, og på espresso kan du vælge drik og mælk.'},
- {fane:'bryg',vis:[{k:'laer'}],t:'Prøv en ny metode',p:'Se, hvad hver bryggemetode smager som, og hvor svær den er. Tryk på en, så får du det vigtigste i teknikken og de typiske fejl.'},
- {fane:'bryg',vis:[{k:'kompas'}],t:'Lær at smage dig frem',p:'Find det ord, der passer til koppen. Coffee Compass viser, om du skal kværne finere, bruge mere kaffe eller noget tredje.'},
- {fane:'dagbog',db:'smag',t:'Se, hvad du er til',p:'Når du giver dine kopper stjerner, finder appen mønsteret i smag og brygning og peger på nye bønner, du måske vil kunne lide.'},
- {fane:'dagbog',db:'kopper',ude:1,t:'Husk også kopperne ude',p:'Tjek en kop ind med sted, bønne og stjerner. Under Opdag er der et kort over kaffebarer og risterier.'}];
+// Fem stop i hverdagssprog, så en helt ny kaffedrikker kan følge med. Coffee Compass, statistik og kværntal finder man selv
+const trin=()=>[
+ {fane:'hylde',peg:'.hylde',t:'Her står dine bønner',p:'Du kan se, hvad du har derhjemme, og hvilken pose du skal bruge først.'},
+ {fane:'bryg',vis:[{k:'ops',id:'p1'}],peg:'.trin',t:'Følg en opskrift',p:'Appen viser dig, hvad du skal gøre, og hvornår. Her er det en stempelkande.'},
+ {fane:'bryg',gor:'nylog',t:'Hvordan smagte den?',p:'Giv koppen stjerner. Var den for sur eller for bitter, så tryk på det.'},
+ {fane:'hylde',vis:[{k:'kaffe',id:'nyeri',vis:'p2'}],peg:'.bk',t:'Få et råd til næste kop',p:'Den her blev for sur, så appen foreslår én ting at ændre. Når koppen smager godt, husker den, hvad du gjorde.'},
+ {fane:'dagbog',db:'kopper',peg:'.kal',t:'Husk de gode kopper',p:'Alle dine kopper ligger i dagbogen. Du kan også gemme dem, du får på café.'}];
 const LOGO=(p,b)=>`<div class="dhylde" aria-hidden="true"><div class="poser">${p}</div>${b}</div>`;
 return{data,trin,
  start:(poser,link)=>`<div class="dstart">${LOGO(poser,'<div class="dbraet"></div>')}<div class="p stack" style="gap:18px"><div><h1>The Coffee Shelf</h1><p style="font-size:19px;margin-top:8px">Hold styr på dine bønner, og find ud af, hvordan du bedst kan lide at brygge dem.</p></div>
   <button class="btn h w" data-a="tur" data-v="0">Vis mig rundt</button><button class="btn o w" data-a="luk">Se mig om selv</button>
   <p class="dim sm">Det her er en demo. Kafferne, risterierne og caféerne på hylden er opdigtede, så prøv alt af. ${link?'Intet bliver gemt.':'Dine egne kaffer bliver ikke rørt.'}</p></div></div>`,
  slut:(link,lukker)=>`${lukker}<div class="p stack" style="gap:12px"><h1>Prøv det selv</h1><p style="margin-bottom:6px">Du kan ikke ødelægge noget her.</p>
-  ${[['bryg','Bryg en kop med uret','Kenya Nyeri på V60'],['log','Log en kop kaffe','Giv den stjerner, og se det næste råd'],['find','Find kaffe på kortet','Kaffebarer og risterier, by for by'],['aar','Se et kaffeår i tal','Årets favoritbønne, metode og bedste kop']].map(([v,a,c])=>`<button class="bru" data-a="demoproev" data-v="${v}"><span class="g"><b>${a}</b><br><span class="dim sm">${c}</span></span></button>`).join('')}
-  <button class="lnk" data-a="tur" data-v="0">Tag rundvisningen ${link?'':'igen'}</button>
+  ${[['bryg','Bryg en kop','Trin for trin med stempelkande'],['log','Giv en kop stjerner','Og få et råd til den næste'],['find','Find kaffe på kortet','Kaffebarer og risterier, by for by']].map(([v,a,c])=>`<button class="bru" data-a="demoproev" data-v="${v}"><span class="g"><b>${a}</b><br><span class="dim sm">${c}</span></span></button>`).join('')}
+  <button class="lnk" data-a="tur" data-v="0">Tag rundvisningen</button>
+  <p class="dim sm">Vil du nørde mere, er der flere opskrifter og værktøjer under Bryg.</p>
   <div class="kv" style="margin:14px 0 0">${link?`<h2>Vil du bruge appen?</h2><p>Det er den samme app, bare med en tom hylde. Den ligger i browseren, og dine data bliver på din egen telefon.</p><a class="btn h w" style="text-decoration:none" href="./">Start med dine egne bønner</a><p class="sm">Læg den på hjemmeskærmen, før du fylder den. På iPhone: åbn den i Safari, tryk Del og så Føj til hjemmeskærm.</p>`:`<h2>Færdig med demoen?</h2><button class="btn h w" data-a="demoslut">Tilbage til min egen app</button>`}</div>
   <h2 style="margin-top:22px">Det kan den ikke endnu</h2><p>Der er ikke noget login, og du kan ikke følge dine venner eller se, hvad andre drikker. Det er planen på sigt.</p>${link?'<p class="dim sm">Har du ris, ros eller en god idé, så skriv til den, du fik linket af.</p>':''}</div>`}
 })();
