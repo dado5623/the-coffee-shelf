@@ -70,7 +70,7 @@ details.fold{border-top:1px solid var(--line)}.fold>summary{display:flex;align-i
 /* log et bryg */
 .bk2 .btn{margin-right:10px}.hv summary{display:flex;align-items:center;gap:14px;min-height:64px}.hv h1{font-size:27px}.hv summary svg{flex:none}
 .lg .stj{justify-content:space-between}.lg .stj button{width:auto;flex:0 1 54px;height:54px;padding:0}.lg .stj svg{width:44px;height:44px}.lg .stal{flex:0 0 52px;text-align:right;margin:0}.lg .stal:empty{display:none}
-#baen{grid-template-columns:repeat(3,1fr);margin-top:10px}#baen button{justify-content:center;padding:4px 6px;text-align:center;line-height:1.2}#baen i{display:none}#baen button:last-child:nth-child(odd){grid-column:auto}
+#baen{grid-template-columns:repeat(3,1fr);margin-top:10px}#baen button{justify-content:center;padding:4px 6px;text-align:center;line-height:1.2}#baen i{display:none}#baen button:last-child:nth-child(odd){grid-column:auto}#baen button:last-child:nth-child(3n+1){grid-column:1/-1}
 @media(max-width:350px){#baen{grid-template-columns:1fr 1fr}.bk .kvt{font-size:54px}}
 
 .dine .g{min-width:0;flex:1}.dine .g :is(b,span){white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
