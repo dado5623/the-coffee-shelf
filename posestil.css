@@ -112,3 +112,5 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;heigh
 /* Tippet på log-siden */
 .tipb{padding:14px 16px;border-left:4px solid var(--hav)!important}.tipb b{font:700 19px Familjen}.tipb p{margin-top:4px}.tipb .btn{margin-top:12px}
 [data-stil=pose] .tipb .btn.o{--e:var(--bg)}
+/* Kværnen på det grønne kort og på opskriften. Hele linjen er en knap */
+.kvl{width:100%;min-height:48px;padding:6px 0;text-align:left;color:inherit;gap:14px}.kvl .g{min-width:0}.kvsk{flex:none;font-weight:700;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px}
