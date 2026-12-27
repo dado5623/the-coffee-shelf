@@ -23,7 +23,7 @@ const TIPKILDER={
 // Hvor sikkert kilderne ved det: H er flere kilder, der peger samme vej, M er ét forsøg eller en anerkendt kaffeperson, og L er én persons metode eller få brugere
 const SIKKER={H:'høj',M:'middel',L:'lav'};
 const MOTOR=(()=>{
-const FIL=['v60','neo','chemex','kalita','origami','orea','drip'],TRK=['aero','zuppa','french','switch','clever','cold'],fam=m=>m==='esp'||m==='flair'?'esp':m==='moka'?'moka':TRK.includes(m)?'trk':'fil',grp=m=>fam(m)==='esp'||m==='moka'?'e':'f';
+const FIL=['v60','neo','chemex','kalita','origami','orea','drip'],TRK=['aero','zuppa','zoxo','french','switch','clever','cold'],fam=m=>['esp','flair','zesp'].includes(m)?'esp':m==='moka'?'moka':TRK.includes(m)?'trk':'fil',grp=m=>fam(m)==='esp'||m==='moka'?'e':'f';
 // Hvad ét trin på et greb gør ved koppen, før man har lært den noget. E er udtrækket (minus er surt, plus er bittert), S er styrken, og U er ujævnt gennemløb.
 // fin: ét trin finere, r: 7 % mere kaffe til vandet, t: 3 grader varmere, s: mere trækketid, u: 12 % mere ud i koppen, b: længere bloom,
 // a: to uger ældre bønner, d: løb 15 % langsommere end ventet. Tallene er skøn ud fra kilderne, og bogstavet siger, hvor meget egne bryg må flytte dem
@@ -47,7 +47,7 @@ const TEK={
  k46mindre:{E:[.35,'L'],b:'Mindre vand i første hæld',k:['kas'],h:'I 4:6-metoden giver et lille første hæld mere sødme og mindre syre.'},
  k46flere:{S:[.4,'L'],E:[.15,'L'],b:'Flere hæld til sidst',k:['kas'],h:'I 4:6-metoden giver flere hæld en kraftigere kop.'}};
 const teknik=(m,X)=>{const{sur,over,toer,ujaevn,tynd,staerk,lys,k46,uklar}=X,A=[];if(m==='french'&&uklar)A.push('bund');if(fam(m)==='fil'&&m!=='drip'){if(toer||ujaevn||over)A.push('ro');else if(uklar)A.push('stoev');if(tynd)A.push('hoej');if(k46&&sur&&!over)A.push('k46mindre');if(k46&&tynd)A.push('k46flere')}
- if(fam(m)==='esp'&&(toer||ujaevn))A.push('fordel');if(m==='flair'&&lys&&sur)A.push('kammer');if(m==='moka'){if(over)A.push('varme');if(staerk)A.push('spaed')}if(m==='aero'&&over)A.push('skum');if(m==='zuppa'&&over)A.push('blid');return A};
+ if(fam(m)==='esp'&&(toer||ujaevn))A.push('fordel');if(m==='flair'&&lys&&sur)A.push('kammer');if(m==='moka'){if(over)A.push('varme');if(staerk)A.push('spaed')}if(m==='aero'&&over)A.push('skum');if((m==='zuppa'||m==='zoxo')&&over)A.push('blid');return A};
 // Hvorfor et greb virker, og hvem der siger det. op er retningen: finere, mere kaffe, varmere, længere og mere ud
 function regel(k,op,m,X){const f=fam(m),{sur,toer,ujaevn,staerk,tynd,lys,moerk,smag,flad,over,uklar,fyldig}=X,R=(h,s,...q)=>({h,s,k:q});
  // En flad kop mangler syre. I forsøgene fra UC Davis steg syren med styrken og faldt, når der blev trukket mere ud
