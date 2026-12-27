@@ -51,7 +51,7 @@ function data(d,forDage,nu=Date.now()){
 // Fem stop i hverdagssprog, så en helt ny kaffedrikker kan følge med. Coffee Compass, statistik og kværntal finder man selv
 const trin=()=>[
  {fane:'hylde',peg:'.hylde',t:'Her står dine bønner',p:'Du kan se, hvad du har derhjemme, og hvilken pose du skal bruge først.'},
- {fane:'bryg',vis:[{k:'ops',id:'v2'}],peg:'.trin',t:'Følg en opskrift',p:'Appen viser dig, hvad du skal gøre, og hvornår. Her er det en V60, som er nem og billig at starte med.'},
+ {fane:'bryg',vis:[{k:'ops',id:'v2'}],peg:'.tl',t:'Følg en opskrift',p:'Appen viser dig, hvad du skal gøre, og hvornår. Her er det en V60, som er nem og billig at starte med.'},
  {fane:'bryg',gor:'nylog',t:'Hvordan smagte den?',p:'Giv koppen stjerner. Var den for sur eller for bitter, så tryk på det.'},
  {fane:'hylde',vis:[{k:'kaffe',id:'nyeri',vis:'p2'}],peg:'.bk',t:'Få et råd til næste kop',p:'Den her blev for sur, så appen foreslår én ting at ændre. Når koppen smager godt, husker den, hvad du gjorde.'},
  {fane:'dagbog',db:'kopper',peg:'.kal',t:'Husk de gode kopper',p:'Alle dine kopper ligger i dagbogen. Du kan også gemme dem, du får på café.'}];
