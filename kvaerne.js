@@ -225,6 +225,8 @@ const KVREGN=(()=>{
 // Opskriftens maling som en plads på den fælles skala, så en grov 4:6 og en fin V60 ikke får det samme tal. Pladserne er et skøn,
 // holdt op mod tal fra bestemte opskrifter i KVOPS. Til espresso og mokkakande er ordene ment i forhold til det normale for metoden
 const MALSK=[[/^Finere end filter/,.8],[/^Finere end til varm/,.85],[/^Fin-middel/,.8],[/^Middelfin/,.95],[/^Middelgrov/,1.45],[/^Middel/,1.15],[/^Grov(,|$)/,1.6],[/^Fin(,|$)/,.55]],MALESP=[[/^Finere/,-.06],[/^Grovere, mod filter/,.45],[/^Grovere/,.15],[/^Lidt grovere/,.07],[/^Grov/,.3]];
+// Den anden vej: en plads på skalaen som et ord. Grænserne ligger midt mellem pladserne i MALSK, men grov begynder først tæt på stempelkanden
+const malNavn=s=>[[-.15,'Meget fin'],[.675,'Fin'],[.875,'Fin-middel'],[1.05,'Middelfin'],[1.3,'Middel'],[1.57,'Middelgrov'],[1.95,'Grov']].find(x=>s<x[0])?.[1]||'Meget grov';
 const opsSkala=(m,mal)=>{const f=L=>L.find(x=>x[0].test(mal||''))?.[1],R=KVREGN.R;if(m==='esp'||m==='flair'||m==='zesp'){const x=f(MALESP);return x==null?null:R.esp+x}if(m==='moka')return/^(Middel(,|$)|Lidt grovere)/.test(mal||'')?R.moka+.1:null;if(m==='cold'&&/^Grov/.test(mal||''))return 2;return f(MALSK)??null};
 // Finder brugerens egen kværn i databasen ud fra mærke og model. Et præcist match vinder, dernæst den længste model, så Encore ESP ikke bliver til Encore
 const kvFind=q=>{const r=x=>String(x||'').toLowerCase().replace(/ö/g,'o').replace(/[^a-z0-9]/g,''),m=r(q.mk),n=r(q.n);if(n.length<2)return null;
