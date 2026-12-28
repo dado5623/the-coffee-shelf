@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-27",
+ "opdateret": "2026-12-28",
  "kanaler": [
   {
    "h": "@jameshoffmann",
@@ -48,6 +48,12 @@
   }
  ],
  "videoer": [
+  {
+   "v": "-w61FJg4rcU",
+   "k": "UCMb0O2CdPBNi-QqPk5T3gsQ",
+   "t": "The Best Coffee Grinder Under £200",
+   "d": "2026-12-28"
+  },
   {
    "v": "xdloQWHHLjo",
    "k": "UC2cDae0GAy9ytVEmkFi4i5g",
@@ -379,12 +385,6 @@
    "d": "2026-10-04"
   },
   {
-   "v": "_WTtnmkpA0I",
-   "k": "UCMb0O2CdPBNi-QqPk5T3gsQ",
-   "t": "LIVE! The Fermentation Project Global Tasting",
-   "d": "2026-10-03"
-  },
-  {
    "v": "dmOMxxuVi3Y",
    "k": "UCRX8EMfveYR35Z8PGmlYnpw",
    "t": "Why I cannot love the Fellow Opus 2",
@@ -482,6 +482,12 @@
   }
  ],
  "nyheder": [
+  {
+   "t": "The 10 Most-Read Fresh Cup Stories of 2026",
+   "u": "https://freshcup.com/the-10-most-read-fresh-cup-stories-of-2026/",
+   "k": "Fresh Cup",
+   "d": "2026-12-28"
+  },
   {
    "t": "2026 in Review: New Commercial Espresso and Brewing Equipment",
    "u": "https://dailycoffeenews.com/2026/12/24/2026-in-review-new-commercial-espresso-and-brewing-equipment/",
@@ -714,12 +720,6 @@
    "t": "The Insider: Headlines from the Coffee Industry",
    "u": "https://www.baristamagazine.com/the-insider-headlines-from-the-coffee-industry-50/?utm_source=rss&utm_medium=rss&utm_campaign=the-insider-headlines-from-the-coffee-industry-50",
    "k": "Barista Magazine",
-   "d": "2026-12-11"
-  },
-  {
-   "t": "Hojicha’s Cafe Takeover Is Just Getting Started",
-   "u": "https://freshcup.com/hojichas-cafe-takeover-is-just-getting-started/",
-   "k": "Fresh Cup",
    "d": "2026-12-11"
   }
  ]
