@@ -114,3 +114,5 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;heigh
 [data-stil=pose] .tipb .btn.o{--e:var(--bg)}
 /* Kværnen på det grønne kort og på opskriften. Hele linjen er en knap */
 .kvl{width:100%;min-height:48px;padding:6px 0;text-align:left;color:inherit;gap:14px}.kvl .g{min-width:0}.kvsk{flex:none;font-weight:700;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px}
+/* Menuen med opskrifter ligner feltet med kaffen, men åbner en side, hvor der er plads til en linje om hver */
+.opsf{display:grid;gap:5px;font-size:14px;font-weight:600;margin-top:14px}.vaelger{width:100%;min-height:48px;padding:10px 34px 10px 12px;text-align:left;font-size:16px;font-weight:400;border-bottom:1.5px solid var(--ink);background:linear-gradient(45deg,transparent 50%,currentColor 50%) right 18px center/6px 6px no-repeat,linear-gradient(-45deg,transparent 50%,currentColor 50%) right 12px center/6px 6px no-repeat var(--etiket)}.vaelger>span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}

@@ -5,7 +5,7 @@
 // est: true = kilden giver ikke alle klokkeslæt, så trinene er vejledende. tag: vm, let, is, stor
 const METODER=[
  {id:'v60',n:'V60'},
- {id:'neo',n:'V60 Neo',o:'Vandet løber hurtigere igennem end i en almindelig V60. Bruger du en V60-opskrift, så prøv at kværne lidt finere.'},
+ {id:'neo',n:'V60 Neo',o:'Vandet løber hurtigere igennem end i en almindelig V60. V60-opskrifterne i menuen er derfor sat til at kværne lidt finere.'},
  {id:'drip',n:'Kaffemaskine',o:'Til maskiner med filter, fx Melitta Excellent og Moccamaster. Maskinen styrer selv vandets temperatur, så du retter smagen med kværnen og mængden af kaffe.'},
  {id:'aero',n:'AeroPress'},
  {id:'zuppa',n:'Zuppa på AeroPress'},
