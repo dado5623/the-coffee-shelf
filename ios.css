@@ -1,6 +1,6 @@
 /* Appens udseende efter iOS: grupperede kort på en lys flade, runde knapper, en fast menu og ark nedefra. Alle flader er massive, intet er gennemsigtigt.
    Filen ligger sidst og retter app.css og posestil.css */
-:root[data-stil=pose]{--bg:light-dark(#f2f2f4,#000);--kort:light-dark(#fff,#1c1c1e);--etiket:var(--kort);--top:var(--kort);--ink:light-dark(#111412,#fff);--dim:light-dark(#5f6264,#9a9aa0);--line:light-dark(#dcdce0,#3a3a3d);--knap:light-dark(#e4e4e8,#2c2c2e);--skov:light-dark(#1c5a41,#8fd0ae);--paa:light-dark(#fff,#0b1f16);--hav:#e08a3c;--rund:12px;--hj:26px;
+:root[data-stil=pose]{--bg:light-dark(#f2f2f4,#000);--kort:light-dark(#fff,#1c1c1e);--etiket:var(--kort);--top:var(--kort);--ink:light-dark(#111412,#fff);--dim:light-dark(#5f6264,#9a9aa0);--line:light-dark(#dcdce0,#3a3a3d);--knap:light-dark(#e4e4e8,#2c2c2e);--skov:light-dark(#1c5a41,#8fd0ae);--paa:light-dark(#fff,#0b1f16);--hav:#e08a3c;--rund:12px;--hj:26px;--skil:light-dark(#b9b9bd,#545458);--valgt:light-dark(#fff,#636366);
  --kant:0 0 0 .5px light-dark(#0002,#fff3),0 3px 12px light-dark(#0000001a,#0009)}
 body{font:400 17px/1.38 -apple-system,system-ui,sans-serif;letter-spacing:-.015em;-webkit-font-smoothing:antialiased}
 h1,h2,h3{letter-spacing:-.022em}h1{font-size:34px}h2{font-size:22px}h3{font-size:17px;font-weight:600}.sm{font-size:15px}.p{padding-inline:16px}
@@ -20,7 +20,7 @@ main{padding-top:calc(env(safe-area-inset-top) + 14px)}
 /* knapper og valg */
 [data-stil=pose] .btn:not(#x){border-radius:28px;min-height:52px;font-size:17px;font-weight:600;letter-spacing:-.015em}[data-stil=pose] .btn.lille:not(#x){min-height:44px;padding-inline:16px;font-size:16px}[data-stil=pose] .btn.gemk.rundk:not(#x){padding:0}
 [data-stil=pose] :is(.chip,.balg button):not(#x){border-radius:22px;min-height:44px;font-size:15px;font-weight:550}.chip svg{border-radius:50%}
-[data-stil=pose] .seg{margin:14px 16px 0;padding:3px;gap:0;border:0;background:var(--knap);border-radius:22px}[data-stil=pose] .seg button:not(#x){min-height:38px;border-radius:19px;font-size:15px;color:var(--ink);--e:transparent}[data-stil=pose] .seg button[aria-pressed=true]:not(#x){--e:light-dark(#fff,#636366);box-shadow:0 1px 4px #0002}
+[data-stil=pose] .seg{margin:14px 16px 0;padding:3px;gap:0;border:0;background:var(--knap);border-radius:22px}[data-stil=pose] .seg button:not(#x){min-height:38px;border-radius:19px;font-size:15px;color:var(--ink);--e:transparent}[data-stil=pose] .seg button[aria-pressed=true]:not(#x){--e:var(--valgt);box-shadow:0 1px 4px #0002}
 .seg button{position:relative}.seg button::after{content:"";position:absolute;inset:-5px 0}
 /* kort og lister */
 [data-stil=pose] :is(.kasse,.bru,.eks,.notp,.valg button,.afs summary,.aarb,.kvalgt):not(#x){border-radius:var(--hj)}
@@ -34,7 +34,7 @@ main{padding-top:calc(env(safe-area-inset-top) + 14px)}
 :is(.db,.br,.pl){padding-inline:16px;width:100%}.pl{padding-block:12px}
 .ops:not(.ops + .ops),.db:not(.db + .db),.br:not(.br + .br),.pl:not(.pl + .pl),.sw:not(.sw + .sw){border-top-left-radius:var(--hj);border-top-right-radius:var(--hj);margin-top:10px}
 .ops:not(:has(+ .ops)),.db:not(:has(+ .db)),.br:not(:has(+ .br)),.pl:not(:has(+ .pl)),.sw:not(:has(+ .sw)){border-bottom-left-radius:var(--hj);border-bottom-right-radius:var(--hj)}
-:is(.ops + .ops,.db + .db,.br + .br,.pl + .pl,.sw + .sw)::before{content:"";position:absolute;z-index:1;top:0;right:16px;left:var(--ind,16px);height:1px;transform:scaleY(.5);background:light-dark(#b9b9bd,#545458)}
+:is(.ops + .ops,.db + .db,.br + .br,.pl + .pl,.sw + .sw)::before{content:"";position:absolute;z-index:1;top:0;right:16px;left:var(--ind,16px);height:1px;transform:scaleY(.5);background:var(--skil)}
 .ops:has(>svg:first-child){--ind:82px}.ops>svg:first-child{width:52px;height:52px;border-radius:12px}.ops .dim{line-height:1.3}
 .sw{width:calc(100% - 32px);margin-inline:16px}.swf{background:var(--kort);padding-left:16px}.swf .vb,.vid .vb,.vvalg{border-radius:14px}
 .kvalgt .ops{margin-top:0!important}
@@ -108,7 +108,7 @@ svg[width="64"][height="64"],.mi[width="72"]{border-radius:14px}
 .so .swa .sw-fav{background:#a8590f}.so .swa .sw-slet{background:#b3261e}.so.traek{background:#a8590f}.so:not(.traek) .swa{visibility:hidden}
 [data-stil=pose] .btn.slet:not(#x){--e:#b3261e;color:#fff}
 /* valg af kaffe og opskrift øverst på metodens side */
-.mvalg{margin:16px 16px 0;background:var(--kort);border-radius:var(--hj);overflow:hidden}.mvalg>*{display:flex;align-items:center;width:100%;min-height:52px;padding:0 16px;text-align:left;position:relative}.mvalg>*+*{border-top:.5px solid light-dark(#b9b9bd,#545458)}.mvalg span{flex:0 0 82px;color:var(--dim)}
+.mvalg{margin:16px 16px 0;background:var(--kort);border-radius:var(--hj);overflow:hidden}.mvalg>*{display:flex;align-items:center;width:100%;min-height:52px;padding:0 16px;text-align:left;position:relative}.mvalg>*+*{border-top:.5px solid var(--skil)}.mvalg span{flex:0 0 82px;color:var(--dim)}
 .mvalg :is(b,select){flex:1;min-width:0;font-weight:500;font-size:17px}.mvalg b{padding:12px 24px 12px 0}[data-stil=pose] .mvalg select:not(#x){background-color:transparent;padding:0 24px 0 0;min-height:52px;border-radius:0;appearance:none;-webkit-appearance:none;background-image:none;text-overflow:ellipsis}
 .mvalg>:is(label,button)::after{content:"";position:absolute;right:20px;top:50%;width:8px;height:8px;margin-top:-6px;border:solid var(--dim);border-width:0 2px 2px 0;transform:rotate(45deg);pointer-events:none}
 .mraad{color:#fff;background:light-dark(#17402f,#143a2a);margin-top:14px}
@@ -116,3 +116,6 @@ body:not(.paatur):has(.lag .ufod) #toast{bottom:calc(env(safe-area-inset-bottom)
 
 .rude strong{font-weight:600;color:var(--ink);white-space:nowrap}.rude[aria-expanded=true]{box-shadow:inset 0 0 0 2.5px var(--skov)}p.tpv{margin-top:10px}
 .tpk{background:var(--kort);border-radius:22px;padding:14px 16px;gap:12px}[data-stil=pose] .tpk .step{background:var(--bg)}.tpk .kvl{border-top:.5px solid var(--line);padding-top:12px}.tpk .to{gap:8px}.tpb{display:flex;align-items:center;justify-content:center;gap:8px;min-width:0}.tpb svg{flex:none;width:28px;height:28px;border-radius:7px}
+/* Den mørkegrå udgave af det mørke tema, med farverne fra før iOS-designet. Den lyse halvdel er den samme som ovenfor */
+:root[data-stil=pose][data-moerk=graa]{--bg:light-dark(#f2f2f4,#1c201e);--kort:light-dark(#fff,#2a302d);--ink:light-dark(#111412,#e9ede8);--dim:light-dark(#5f6264,#a5afa8);--line:light-dark(#dcdce0,#434c47);--knap:light-dark(#e4e4e8,#363e3a);--skil:light-dark(#b9b9bd,#525c57);--valgt:light-dark(#fff,#66726c)}
+[data-moerk=graa] .lag:has(>.in>.bar>[aria-label=Luk]){--bg:light-dark(#f2f2f4,#252a28);--kort:light-dark(#fff,#323936);--knap:light-dark(#e0e0e5,#3f4844)}
