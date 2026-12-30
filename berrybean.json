@@ -1,5 +1,6 @@
 {
  "opdateret": "2026-12-30",
+ "priser": "2026-12-30",
  "kaffer": [
   {
    "no": 99,
@@ -49,7 +50,26 @@
    "url": "https://www.berrybean.dk/02-7300-peru-aprocassi-cooperative-koffeinfri",
    "rec": null,
    "foerst": "2026-12-22",
-   "sidst": "2026-12-30"
+   "sidst": "2026-12-30",
+   "str": [
+    {
+     "g": 250,
+     "kr": 87.5,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 150,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 289,
+     "lager": true
+    }
+   ],
+   "lager": true,
+   "kom": "2021-10-01"
   },
   {
    "no": 96,
@@ -85,7 +105,26 @@
    "url": "https://www.berrybean.dk/02-1200-super-decaf-mexico-koffeinfri-espresso-kaffe",
    "rec": null,
    "foerst": "2026-12-22",
-   "sidst": "2026-12-30"
+   "sidst": "2026-12-30",
+   "str": [
+    {
+     "g": 250,
+     "kr": 87.5,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 150,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 289,
+     "lager": true
+    }
+   ],
+   "lager": true,
+   "kom": "2021-10-01"
   },
   {
    "no": 82,
@@ -123,7 +162,16 @@
     }
    },
    "foerst": "2026-12-22",
-   "sidst": "2026-12-30"
+   "sidst": "2026-12-30",
+   "str": [
+    {
+     "g": 250,
+     "kr": 109,
+     "lager": true
+    }
+   ],
+   "lager": true,
+   "kom": "2021-10-01"
   },
   {
    "no": 80,
@@ -142,7 +190,16 @@
     }
    },
    "foerst": "2026-12-22",
-   "sidst": "2026-12-30"
+   "sidst": "2026-12-30",
+   "str": [
+    {
+     "g": 250,
+     "kr": 89,
+     "lager": true
+    }
+   ],
+   "lager": true,
+   "kom": "2021-10-01"
   },
   {
    "no": 68,
@@ -154,7 +211,26 @@
    "url": "https://www.berrybean.dk/02-1700-colombia-majestic-excelso",
    "rec": null,
    "foerst": "2026-12-22",
-   "sidst": "2026-12-30"
+   "sidst": "2026-12-30",
+   "str": [
+    {
+     "g": 250,
+     "kr": 87.5,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 160,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 299,
+     "lager": true
+    }
+   ],
+   "lager": true,
+   "kom": "2023-03-14"
   },
   {
    "no": 67,
@@ -166,7 +242,26 @@
    "url": "https://www.berrybean.dk/02-4100-kenya-aa-top-mutero-estate-filterkaffe",
    "rec": null,
    "foerst": "2026-12-22",
-   "sidst": "2026-12-30"
+   "sidst": "2026-12-30",
+   "str": [
+    {
+     "g": 250,
+     "kr": 97.5,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 180,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 349,
+     "lager": true
+    }
+   ],
+   "lager": true,
+   "kom": "2021-10-01"
   },
   {
    "no": 66,
@@ -184,7 +279,26 @@
     }
    },
    "foerst": "2026-12-22",
-   "sidst": "2026-12-30"
+   "sidst": "2026-12-30",
+   "str": [
+    {
+     "g": 250,
+     "kr": 77.5,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 140,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 259,
+     "lager": true
+    }
+   ],
+   "lager": true,
+   "kom": "2022-07-08"
   },
   {
    "no": 64,
@@ -196,7 +310,26 @@
    "url": "https://www.berrybean.dk/02-6500-etiopien-sidamo-okologisk-filterkaffe",
    "rec": null,
    "foerst": "2026-12-22",
-   "sidst": "2026-12-30"
+   "sidst": "2026-12-30",
+   "str": [
+    {
+     "g": 250,
+     "kr": 77.5,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 130,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 249,
+     "lager": true
+    }
+   ],
+   "lager": true,
+   "kom": "2021-10-01"
   },
   {
    "no": 63,
@@ -208,7 +341,26 @@
    "url": "https://www.berrybean.dk/02-6000-brasilien-fazenda-bela-dutra-okologisk-filterkaffe",
    "rec": null,
    "foerst": "2026-12-22",
-   "sidst": "2026-12-30"
+   "sidst": "2026-12-30",
+   "str": [
+    {
+     "g": 250,
+     "kr": 65,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 125,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 239,
+     "lager": true
+    }
+   ],
+   "lager": true,
+   "kom": "2022-07-13"
   },
   {
    "no": 61,
@@ -220,7 +372,26 @@
    "url": "https://www.berrybean.dk/02-1400-guatemala-antigua-los-volcanes-filterkaffe",
    "rec": null,
    "foerst": "2026-12-22",
-   "sidst": "2026-12-30"
+   "sidst": "2026-12-30",
+   "str": [
+    {
+     "g": 250,
+     "kr": 77.5,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 130,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 249,
+     "lager": true
+    }
+   ],
+   "lager": true,
+   "kom": "2021-10-01"
   },
   {
    "no": 31,
@@ -232,7 +403,26 @@
    "url": "https://www.berrybean.dk/02-7200-peru-espresso-valle-verde-okologisk",
    "rec": null,
    "foerst": "2026-12-22",
-   "sidst": "2026-12-30"
+   "sidst": "2026-12-30",
+   "str": [
+    {
+     "g": 250,
+     "kr": 77.5,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 130,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 249,
+     "lager": true
+    }
+   ],
+   "lager": true,
+   "kom": "2021-10-01"
   },
   {
    "no": 30,
@@ -244,7 +434,26 @@
    "url": "https://www.berrybean.dk/02-8900-tanzania-kijana-giza-espresso-pb",
    "rec": null,
    "foerst": "2026-12-22",
-   "sidst": "2026-12-30"
+   "sidst": "2026-12-30",
+   "str": [
+    {
+     "g": 250,
+     "kr": 67.5,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 120,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 219,
+     "lager": true
+    }
+   ],
+   "lager": true,
+   "kom": "2022-08-09"
   },
   {
    "no": 29,
@@ -256,7 +465,26 @@
    "url": "https://www.berrybean.dk/02-6300-brasilien-fazenda-bela-dutra-okologisk-espresso",
    "rec": null,
    "foerst": "2026-12-22",
-   "sidst": "2026-12-30"
+   "sidst": "2026-12-30",
+   "str": [
+    {
+     "g": 250,
+     "kr": 70,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 135,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 249,
+     "lager": true
+    }
+   ],
+   "lager": true,
+   "kom": "2021-10-01"
   },
   {
    "no": 28,
@@ -268,7 +496,26 @@
    "url": "https://www.berrybean.dk/02-6100-hitam-okologisk-blend-espresso",
    "rec": null,
    "foerst": "2026-12-22",
-   "sidst": "2026-12-30"
+   "sidst": "2026-12-30",
+   "str": [
+    {
+     "g": 250,
+     "kr": 77.5,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 140,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 259,
+     "lager": true
+    }
+   ],
+   "lager": true,
+   "kom": "2021-10-01"
   },
   {
    "no": 27,
@@ -280,7 +527,26 @@
    "url": "https://www.berrybean.dk/02-3400-espresso-napoli",
    "rec": null,
    "foerst": "2026-12-22",
-   "sidst": "2026-12-30"
+   "sidst": "2026-12-30",
+   "str": [
+    {
+     "g": 250,
+     "kr": 67.5,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 110,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 209,
+     "lager": true
+    }
+   ],
+   "lager": true,
+   "kom": "2021-10-01"
   },
   {
    "no": 26,
@@ -292,7 +558,26 @@
    "url": "https://www.berrybean.dk/02-3100-etiopen-yirgacheffe-espresso",
    "rec": null,
    "foerst": "2026-12-22",
-   "sidst": "2026-12-30"
+   "sidst": "2026-12-30",
+   "str": [
+    {
+     "g": 250,
+     "kr": 95,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 159,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 289,
+     "lager": true
+    }
+   ],
+   "lager": true,
+   "kom": "2021-06-24"
   },
   {
    "no": 25,
@@ -304,7 +589,26 @@
    "url": "https://www.berrybean.dk/02-2600-guatemala-antigua-los-volcanes-espresso",
    "rec": null,
    "foerst": "2026-12-22",
-   "sidst": "2026-12-30"
+   "sidst": "2026-12-30",
+   "str": [
+    {
+     "g": 250,
+     "kr": 77.5,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 140,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 259,
+     "lager": true
+    }
+   ],
+   "lager": true,
+   "kom": "2021-06-24"
   },
   {
    "no": 24,
@@ -316,7 +620,26 @@
    "url": "https://www.berrybean.dk/02-0400-super-crema-okologisk-espresso",
    "rec": null,
    "foerst": "2026-12-22",
-   "sidst": "2026-12-30"
+   "sidst": "2026-12-30",
+   "str": [
+    {
+     "g": 250,
+     "kr": 77.5,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 130,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 249,
+     "lager": true
+    }
+   ],
+   "lager": true,
+   "kom": "2021-06-24"
   },
   {
    "no": 23,
@@ -328,7 +651,26 @@
    "url": "https://www.berrybean.dk/02-0300-kaffemekka-super-crema-espresso",
    "rec": null,
    "foerst": "2026-12-22",
-   "sidst": "2026-12-30"
+   "sidst": "2026-12-30",
+   "str": [
+    {
+     "g": 250,
+     "kr": 67.5,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 120,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 219,
+     "lager": true
+    }
+   ],
+   "lager": true,
+   "kom": "2021-06-24"
   },
   {
    "no": 22,
@@ -340,7 +682,26 @@
    "url": "https://www.berrybean.dk/02-0200-super-aroma-okologisk-espresso",
    "rec": null,
    "foerst": "2026-12-22",
-   "sidst": "2026-12-30"
+   "sidst": "2026-12-30",
+   "str": [
+    {
+     "g": 250,
+     "kr": 77.5,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 130,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 249,
+     "lager": true
+    }
+   ],
+   "lager": true,
+   "kom": "2021-06-24"
   },
   {
    "no": 21,
@@ -352,7 +713,26 @@
    "url": "https://www.berrybean.dk/02-0100-super-aroma-espresso",
    "rec": null,
    "foerst": "2026-12-22",
-   "sidst": "2026-12-30"
+   "sidst": "2026-12-30",
+   "str": [
+    {
+     "g": 250,
+     "kr": 67.5,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 120,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 219,
+     "lager": true
+    }
+   ],
+   "lager": true,
+   "kom": "2022-05-31"
   },
   {
    "no": 12,
@@ -364,7 +744,26 @@
    "url": "https://www.berrybean.dk/02-1500-kifaru-no-12-pb-filter",
    "rec": null,
    "foerst": "2026-12-22",
-   "sidst": "2026-12-30"
+   "sidst": "2026-12-30",
+   "str": [
+    {
+     "g": 250,
+     "kr": 67.5,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 120,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 229,
+     "lager": true
+    }
+   ],
+   "lager": true,
+   "kom": "2021-10-01"
   },
   {
    "no": 10,
@@ -376,7 +775,16 @@
    "url": "https://www.berrybean.dk/02-6900-kifaru-no-10-mbuni-anarobic",
    "rec": null,
    "foerst": "2026-12-22",
-   "sidst": "2026-12-30"
+   "sidst": "2026-12-30",
+   "str": [
+    {
+     "g": 250,
+     "kr": 125,
+     "lager": true
+    }
+   ],
+   "lager": true,
+   "kom": "2026-10-08"
   },
   {
    "no": 8,
@@ -388,7 +796,26 @@
    "url": "https://www.berrybean.dk/02-2000-kifaru-no-8-nordic-espresso-tanzania",
    "rec": null,
    "foerst": "2026-12-22",
-   "sidst": "2026-12-30"
+   "sidst": "2026-12-30",
+   "str": [
+    {
+     "g": 250,
+     "kr": 71.5,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 130,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 239,
+     "lager": true
+    }
+   ],
+   "lager": true,
+   "kom": "2021-06-24"
   },
   {
    "no": 7,
@@ -400,7 +827,26 @@
    "url": "https://www.berrybean.dk/02-0900-kifaru-no-7-classic-espresso",
    "rec": null,
    "foerst": "2026-12-22",
-   "sidst": "2026-12-30"
+   "sidst": "2026-12-30",
+   "str": [
+    {
+     "g": 250,
+     "kr": 71.5,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 130,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 239,
+     "lager": true
+    }
+   ],
+   "lager": true,
+   "kom": "2022-05-31"
   },
   {
    "no": 6,
@@ -412,7 +858,26 @@
    "url": "https://www.berrybean.dk/02-0700-kifaru-no-6-nordic-filter-tanzania",
    "rec": null,
    "foerst": "2026-12-22",
-   "sidst": "2026-12-30"
+   "sidst": "2026-12-30",
+   "str": [
+    {
+     "g": 250,
+     "kr": 67.5,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 120,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 229,
+     "lager": true
+    }
+   ],
+   "lager": true,
+   "kom": "2021-10-01"
   },
   {
    "no": 5,
@@ -424,7 +889,26 @@
    "url": "https://www.berrybean.dk/02-0800-kifaru-no-5-classic-crema",
    "rec": null,
    "foerst": "2026-12-22",
-   "sidst": "2026-12-30"
+   "sidst": "2026-12-30",
+   "str": [
+    {
+     "g": 250,
+     "kr": 67.5,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 120,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 219,
+     "lager": true
+    }
+   ],
+   "lager": true,
+   "kom": "2022-05-31"
   },
   {
    "no": 4,
@@ -436,7 +920,26 @@
    "url": "https://www.berrybean.dk/02-1100-kifaru-no-4-espresso",
    "rec": null,
    "foerst": "2026-12-22",
-   "sidst": "2026-12-30"
+   "sidst": "2026-12-30",
+   "str": [
+    {
+     "g": 250,
+     "kr": 67.5,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 110,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 209,
+     "lager": true
+    }
+   ],
+   "lager": true,
+   "kom": "2022-05-31"
   },
   {
    "no": 3,
@@ -448,7 +951,26 @@
    "url": "https://www.berrybean.dk/02-1000-kifaru-no-3-standard-filter",
    "rec": null,
    "foerst": "2026-12-22",
-   "sidst": "2026-12-30"
+   "sidst": "2026-12-30",
+   "str": [
+    {
+     "g": 250,
+     "kr": 61.5,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 110,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 205,
+     "lager": true
+    }
+   ],
+   "lager": true,
+   "kom": "2022-05-31"
   }
  ]
 }
