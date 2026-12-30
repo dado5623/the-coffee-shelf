@@ -49,7 +49,7 @@ label.f,.opsf{font-weight:500}
 details.fold{border:0;background:var(--kort);border-radius:var(--hj);padding:0 18px}.fold>summary b{font-weight:600}.fold :is(input:not([type=checkbox],[type=range]),select,textarea):not(#x){background-color:var(--bg)}
 /* hylden */
 .hylde{margin-top:22px}.hylde.frys,.hylde.tur{border-radius:32px;padding:18px 0 16px}.hylde.frys+.hylde.frys,.hylde.tur+.hylde.tur{margin-top:10px}
-.reol{margin-inline:16px;border-radius:14px 14px 0 0}
+.reol{margin-inline:16px}
 /* bryg */
 [data-stil=pose] .dine{gap:8px}[data-stil=pose] .dine button{min-height:60px}.dine svg.mi{width:60px;height:60px}.dine .g b{font-size:17px;font-weight:650}
 .metg svg.mi{border-radius:24%}.metg.f4{gap:16px 14px}.metg.f4 button{font-weight:500}.metg button[aria-pressed=true] svg{border-radius:24%}
@@ -76,7 +76,6 @@ details.fold{border:0;background:var(--kort);border-radius:var(--hj);padding:0 1
 .kal{gap:5px;background:var(--kort);border-radius:var(--hj);padding:14px 14px 16px}[data-stil=pose] .kd:not(#x){border-radius:11px}.kd.har b{border-radius:0 0 8px 0}.kd:not(.har){background:none;box-shadow:none}.kd:not(.har) b{position:static;margin:auto;font-size:15px;font-weight:500}.kd.idag{outline-color:var(--skov);outline-offset:1.5px}
 .db{padding-block:11px;--ind:110px}.db>:is(svg,img){border-radius:11px}.kofm{border-radius:6px}
 /* demo */
-.dhylde{border-radius:14px 14px 0 0}
 /* øvrige */
 .kal.p{margin-inline:16px}
 [data-stil=pose] .tipb:not(#x){border-left:0!important}
