@@ -119,3 +119,8 @@ body:not(.paatur):has(.lag .ufod) #toast{bottom:calc(env(safe-area-inset-bottom)
 /* Den mørkegrå udgave af det mørke tema, med farverne fra før iOS-designet. Den lyse halvdel er den samme som ovenfor */
 :root[data-stil=pose][data-moerk=graa]{--bg:light-dark(#f2f2f4,#1c201e);--kort:light-dark(#fff,#2a302d);--ink:light-dark(#111412,#e9ede8);--dim:light-dark(#5f6264,#a5afa8);--line:light-dark(#dcdce0,#434c47);--knap:light-dark(#e4e4e8,#363e3a);--skil:light-dark(#b9b9bd,#525c57);--valgt:light-dark(#fff,#66726c)}
 [data-moerk=graa] .lag:has(>.in>.bar>[aria-label=Luk]){--bg:light-dark(#f2f2f4,#252a28);--kort:light-dark(#fff,#323936);--knap:light-dark(#e0e0e5,#3f4844)}
+
+/* Ny kaffe til dig, ønskeliste og fravalg */
+.nkr{gap:4px;padding:12px 6px 12px 16px;--ind:82px}.nkb{gap:14px;min-width:0;text-align:left;color:inherit;align-items:flex-start}.nkb>svg{width:52px;height:52px;border-radius:12px}.nkb>.g,.nkr>.g{display:grid;gap:2px;min-width:0}.nkn{font-size:17px;line-height:1.25;overflow-wrap:anywhere}
+.nkh{color:var(--skov);font-weight:600}.nku{color:var(--fejl)}.nkk{flex:none;display:flex;flex-direction:column}.nkk .ic{color:var(--dim)}.oenk[aria-pressed=true]{color:var(--hav)}.oer{padding:14px 16px}.oer .nkb{width:100%}.oek{gap:8px;margin-top:12px}.oek .btn{padding-inline:8px;text-align:center;text-decoration:none}#nejp[hidden]{display:none}
+.ops.nkr{display:flex;align-items:center}.ops .nkb{display:flex;gap:14px}.nkk{align-self:center}
