@@ -541,8 +541,9 @@ const gemK=n=>`<button class="btn h lille gemk" form="gf">${n||'Gem'}</button>`;
 const bar=(h='',lukTxt='back')=>`<div class="bar"><button class="ic" data-a="luk" aria-label="${lukTxt==='x'?'Luk':'Tilbage'}">${ic(lukTxt)}</button><div class="row">${h}</div></div>`;
 
 const bakTid=()=>{if(D.demo||NY||DEMO)return'';const n=D.kaffe.length+alleLog().length+D.kopper.length;if(n<5||(D.aendret||0)<=(D.baknr||0)+4)return'';if(D.bakdato&&dage(D.bakdato,iso())<14)return'';return`<section class="p" style="margin-top:20px"><div class="kasse"><b>${D.bakdato&&!D.baksoevn?'Det er over to uger siden, du gemte en backup':'Dine data ligger kun på telefonen'}</b><p class="dim sm" style="margin-top:2px">Gem en backup, så du ikke mister dem, hvis telefonen går i stykker.</p><div class="row" style="margin-top:10px;gap:8px"><button class="btn g lille" data-a="baknu">Gem backup</button><button class="btn o g lille" data-a="baksenere">Senere</button></div></div></section>`};
-function aarBjaelke(){ const md=iso().slice(5,7),yy=md==='12'?iso().slice(0,4):md==='01'?(+iso().slice(0,4)-1)+'':'';
-return yy&&aar().includes(yy)?`<div class="p" style="margin-top:18px"><button class="aarb" data-a="aar" data-v="${yy}"><b>Dit kaffeår ${yy}</b><span>Se det</span></button></div>`:''}
+// Kaffeåret 2026 står nederst i dagbogen. De næste år står øverst
+function aarBjaelke(ned=0){ const md=iso().slice(5,7),yy=md==='12'?iso().slice(0,4):md==='01'?(+iso().slice(0,4)-1)+'':'';
+return yy&&(yy==='2026')===!!ned&&aar().includes(yy)?`<div class="p" style="margin-top:${ned?28:18}px"><button class="aarb" data-a="aar" data-v="${yy}"><b>Dit kaffeår ${yy}</b><span>Se det</span></button></div>`:''}
 // Log en kop kaffe: bønne, metode og gram er valgt på forhånd ud fra den seneste kop. Kaffe på frost er kun med, når der ikke er andet
 function kopValg(){const A=aktive(),U=A.filter(p=>!frys(p));return[...new Set((U.length?U:A).map(p=>p.kid))].filter(kaffe).flatMap(id=>{const L=pladser(id);return L.map(n=>({id,n,t:sidstFra(id,n),fl:L.length>1}))}).sort((a,b)=>b.t-a.t)}
 const kopGram=(kid,m)=>{const L=[...D.log].filter(l=>l.m===m&&l.c).sort((a,b)=>b.ts-a.ts),v=kid&&kaffe(kid)?.vane;return(L.find(l=>l.kid===kid)||(v?.m===m?v:null)||L[0]||{c:m==='esp'?18:['drip','french'].includes(m)?30:15}).c};
@@ -579,12 +580,12 @@ function sortPoser(st){const k=p=>kaffe(p.kid)||{name:'Ukendt'},o=D.bvend?-1:1,d
   f={alder:sidst(p=>alder(p)?.ude,(a,b)=>b-a),gram:sidst(rest,(a,b)=>a-b),navn:(a,b)=>o*navn(a,b),rist:sidst(p=>k(p).roaster||null,da)}[D.bsort];
  return st.flatMap(({s,P})=>P.map(p=>({p,s}))).sort((a,b)=>f(a,b)||navn(a,b))}
 const sortTop=()=>`<div class="p row" style="margin-top:18px;gap:14px"><select data-c="bsort" aria-label="Sortér listen" style="flex:1;min-width:0"><option value="">Sortér efter plads</option>${Object.entries(BSORT).map(([k,[n]])=>`<option value="${k}"${D.bsort===k?' selected':''}>Sortér efter ${n.toLowerCase()}</option>`).join('')}</select>${BSORT[D.bsort]?`<button class="lnk" style="flex:none" data-a="bvend" aria-label="${BSORT[D.bsort][D.bvend?2:1]}. Vend rækkefølgen">${BSORT[D.bsort][D.bvend?2:1]}</button>`:''}</div>`;
-function visHylde(){const A=aktive(),g=A.reduce((s,p)=>s+rest(p),0),foerst=hylder(A).st.findIndex(x=>x.P.length),soeg=t=>D.kaffe.length?`<div class="p" style="margin-top:${t}px"><input id="kq" type="search" placeholder="Søg i alle dine kaffer" aria-label="Søg i alle dine kaffer" value="${esc(KQ)}"></div>`:'';
+function visHylde(){const A=aktive(),g=A.reduce((s,p)=>s+rest(p),0),foerst=hylder(A).st.findIndex(x=>x.P.length),soeg=t=>D.bvis&&D.kaffe.length?`<div class="p" style="margin-top:${t}px"><input id="kq" type="search" placeholder="Søg i alle dine kaffer" aria-label="Søg i alle dine kaffer" value="${esc(KQ)}"></div>`:'';
  return`<header class="p row sp"><h1 style="white-space:nowrap;font-size:min(30px,7vw)">The Coffee Shelf</h1>${migIkon()}</header>
- <p class="p dim">${A.length?`${dk(g/1000,2)} kg kaffe i ${A.length} ${A.length===1?'pose':'poser'}`:'Du har ingen bønner endnu.'}</p>${D.kaffe.length?visSeg():''}${A.length?'':`<div class="p stack" style="margin-top:18px"><button class="btn h w" data-a="scan">Tilføj din første kaffe</button><button class="btn o w" data-a="tab" data-v="bryg">Bryg uden at tilføje noget</button></div>`}
+ <p class="p dim">${A.length?`${dk(g/1000,2)} kg kaffe i ${A.length} ${A.length===1?'pose':'poser'}`:'Du har ingen bønner endnu.'}</p>${A.length?'':`<div class="p stack" style="margin-top:18px"><button class="btn h w" data-a="scan">Tilføj din første kaffe</button><button class="btn o w" data-a="tab" data-v="bryg">Bryg uden at tilføje noget</button></div>`}
  ${D.demo?`<div class="eks row sp"><span>Det her er eksempler.</span><button class="lnk" data-a="ryd">Fjern eksemplerne</button></div>`:''}
  ${gemFejl?`<section class="p" style="margin-top:18px"><div class="kasse" style="box-shadow:inset 5px 0 var(--fejl)"><b>Det sidste er ikke gemt</b><p class="sm">Telefonen har ikke mere plads til appen. Gem en backup nu, før du lukker den.</p><button class="btn w" style="margin-top:10px" data-a="baknu">Gem backup</button></div></section>`:''}${hurtig(A)}${visKladder()}${vandKort()}${foerst<0?snartTom():''}${bakTid()}
- ${soeg(24)}<div id="kaffer">${kafListe()}</div>`}
+ ${soeg(24)}<div id="kaffer">${kafListe()}</div>${D.kaffe.length?visSeg():''}`}
 // Selve hylderne eller listen. I listen står søgefeltet over dem, og så bliver de skiftet ud med resultatet, mens man søger
 function hyldeDel(){const LV=new Set(lavt().map(x=>x.k.id)),A=aktive(),{st,N}=hylder(A),foerst=st.findIndex(x=>x.P.length);
  return`${D.bvis&&A.length?sortTop():''}${D.bvis&&A.length&&BSORT[D.bsort]?`<div style="margin-top:8px">${sortPoser(st).map(({p,s})=>poseRk(p,s,LV,1)).join('')}</div>${snartTom()}`:st.map(({s,P},i)=>{if(!P.length&&!s.tur&&!D.steder.some(x=>x.n===s.n))return'';
@@ -594,10 +595,10 @@ const prik=k=>`<svg viewBox="0 0 64 64" width="64" height="64" style="flex:none"
 let AF={q:'',s:'ny'},KQ='';
 const kafRk=k=>{const P=aktive().filter(p=>p.kid===k.id),g=P.reduce((s,p)=>s+rest(p),0),v=vurdering(k);return`<button class="ops row" style="display:flex;gap:14px" data-a="kaffe" data-v="${k.id}">${prik(k)}<span class="g"><h3>${esc(k.name)}</h3><span class="dim sm">${esc(k.roaster||'Ukendt risteri')}</span>${(b=>b?`<br><span class="sm">Bedst: ${esc(met(b.m).n)}${!D.malet&&b.set?', '+esc(b.set):''}</span>`:'')(bedst(k.id)[0])}</span><span style="flex:none;text-align:right">${P.length?`<b>${dk(g,0)} g</b>`:''}${v?`${P.length?'<br>':''}<span class="sm">★ ${dk(v,2)}</span>`:''}</span></button>`};
 // Højden holder siden i ro, mens man skriver
-// Kontakten mellem hylde og liste står øverst. Vejen til arkivet står under søgefeltet
-const visSeg=()=>`<div class="seg" id="visn" role="group" aria-label="Vis kaffen som">${[['','Hylde'],[1,'Liste']].map(([v,n])=>`<button data-a="bvis" data-v="${v}" aria-pressed="${!!D.bvis===!!v}">${n}</button>`).join('')}</div>`;
+// Søgefeltet er kun i listen. Kontakten mellem hylde og liste står nederst på siden, under vejen til arkivet
+const visSeg=()=>`<div class="seg" id="visn" style="margin-top:24px" role="group" aria-label="Vis kaffen som">${[['','Hylde'],[1,'Liste']].map(([v,n])=>`<button data-a="bvis" data-v="${v}" aria-pressed="${!!D.bvis===!!v}">${n}</button>`).join('')}</div>`;
 const visValg=()=>`<div class="p row" style="margin-top:12px;justify-content:flex-end"><button class="lnk" data-a="arkiv">Arkiv${arkiv().length?` (${arkiv().length})`:''}</button></div>`;
-function kafListe(){const q=KQ.toLowerCase().trim(),A=arkiv();
+function kafListe(){const q=D.bvis?KQ.toLowerCase().trim():'',A=arkiv();
  if(!q)return hyldeDel()+visValg();
  const hit=k=>[k.name,k.roaster,k.origin,k.process,k.notes].join(' ').toLowerCase().includes(q),P=D.kaffe.filter(k=>lagret(k)&&hit(k)).sort((a,b)=>a.name.localeCompare(b.name,'da')),L=A.filter(hit).sort((a,b)=>(logs(b.id)[0]?.ts||0)-(logs(a.id)[0]?.ts||0)),del=(t,K)=>K.length?`<h2 class="p" style="margin:26px 0 2px">${t}</h2>${K.map(kafRk).join('')}`:'';
  return`<div style="min-height:75vh">${del('På lager',P)+del('Arkiv',L)||'<p class="tomt">Ingen kaffe passer.</p>'}</div>`}
@@ -1100,8 +1101,8 @@ function visVelkommen(){return`<div class="p stack" style="gap:18px;padding-top:
 // ---------- Dagbogen: alle bryg og kopper i rækkefølge
 // Én måned ad gangen. Hver dag har mønstret fra den kaffe, man drak
 const dagMaaned=n=>{const d=new Date();d.setDate(1);d.setMonth(d.getMonth()+n);return d};
-function visDagbog(){return`<header class="p row sp"><h1>Dagbog</h1>${migIkon()}</header><div class="seg">${[['kopper','Kopper'],['stat','Statistik'],['smag','Min smag']].map(([k,n])=>`<button data-a="dbseg" data-v="${k}" aria-pressed="${DB.v===k}">${n}</button>`).join('')}</div>${fler()||mig()===GAEST?`<p class="p dim sm" style="margin-top:12px">Det her er ${esc(ejes(mig()))}.</p>`:''}
- ${DB.v==='stat'?visStat():DB.v==='smag'?smagKort()+visVaner()+visProfil():`${aarBjaelke()}${kofKort()}${dagFilter()}${DB.ude===1?visKopper():visMaaned(DB)}`}`}
+function visDagbog(){return`<header class="p row sp"><h1>Dagbog</h1>${migIkon()}</header><div class="seg">${[['kopper','Kopper'],['stat','Statistik'],['smag','Min smag']].map(([k,n])=>`<button data-a="dbseg" data-v="${k}" aria-pressed="${DB.v===k}">${n}</button>`).join('')}</div>
+ ${DB.v==='stat'?visStat():DB.v==='smag'?smagKort()+visVaner()+visProfil():`${aarBjaelke()}${kofKort()}${dagFilter()}${DB.ude===1?visKopper():visMaaned(DB)}${aarBjaelke(1)}`}`}
 // ---------- Koffein: et skøn for hver kop og for dagen. l.kdel eller l.kml er, hvor meget man drak af brygget. En kop ude har c.kml eller c.shots, og c.fri er koffeinfri
 const kofMg=x=>x.c?KOFFEIN.ude(x.c,kaffe(x.c.kid)):KOFFEIN.bryg(x.l,kaffe(x.l.kid)),kofMax=()=>D.kofmax||KOFFEIN.MAX,datoAf=x=>x.dato||iso(new Date(x.ts)),
  kofDag=d=>[...D.log.filter(l=>datoAf(l)===d).map(l=>({l,ts:l.ts})),...D.kopper.filter(c=>datoAf(c)===d).map(c=>({c,ts:c.ts}))].sort((a,b)=>a.ts-b.ts).map(x=>({...x,mg:kofMg(x)})),
@@ -1469,7 +1470,7 @@ document.addEventListener('input',e=>{if(e.target.id==='lkl'){const x=e.target.v
 document.addEventListener('focusin',e=>{if(!/^(ls|lkl)$/.test(e.target.id)||!$('#hjul')?.hidden)return;top().hjul=1;$('#hjul').hidden=false;$('#hjh')?.remove();ringKlar()});
 const flet=(t,f)=>String(t).replace(/\{([\d.]+)\}/g,(_,x)=>dk(x*f,x*f<10?1:0));
 // Hæves ved hver udgivelse. Tallet efter punktummet er det samme som i sw.js
-const VERSION='2.29',UDGIVET='2026-12-30';
+const VERSION='2.30',UDGIVET='2026-12-30';
 const paaClaude=/claude/.test(location.hostname)||!!window.claude;
 const qr=t=>{const q=qrcode(0,'L');q.addData(t,'Byte');q.make();return q.createSvgTag({cellSize:4,margin:0,scalable:true})};
 const delInfo=r=>{const k=kaffe(r.kid)||(r.boenne&&{...r.boenne});return[k?[k.name,k.roaster||'',k.origin||'',k.process||'',k.variety||'',k.notes||'',k.no||0,/^https:\/\//.test(k.url||'')?k.url:'']:0,[r.ude??-1,r.stj||r.stjDelt||0,r.kvt||'',tmp[r.id]&&r.delt?r.delt:D.navn||'']]};
@@ -1916,7 +1917,7 @@ const H={
  aarbillede:async v=>{try{const c=await aarBillede(v),b=await new Promise(r=>c.toBlob(r,'image/png')),f=new File([b],`mit-kaffeaar-${v}.png`,{type:'image/png'});if(!paaClaude&&navigator.canShare?.({files:[f]}))try{return await navigator.share({files:[f]})}catch(x){if(x.name==='AbortError')return}aabn('aarbil',{Y:v,src:c.toDataURL('image/jpeg',.9)})}catch(e){console.warn(e);toast('Billedet kunne ikke laves')}},
  laer:()=>aabn('laer'),samlign:(v,e)=>aabn('samlign',{kid:v,b:e.dataset.b}),brygbedst:v=>{const l=D.log.find(x=>x.id===v);if(l)brygSom(l)},
  goertop:v=>{const l=D.log.find(x=>x.id===v);medFortryd('Det er nu dit bedste bryg af kaffen',()=>D.log.forEach(x=>{if(x.kid===l.kid&&x.m===l.m)x.top=x.id===v?1:0}));tegn()},
- arkiv:()=>aabn('arkiv'),bvend:()=>{D.bvend=+!D.bvend;gem();tegn()},bvis:v=>{const til=+!!v;if(til===+!!D.bvis)return;D.bvis=til;KQ='';gem();tegn();$('#visn [aria-pressed=true]')?.focus({preventScroll:true})},alle:v=>aabn('alle',{id:v}),
+ arkiv:()=>aabn('arkiv'),bvend:()=>{D.bvend=+!D.bvend;gem();tegn()},bvis:v=>{const til=+!!v;if(til===+!!D.bvis)return;D.bvis=til;KQ='';gem();tegn();$('#visn [aria-pressed=true]')?.focus({preventScroll:true});scrollTo(0,0)},alle:v=>aabn('alle',{id:v}),
  tipbrug:()=>{const t=top(),v=t.v;laesLog(t);const s=sidstTil(v,logs(v.kid).find(x=>x.m===v.m)),f=tipLog(v,s),F=f&&tipFelt(f);if(!F)return;tipSaet(t,s,F);tegnBliv();$('.tipb button')?.focus({preventScroll:true})},
  // Vælger man et andet råd, går det første tilbage, så man kun ændrer én ting
  tipvalg:v=>{const t=top();laesLog(t);const s=logs(t.v.kid).find(x=>x.m===t.v.m),f=tipLog(t.v,s),F=f&&tipFelt(f),s1=sidstTil(t.v,s);if(!f)return;if(F&&t.v[F[0]]===F[1]&&s1[F[0]]&&f.c?.k!==v)tipSaet(t,s1,F);if(s.naeste===v)delete s.naeste;else s.naeste=v;gem();tegnBliv();$('.tipb button')?.focus({preventScroll:true})},
