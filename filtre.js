@@ -6,7 +6,7 @@ const SKUD=['esp','flair','zesp'],UDEN=['drip','moka','cold'],TRAGT=['v60','neo'
 function traek(r){const S=r.s||[],es=SKUD.includes(r.m),alt=S.map(s=>`${s[1]}. ${s[3]||''}`).join(' '),bloom=S.filter(erBloom).length||r.bl||0,g=String(r.g||'').split(',')[0].trim(),ra=r.c?r.w/r.c:0;
  return{bloom,haeld:es||UDEN.includes(r.m)?null:S.filter(s=>s[2]!=null&&!erBloom(s)).length||null,forvaed:es&&/forvæd|gør kaffen våd/i.test(alt),t:r.t||null,tot:r.tot||null,c:r.c||null,ra:es||TRAGT.includes(r.m)?ra||null:null,
   g:es?null:{'Fin':'Fin','Fin-middel':'Middelfin','Middelfin':'Middelfin','Middel':'Middel','Middelgrov':'Middelgrov','Grov':'Grov'}[g]||null,
-  pos:r.m!=='aero'?null:/omvendt position|\bvend\b/i.test(alt)?'Omvendt':/filteret nedad/i.test(alt)||r.src?'Normal':null,fort:r.m==='aero'?S.some(s=>/^fortynd/i.test(s[1])):null,ri:r.ri||null}}
+  pos:r.m!=='aero'?null:/omvendt position/i.test(alt)?'Omvendt':/filteret nedad/i.test(alt)?'Normal':/\bvend\b/i.test(alt)?'Omvendt':r.src?'Normal':null,fort:r.m==='aero'?S.some(s=>/^fortynd/i.test(s[1])):null,ri:r.ri||null}}
 const mellem=(a,b)=>v=>v>=a&&v<b,G=[
  {k:'bloom',n:'Bloom',v:x=>x.bloom?'med':x.forvaed?'for':'uden',o:[['med','Med bloom'],['for','Kun forvædning'],['uden','Uden bloom']]},
  {k:'haeld',n:'Hæld',hj:'Bloom tæller ikke med som et hæld.',v:x=>x.haeld&&String(Math.min(5,x.haeld)),o:[['1','1 hæld'],['2','2 hæld'],['3','3 hæld'],['4','4 hæld'],['5','5 eller flere']]},
