@@ -3,7 +3,7 @@
 [data-stil=pose] :is(.btn,.kasse,.bru,.valg button,.eks,.aarb,.chip,.seg button,.scan,#toast,.nv button,.balg button,.lkb button,.notp,.kvalgt,.afs summary){border:0;box-shadow:none;background:var(--e)}
 [data-stil=pose] :is(.btn,.chip,.valg button,.bru,.seg button,.scan,.nv button,.balg button,.lkb button,.aarb,.afs summary):focus-visible{outline-offset:-4px}
 /* knapper */
-[data-stil=pose] .btn{min-height:56px;font:700 18px Familjen,sans-serif;letter-spacing:-.01em;--e:var(--skov)}
+[data-stil=pose] .btn{min-height:56px;font:700 18px -apple-system,system-ui,sans-serif;letter-spacing:-.01em;--e:var(--skov)}
 [data-stil=pose] .btn.h{--e:var(--hav)}[data-stil=pose] .btn.o{--e:var(--etiket);color:var(--ink)}
 [data-stil=pose] .btn.lille{min-height:50px;font-size:16px}[data-stil=pose] .btn:active{transform:translateY(1px)}
 [data-stil=pose] .kv .btn.o{--e:#fbfbf7;color:#17241d}
@@ -41,32 +41,32 @@
 .seddel::before{content:"";position:absolute;z-index:1;top:0;left:50%;width:34px;height:11px;margin-left:-18px;background:linear-gradient(90deg,#fff3 1px,#0000 2px calc(100% - 2px),#fff3 calc(100% - 1px)),#cdb98bd9;transform:rotate(2deg)}
 .seddel:nth-child(3n+2){transform:rotate(.7deg)}.seddel:nth-child(3n+2)>div{clip-path:polygon(0 0,100% 0,100.0% calc(100% - 3px),95.0% calc(100% - 0.6px),91.5% calc(100% - 3px),87.6% calc(100% - 0.6px),81.3% calc(100% - 3px),76.4% calc(100% - 1.2px),73.9% calc(100% - 2.4px),67.1% calc(100% - 1.8px),63.5% calc(100% - 0px),59.7% calc(100% - 0.6px),53.9% calc(100% - 3px),50.3% calc(100% - 1.8px),45.7% calc(100% - 1.2px),41.9% calc(100% - 0px),36.1% calc(100% - 3px),32.1% calc(100% - 0.6px),27.1% calc(100% - 3px),23.4% calc(100% - 2.4px),17.3% calc(100% - 2.4px),13.6% calc(100% - 1.8px),9.7% calc(100% - 2.4px),4.5% calc(100% - 0px),0.0% calc(100% - 1.2px));background-position:23px 31px,0 0}.seddel:nth-child(3n+2)::before{transform:rotate(-3deg) translateX(3px)}
 .seddel:nth-child(3n){transform:rotate(-.3deg)}.seddel:nth-child(3n)>div{clip-path:polygon(0 0,100% 0,100.0% calc(100% - 1.8px),96.1% calc(100% - 1.2px),90.4% calc(100% - 0.6px),87.1% calc(100% - 2.4px),80.7% calc(100% - 1.8px),76.2% calc(100% - 1.8px),73.9% calc(100% - 2.4px),67.5% calc(100% - 0px),64.5% calc(100% - 3px),59.2% calc(100% - 0.6px),53.5% calc(100% - 3px),50.5% calc(100% - 3px),44.8% calc(100% - 1.2px),39.8% calc(100% - 1.8px),35.6% calc(100% - 0px),32.4% calc(100% - 1.2px),28.0% calc(100% - 1.8px),23.7% calc(100% - 1.2px),19.1% calc(100% - 3px),14.5% calc(100% - 3px),8.3% calc(100% - 3px),3.7% calc(100% - 1.2px),0.0% calc(100% - 0.6px));background-position:-19px 12px,0 0}.seddel:nth-child(3n)::before{transform:rotate(-1deg) translateX(-4px)}
-.seddel :is(b,span){overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.seddel b{font:700 13.5px/1.3 Familjen}.seddel span{font-size:12px;color:#4d544e}
+.seddel :is(b,span){overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.seddel b{font:700 13.5px/1.3 -apple-system,system-ui}.seddel span{font-size:12px;color:#4d544e}
 .seddel.nu{--papir:#e3c88f}.seddel.nu span{color:#4d3d17}
 .igen{margin-top:18px}
 /* bryg */
 .dine{display:grid;gap:6px;margin-top:8px;-webkit-user-select:none;user-select:none}.dine button{display:flex;align-items:center;min-height:54px;overflow:hidden;color:#fff}.dine svg.mi{border-radius:0;flex:none}
-.dine .g{display:grid;gap:1px;padding:4px 8px 4px 12px;line-height:1.2}.dine .g b{font:700 18px/1.1 Familjen}.dine span span,.dine .ds span{font-size:13px;opacity:.88}.ds{display:grid;flex:none;gap:1px;padding-right:14px;text-align:right}.ds b{font-size:20px;line-height:1.1}
+.dine .g{display:grid;gap:1px;padding:4px 8px 4px 12px;line-height:1.2}.dine .g b{font:700 18px/1.1 -apple-system,system-ui}.dine span span,.dine .ds span{font-size:13px;opacity:.88}.ds{display:grid;flex:none;gap:1px;padding-right:14px;text-align:right}.ds b{font-size:20px;line-height:1.1}
 .metg.f4{grid-template-columns:repeat(4,1fr);gap:14px 8px}.metg.f4 button{font-size:12.5px}.metg.f4 span{margin-inline:-4px;padding-inline:0}@media(max-width:374px){.metg.f4{grid-template-columns:repeat(3,1fr)}}
 .soeg{width:100%;min-height:50px;padding:0 12px;background:var(--etiket);border-bottom:1.5px solid var(--ink);color:var(--dim)}
 /* opskrift */
-.opt{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 10px;margin-top:14px;font:700 24px Familjen;white-space:nowrap}.opt span{margin-left:5px;font:400 15px Schibsted;color:var(--dim)}
-.kurve{display:block;width:100%;height:auto;margin:20px 0;overflow:visible;font:700 14px Familjen;fill:var(--ink)}.kurve .u{font:400 13px Schibsted;fill:var(--dim)}
+.opt{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 10px;margin-top:14px;font:700 24px -apple-system,system-ui;white-space:nowrap}.opt span{margin-left:5px;font:400 15px -apple-system,system-ui;color:var(--dim)}
+.kurve{display:block;width:100%;height:auto;margin:20px 0;overflow:visible;font:700 14px -apple-system,system-ui;fill:var(--ink)}.kurve .u{font:400 13px -apple-system,system-ui;fill:var(--dim)}
 /* kaffens side */
 .bk{margin-top:22px;background:#17402f;color:#fff}.mf{display:flex;overflow-x:auto;background:#0e2b1f;scrollbar-width:none}.mf button{flex:1 0 auto;display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 14px;font-weight:650;color:#c5d6cc}.mf button[aria-pressed=true]{background:#17402f;color:#fff}.mf button:focus-visible{outline-offset:-4px}
 .bi{padding:18px 20px 20px}.lys{color:#c5d6cc;font-size:15px;line-height:1.35}.bk .kvt{margin:2px 0 6px -3px;font-size:68px;letter-spacing:-.04em;line-height:1}.bk .kvt.lang{font-size:40px;margin-left:0}
 .kvk{width:100%;text-align:left;color:#fff}.bi .row.sp{gap:10px}.bi .row.sp>.g{min-width:0}.bi .row.sp>.g>span{display:block}.kvn{width:max-content;max-width:100%;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px;margin-bottom:3px}
-.hjul{flex:0 1 150px;min-width:118px;display:grid;gap:6px;text-align:center;font-size:14px;font-weight:600;color:#f0a058;font-family:Schibsted}.hjul svg{display:block;width:100%;font-family:Familjen}
-.bk dl{display:flex;justify-content:space-between;margin:16px 0 14px;padding:10px 0;border-block:1.5px solid #ffffff40}.bk dt{font-size:14px;color:#c5d6cc}.bk dd{margin:0;font:700 23px Familjen}.bk dd.ny{color:#e9ab72}
+.hjul{flex:0 1 150px;min-width:118px;display:grid;gap:6px;text-align:center;font-size:14px;font-weight:600;color:#f0a058;font-family:-apple-system,system-ui}.hjul svg{display:block;width:100%;font-family:-apple-system,system-ui}
+.bk dl{display:flex;justify-content:space-between;margin:16px 0 14px;padding:10px 0;border-block:1.5px solid #ffffff40}.bk dt{font-size:14px;color:#c5d6cc}.bk dd{margin:0;font:700 23px -apple-system,system-ui}.bk dd.ny{color:#e9ab72}
 .br{display:grid;grid-template-columns:68px 1fr auto 60px;align-items:center;gap:2px 10px;width:100%;min-height:46px;padding:9px 0;border-top:1px solid var(--line);font-size:15px}.br>:first-child{color:var(--dim)}.br .tal{font-size:18px}.br .ss{justify-self:end}.br small{grid-column:2/-1;font-size:14px;color:var(--dim)}
 .ss{display:inline-flex;gap:3px}.ss i{width:9px;height:9px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--dim)}.ss i.f{background:var(--ink);box-shadow:none}.ss i.h{background:linear-gradient(90deg,var(--ink) 50%,transparent 50%)}
 .om{font-size:17px}.om+.om{margin-top:4px}
 .pl{width:100%;min-height:62px;padding:12px 0;border-top:1px solid var(--line)}.pl>span:first-child{flex:1}a.pl{color:inherit;text-decoration:none}
-details.fold{border-top:1px solid var(--line)}.fold>summary{display:flex;align-items:center;gap:12px;min-height:64px;padding:10px 0;line-height:1.35}.fold>summary>span{flex:1}.fold>summary::after{content:"+";font:400 28px Familjen;color:var(--dim)}.fold[open]>summary::after{content:"–"}.fold>div{padding:2px 0 18px}
+details.fold{border-top:1px solid var(--line)}.fold>summary{display:flex;align-items:center;gap:12px;min-height:64px;padding:10px 0;line-height:1.35}.fold>summary>span{flex:1}.fold>summary::after{content:"+";font:400 28px -apple-system,system-ui;color:var(--dim)}.fold[open]>summary::after{content:"–"}.fold>div{padding:2px 0 18px}
 /* dagbog */
 .kal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:14px}.ud{text-align:center;font-size:13px;color:var(--dim)}
-.kd{position:relative;display:flex;aspect-ratio:1;overflow:hidden;background:var(--knap)}.kd :is(svg,img){flex:1;width:100%;height:100%;min-width:0;object-fit:cover}.kd b{position:absolute;left:0;top:0;padding:4px 5px;font:700 13px/1 Familjen;color:var(--dim)}.kd.har b{background:#fbfbf7;color:#17241d}.kd.frem{background:none;box-shadow:inset 0 0 0 1px var(--line)}.kd.idag{outline:3px solid var(--ink);outline-offset:-1px}
-.db{display:flex;align-items:center;gap:12px;width:100%;min-height:62px;padding:9px 0;scroll-margin-top:calc(env(safe-area-inset-top) + 60px)}.db.ny{border-top:1px solid var(--line)}.db>:is(svg,img){flex:none;width:44px;height:44px;object-fit:cover}.db .g{line-height:1.3}.dd{flex:0 0 34px;font-size:13px;line-height:1.15;color:var(--dim)}.dd b{display:block;font:700 23px/1 Familjen;color:var(--ink)}.dr{display:grid;flex:none;justify-items:end;gap:5px}.dr .tal{font-size:19px}
+.kd{position:relative;display:flex;aspect-ratio:1;overflow:hidden;background:var(--knap)}.kd :is(svg,img){flex:1;width:100%;height:100%;min-width:0;object-fit:cover}.kd b{position:absolute;left:0;top:0;padding:4px 5px;font:700 13px/1 -apple-system,system-ui;color:var(--dim)}.kd.har b{background:#fbfbf7;color:#17241d}.kd.frem{background:none;box-shadow:inset 0 0 0 1px var(--line)}.kd.idag{outline:3px solid var(--ink);outline-offset:-1px}
+.db{display:flex;align-items:center;gap:12px;width:100%;min-height:62px;padding:9px 0;scroll-margin-top:calc(env(safe-area-inset-top) + 60px)}.db.ny{border-top:1px solid var(--line)}.db>:is(svg,img){flex:none;width:44px;height:44px;object-fit:cover}.db .g{line-height:1.3}.dd{flex:0 0 34px;font-size:13px;line-height:1.15;color:var(--dim)}.dd b{display:block;font:700 23px/1 -apple-system,system-ui;color:var(--ink)}.dr{display:grid;flex:none;justify-items:end;gap:5px}.dr .tal{font-size:19px}
 /* log et bryg */
 .gemk{margin-right:10px}.hv summary{display:flex;align-items:center;gap:14px;min-height:64px}.hv h1{font-size:27px}.hv summary svg{flex:none}
 .lg .stj{justify-content:space-between}.lg .stj button{width:auto;flex:0 1 54px;height:54px;padding:0}.lg .stj svg{width:44px;height:44px}.lg .stal{flex:0 0 52px;text-align:right;margin:0}.stal{min-width:2.3em}
@@ -76,7 +76,7 @@ details.fold{border-top:1px solid var(--line)}.fold>summary{display:flex;align-i
 .dine .g{min-width:0;flex:1}.dine .g :is(b,span){white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media(max-width:374px){.opt{gap:4px 8px}.opt div{font-size:18px}.opt span{font-size:12px}}
 #omr .lnk{flex:none}@media(max-width:374px){#omr h2{font-size:21px}}
-.klf{flex:0 0 auto;display:flex;align-items:center;gap:5px;padding-right:12px;background:var(--etiket);color:var(--dim);font-size:15px}.step .klf input{width:3.1ch;height:62px;padding:0;border:0;background:none;text-align:right;font:700 22px Familjen;color:var(--ink)}
+.klf{flex:0 0 auto;display:flex;align-items:center;gap:5px;padding-right:12px;background:var(--etiket);color:var(--dim);font-size:15px}.step .klf input{width:3.1ch;height:62px;padding:0;border:0;background:none;text-align:right;font:700 22px -apple-system,system-ui;color:var(--ink)}
 .klt{font-size:16px;font-weight:650;margin-bottom:8px}
 /* billede på posen: mønstret er rammen */
 .bld{position:relative;display:block;width:min(100%,calc(var(--a)*var(--h,190px)));aspect-ratio:var(--a)}.bld>b{position:absolute;inset:0;overflow:hidden;container-type:inline-size}
@@ -93,24 +93,20 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;heigh
 .nm.mfoto::before{z-index:1}.nm.mfoto>.fb{z-index:2}
 /* Sådan kan du bedst lide den, sammenligning og lær metoden */
 .bed>h2{margin:28px 0 10px}.bed .kasse,.kasse.bed{padding:16px 18px}.bl{display:flex;align-items:center;gap:12px;min-height:72px;padding:10px 0;border-top:1px solid var(--line)}.bl .mi{flex:none}.bl .g{min-width:0;text-align:left}.bl .ss{margin-left:6px}.bl .btn{flex:none}
-.bed dl{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;margin:14px 0 10px;padding-top:12px;border-top:1px solid var(--line)}.bed dt{font-size:14px;color:var(--dim)}.bed dd{margin:0;font:700 19px Familjen}
+.bed dl{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;margin:14px 0 10px;padding-top:12px;border-top:1px solid var(--line)}.bed dt{font-size:14px;color:var(--dim)}.bed dd{margin:0;font:700 19px -apple-system,system-ui}
 .saml{width:100%;border-collapse:collapse;table-layout:fixed}.saml :is(th,td){text-align:left;padding:10px 6px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:break-word;font-size:15px}.saml tbody th{font-weight:400;color:var(--dim);padding-left:8px}.saml thead th{font-size:14px}.saml .ny{background:light-dark(#f3dcc3,#4a3521)}.saml .ny :is(td,th){font-weight:700;color:var(--ink)}
 .laer ol{margin:6px 0 0;padding-left:22px;display:grid;gap:8px}.laer dl{margin:6px 0 0}.laer dt{font-weight:600;margin-top:10px}.laer dd{margin:2px 0 0}
 /* Log: kafferne at skifte mellem, og hjulet, som først kommer frem, når man trykker på tallet */
 .bvalg{margin-inline:-20px}.bvalg .chip{display:flex;align-items:center;gap:10px;padding:0 14px 0 8px;min-height:46px}.lg #ls::placeholder{font-size:18px}.kvs:has(+#hjul[hidden]){border-bottom:1.5px solid var(--ink);border-radius:0}
 /* Værktøj på Bryg, og underdelene i Indstillinger */
 .vkt{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.vkt .bru:last-child:nth-child(odd){grid-column:1/-1}.sjov{margin:0 0 10px;padding:0 16px}.sjov>div{padding:14px 0;border-top:1px solid var(--line)}.sjov>div:first-child{border-top:0;padding-top:0}.sjreg{padding:0 16px 6px}.afs .sjreg:not([open])>summary::after{transform:rotate(45deg)}.sjreg summary{display:flex;align-items:center;list-style:none;cursor:pointer}.sjreg summary::-webkit-details-marker{display:none}.sjov dt{font-size:30px}.sjov dd{margin:4px 0 0}.vkt .bru{align-items:flex-start;padding:14px}.afs .afsk{margin-top:16px;padding-top:18px;border-top:1px solid var(--line)}
-/* Skyderen mellem hylde og liste. Den kan både trykkes på og trækkes i */
-.skyd{display:flex;align-items:center;margin-left:-8px}.skyd button{min-height:44px;padding:0 8px;font-weight:600;color:var(--dim)}.skyd:not(.h) button:first-child,.skyd.h button:last-child{color:var(--ink);font-weight:700}
-.skyd .spor{--x:0px;position:relative;width:72px;touch-action:pan-y;-webkit-user-select:none;user-select:none;cursor:pointer}.skyd.h .spor{--x:24px}.skyd .spor::before{content:'';position:absolute;inset:7px 8px;border-radius:15px;background:var(--skov)}
-.skyd .spor i{position:absolute;top:10px;left:11px;width:24px;height:24px;border-radius:50%;background:light-dark(#fff,#14201a);box-shadow:0 1px 3px #0005;transform:translateX(var(--x));transition:transform .2s ease-out}.skyd .spor[data-traek] i{transition:none}@media(prefers-reduced-motion:reduce){.skyd .spor i{transition:none}}
 /* Alle knapper har samme runding som bryggemetodernes ikoner. Fanerne øverst på en side står på en streg og er kun runde foroven */
 :root{--rund:3px}svg.mi{border-radius:var(--rund)}
 [data-stil=pose] :is(.btn,.bru,.valg button,.aarb,.chip,.scan,.nv button,.balg button,.lkb button,.afs summary,.step,.trinv button,.dine button,.kd,.kortlille>span,.sjreg summary,.lag[data-k=kaffe] .bar button){border-radius:var(--rund)}
 [data-stil=pose] :is(.kasse,.eks,#toast,.notp,.kvalgt){border-radius:0}
 [data-stil=pose] .seg button{border-radius:var(--rund) var(--rund) 0 0}[data-stil=pose] .kvs:has(+#hjul:not([hidden])){border-radius:var(--rund) var(--rund) 0 0}
 /* Tippet på log-siden */
-.tipb{padding:14px 16px;border-left:4px solid var(--hav)!important}.tipb b{font:700 19px Familjen}.tipb p{margin-top:4px}.tipb .btn{margin-top:12px}
+.tipb{padding:14px 16px;border-left:4px solid var(--hav)!important}.tipb b{font:700 19px -apple-system,system-ui}.tipb p{margin-top:4px}.tipb .btn{margin-top:12px}
 [data-stil=pose] .tipb .btn.o{--e:var(--bg)}
 /* Kværnen på det grønne kort og på opskriften. Hele linjen er en knap */
 .kvl{width:100%;min-height:48px;padding:6px 0;text-align:left;color:inherit;gap:14px}.kvl .g{min-width:0}.kvsk{flex:none;font-weight:700;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px}
