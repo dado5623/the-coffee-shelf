@@ -202,3 +202,4 @@ svg.mi{flex:none;display:block;border-radius:3px}
 .eot{list-style:none;margin:0;padding:0;background:var(--kort);border-radius:var(--hj)}.eot li{background:var(--kort);border-radius:var(--hj)}.eot li+li .eotr{border-top:1px solid var(--line)}.eotr{margin-left:18px;padding-right:6px;gap:8px;min-height:62px}.eotk{display:grid;gap:1px;padding:9px 0;text-align:left;line-height:1.3}.eotr .greb{color:var(--dim)}
 .eored{gap:14px;padding:4px 18px 16px}.eored :is(input:not([type=checkbox],[type=range])):not(#x){background-color:var(--bg)}[data-stil=pose] .eored .step input:not(#x){background:none}
 @media(max-width:359px){.eomaal .step button,.eored .step button{width:42px}.eomaal .step input,.eored .step input{width:66px}.bru.eop{padding:12px 8px;gap:6px}.eop svg{width:30px}}
+.nyk{color:var(--skov)}
