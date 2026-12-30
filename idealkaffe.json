@@ -1,5 +1,6 @@
 {
  "opdateret": "2026-12-30",
+ "priser": "2026-12-30",
  "kaffer": [
   {
    "slug": "guatemala-agua-tibia",
@@ -20,7 +21,15 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "bdcf05b475",
-   "raa": "Appelsin, fersken, nuancer, der minder os om citrongræs, sort te"
+   "raa": "Appelsin, fersken, nuancer, der minder os om citrongræs, sort te",
+   "str": [
+    {
+     "g": 250,
+     "kr": 219,
+     "lager": true
+    }
+   ],
+   "kom": "2026-12-11"
   },
   {
    "slug": "mexico-dona-duglas",
@@ -41,7 +50,25 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "2fd0cae418",
-   "raa": "Rørsukker, mælkechokolade"
+   "raa": "Rørsukker, mælkechokolade",
+   "str": [
+    {
+     "g": 250,
+     "kr": 109,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 189,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 339,
+     "lager": true
+    }
+   ],
+   "kom": "2026-11-05"
   },
   {
    "slug": "kenya-gakuyu-ini",
@@ -62,7 +89,25 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "0ca2802ab8",
-   "raa": ""
+   "raa": "",
+   "str": [
+    {
+     "g": 250,
+     "kr": 129,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 229,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 419,
+     "lager": true
+    }
+   ],
+   "kom": "2026-10-08"
   },
   {
    "slug": "etiopien-hadeso",
@@ -83,7 +128,25 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "316cbbb781",
-   "raa": ""
+   "raa": "",
+   "str": [
+    {
+     "g": 250,
+     "kr": 119,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 119,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 359,
+     "lager": true
+    }
+   ],
+   "kom": "2026-09-09"
   },
   {
    "slug": "etiopien-daanisa",
@@ -104,7 +167,25 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "814284e475",
-   "raa": "Jordbær, fersken"
+   "raa": "Jordbær, fersken",
+   "str": [
+    {
+     "g": 250,
+     "kr": 139,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 249,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 419,
+     "lager": true
+    }
+   ],
+   "kom": "2026-09-09"
   },
   {
    "slug": "timbre-oekologisk",
@@ -125,7 +206,25 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "9b3f99550c",
-   "raa": "Brun farin, citrus"
+   "raa": "Brun farin, citrus",
+   "str": [
+    {
+     "g": 250,
+     "kr": 109,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 189,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 339,
+     "lager": true
+    }
+   ],
+   "kom": "2025-11-20"
   },
   {
    "slug": "nocturne-decaf",
@@ -146,7 +245,25 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "30c5f4bfae",
-   "raa": "Brun farin, fersken"
+   "raa": "Brun farin, fersken",
+   "str": [
+    {
+     "g": 250,
+     "kr": 109,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 189,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 339,
+     "lager": true
+    }
+   ],
+   "kom": "2024-10-16"
   },
   {
    "slug": "stereo-espresso-blend",
@@ -174,7 +291,25 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "cb6e398248",
-   "raa": "Frugt, eftersmag af chokolade"
+   "raa": "Frugt, eftersmag af chokolade",
+   "str": [
+    {
+     "g": 250,
+     "kr": 99,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 179,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 319,
+     "lager": true
+    }
+   ],
+   "kom": "2024-01-14"
   },
   {
    "slug": "guatemala-las-amapolas",
@@ -195,7 +330,25 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "e316fff9df",
-   "raa": "Stenfrugter"
+   "raa": "Stenfrugter",
+   "str": [
+    {
+     "g": 250,
+     "kr": 99,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 179,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 319,
+     "lager": true
+    }
+   ],
+   "kom": "2023-11-21"
   },
   {
    "slug": "mono-fuldauto",
@@ -216,7 +369,25 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "3762bc5745",
-   "raa": ""
+   "raa": "",
+   "str": [
+    {
+     "g": 250,
+     "kr": 99,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 179,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 319,
+     "lager": true
+    }
+   ],
+   "kom": "2021-06-01"
   },
   {
    "slug": "costa-rica-finca-arecas",
@@ -237,7 +408,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "2f8ea32768",
-   "raa": "Karamel, fersken"
+   "raa": "Karamel, fersken",
+   "kom": "2026-11-29"
   },
   {
    "slug": "julekaffe",
@@ -258,7 +430,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "fb84a0719e",
-   "raa": "Chokolade, karamel, citrusfrugter"
+   "raa": "Chokolade, karamel, citrusfrugter",
+   "kom": "2026-11-13"
   },
   {
    "slug": "el-salvador-carlos-pola",
@@ -279,7 +452,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "988206a25e",
-   "raa": ""
+   "raa": "",
+   "kom": "2026-10-06"
   },
   {
    "slug": "guatemala-finca-medina",
@@ -300,7 +474,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "e4a3d9ca7f",
-   "raa": ""
+   "raa": "",
+   "kom": "2026-08-04"
   },
   {
    "slug": "guatemala-blue-ayarza",
@@ -321,7 +496,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "87d9c86a65",
-   "raa": "Kiwi, chokolade, fudge"
+   "raa": "Kiwi, chokolade, fudge",
+   "kom": "2026-08-04"
   },
   {
    "slug": "costa-rica-hacienda-sonora",
@@ -342,7 +518,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "437789e694",
-   "raa": ""
+   "raa": "",
+   "kom": "2026-07-08"
   },
   {
    "slug": "kenya-kii",
@@ -363,7 +540,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "641ebf2f90",
-   "raa": ""
+   "raa": "",
+   "kom": "2026-06-29"
   },
   {
    "slug": "rwanda-nkara",
@@ -384,7 +562,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "bd8486fb54",
-   "raa": ""
+   "raa": "",
+   "kom": "2026-06-25"
   },
   {
    "slug": "papua-ny-guinea-okapa",
@@ -405,7 +584,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "d4077165c1",
-   "raa": "Hyldeblomst"
+   "raa": "Hyldeblomst",
+   "kom": "2026-06-25"
   },
   {
    "slug": "peru-merly-leon",
@@ -426,7 +606,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "b11cd09269",
-   "raa": "Fersken, honning"
+   "raa": "Fersken, honning",
+   "kom": "2026-06-02"
   },
   {
    "slug": "nicaragua-tierra-madre",
@@ -447,7 +628,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "8705e5c3ff",
-   "raa": "Mælkechokolade, røde æbler"
+   "raa": "Mælkechokolade, røde æbler",
+   "kom": "2026-05-21"
   },
   {
    "slug": "papua-ny-guinea-baroida",
@@ -468,7 +650,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "9609f4fe71",
-   "raa": "Tropisk frugt, karamel"
+   "raa": "Tropisk frugt, karamel",
+   "kom": "2026-05-05"
   },
   {
    "slug": "burundi-rubagabaga",
@@ -489,7 +672,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "c3c2e469dc",
-   "raa": ""
+   "raa": "",
+   "kom": "2026-05-03"
   },
   {
    "slug": "indonesien-sadayana",
@@ -510,7 +694,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "f53cf50923",
-   "raa": "Jordbær, blomme, nougat"
+   "raa": "Jordbær, blomme, nougat",
+   "kom": "2026-04-13"
   },
   {
    "slug": "rwanda-muzo",
@@ -531,7 +716,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "5cabe11339",
-   "raa": ""
+   "raa": "",
+   "kom": "2026-03-26"
   },
   {
    "slug": "brasilien-moinho-de-ouro",
@@ -552,7 +738,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "646c3625ff",
-   "raa": "Blomme, citrus"
+   "raa": "Blomme, citrus",
+   "kom": "2026-03-20"
   },
   {
    "slug": "rwanda-stanislas-kayitera",
@@ -573,7 +760,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "7da38221de",
-   "raa": ""
+   "raa": "",
+   "kom": "2026-03-13"
   },
   {
    "slug": "peru-el-mirante",
@@ -594,7 +782,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "7ff53e9598",
-   "raa": ""
+   "raa": "",
+   "kom": "2026-03-10"
   },
   {
    "slug": "colombia-el-rosal",
@@ -615,7 +804,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "183b8af67c",
-   "raa": "Lavendel, noter, vanilje"
+   "raa": "Lavendel, noter, vanilje",
+   "kom": "2026-02-19"
   },
   {
    "slug": "etiopien-hadeso-natural",
@@ -636,7 +826,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "a340a572b1",
-   "raa": "Jordbær, mørk chokolade, citrus"
+   "raa": "Jordbær, mørk chokolade, citrus",
+   "kom": "2026-02-19"
   },
   {
    "slug": "colombia-aponte",
@@ -657,7 +848,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "67e6f5a8d6",
-   "raa": "Karamel, rødt æble"
+   "raa": "Karamel, rødt æble",
+   "kom": "2026-02-06"
   },
   {
    "slug": "burundi-kibingo",
@@ -678,7 +870,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "0aab07184c",
-   "raa": "Især bær, lime, karamel"
+   "raa": "Især bær, lime, karamel",
+   "kom": "2026-02-05"
   },
   {
    "slug": "colombia-el-paraiso",
@@ -699,7 +892,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "355dbf2534",
-   "raa": ""
+   "raa": "",
+   "kom": "2026-01-11"
   },
   {
    "slug": "etiopien-chelbesa",
@@ -720,7 +914,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "2a820cfd98",
-   "raa": ""
+   "raa": "",
+   "kom": "2026-01-11"
   },
   {
    "slug": "finca-bet-el-pink-bourbon",
@@ -741,7 +936,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "d69412a3ea",
-   "raa": "Røde bær, mandler, vanilje"
+   "raa": "Røde bær, mandler, vanilje",
+   "kom": "2026-01-01"
   },
   {
    "slug": "kenya-karogoto",
@@ -762,7 +958,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "f415e1e527",
-   "raa": "Citrusfrugt, solbær"
+   "raa": "Citrusfrugt, solbær",
+   "kom": "2025-12-16"
   },
   {
    "slug": "costa-rica-el-perezoso",
@@ -783,7 +980,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "bacf2072fb",
-   "raa": "Mælkechokolade, stenfrugt"
+   "raa": "Mælkechokolade, stenfrugt",
+   "kom": "2025-11-30"
   },
   {
    "slug": "nicaragua-finca-aurora",
@@ -804,7 +1002,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "37fa2c434e",
-   "raa": ""
+   "raa": "",
+   "kom": "2025-11-28"
   },
   {
    "slug": "julekaffe-2025",
@@ -825,7 +1024,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "9f204817e5",
-   "raa": "Mørk chokolade, honning, hindbær"
+   "raa": "Mørk chokolade, honning, hindbær",
+   "kom": "2025-11-21"
   },
   {
    "slug": "finca-bet-el-geisha",
@@ -846,7 +1046,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "bf92d17726",
-   "raa": "Kamille, karamel, citrongræs"
+   "raa": "Kamille, karamel, citrongræs",
+   "kom": "2025-11-14"
   },
   {
    "slug": "finca-bet-el-sudan-rume",
@@ -867,7 +1068,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "3fb0d2c9b4",
-   "raa": "Mandarin, jordbær"
+   "raa": "Mandarin, jordbær",
+   "kom": "2025-11-14"
   },
   {
    "slug": "mexico-monte-grande",
@@ -888,7 +1090,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "97baf7077a",
-   "raa": "Hasselnød, mælkechokolade"
+   "raa": "Hasselnød, mælkechokolade",
+   "kom": "2025-10-08"
   },
   {
    "slug": "colombia-las-nubes",
@@ -909,7 +1112,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "50c941483d",
-   "raa": ""
+   "raa": "",
+   "kom": "2025-09-10"
   },
   {
    "slug": "colombia-la-roca",
@@ -930,7 +1134,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "4ad039b9ac",
-   "raa": "Jordbær, tropisk frugt, brun farin"
+   "raa": "Jordbær, tropisk frugt, brun farin",
+   "kom": "2025-08-02"
   },
   {
    "slug": "colombia-el-obraje",
@@ -951,7 +1156,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "1e78090642",
-   "raa": "Modne citrusfrugter, mælkechokolade"
+   "raa": "Modne citrusfrugter, mælkechokolade",
+   "kom": "2025-07-03"
   },
   {
    "slug": "rwanda-simbi",
@@ -972,7 +1178,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "208c8dc53e",
-   "raa": "Tropisk frugt, kakaonibs"
+   "raa": "Tropisk frugt, kakaonibs",
+   "kom": "2025-06-10"
   },
   {
    "slug": "peru-cristobal-laura-geisha",
@@ -993,7 +1200,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "bcd643c9e8",
-   "raa": "Blåbær, stenfrugter"
+   "raa": "Blåbær, stenfrugter",
+   "kom": "2025-05-08"
   },
   {
    "slug": "peru-la-margarita",
@@ -1014,7 +1222,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "02540116a4",
-   "raa": "Abrikos, vanilje, brownie"
+   "raa": "Abrikos, vanilje, brownie",
+   "kom": "2025-05-08"
   },
   {
    "slug": "peru-yolanda-cabrera",
@@ -1035,7 +1244,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "c65a4308b2",
-   "raa": "Honningmelon, mælkechokolade"
+   "raa": "Honningmelon, mælkechokolade",
+   "kom": "2025-05-08"
   },
   {
    "slug": "peru-finca-canelon",
@@ -1056,7 +1266,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "c35d1388b3",
-   "raa": "Karamel, mandarin"
+   "raa": "Karamel, mandarin",
+   "kom": "2025-05-08"
   },
   {
    "slug": "burundi-kibingo-25",
@@ -1077,7 +1288,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "3b9b090de6",
-   "raa": "Marcipan, røde bær"
+   "raa": "Marcipan, røde bær",
+   "kom": "2025-04-09"
   },
   {
    "slug": "brasilien-rio-brilhante",
@@ -1098,7 +1310,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "69c0d2c366",
-   "raa": "Nougat, søde klementiner"
+   "raa": "Nougat, søde klementiner",
+   "kom": "2025-03-25"
   },
   {
    "slug": "etiopien-benti-nenka",
@@ -1119,7 +1332,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "5dd5d28f4a",
-   "raa": "Solbær, mørk chokolade"
+   "raa": "Solbær, mørk chokolade",
+   "kom": "2025-03-13"
   },
   {
    "slug": "kenya-tambaya",
@@ -1140,7 +1354,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "0383607d60",
-   "raa": "Mandarin, hindbær"
+   "raa": "Mandarin, hindbær",
+   "kom": "2025-03-06"
   },
   {
    "slug": "rwanda-ngoma",
@@ -1161,7 +1376,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "bdb9625fb0",
-   "raa": "Pærer, grapefrugt"
+   "raa": "Pærer, grapefrugt",
+   "kom": "2025-02-12"
   },
   {
    "slug": "indonesien-asman-arianto",
@@ -1182,7 +1398,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "a8a9a6362c",
-   "raa": "Honningmelon, fersken, marcipan"
+   "raa": "Honningmelon, fersken, marcipan",
+   "kom": "2025-02-12"
   },
   {
    "slug": "colombia-jesus-barahona-geisha",
@@ -1203,7 +1420,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "04386da89d",
-   "raa": "Fudge, blodappelsin, mango"
+   "raa": "Fudge, blodappelsin, mango",
+   "kom": "2025-02-12"
   },
   {
    "slug": "burundi-rubagabaga-25",
@@ -1224,7 +1442,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "b801963012",
-   "raa": "Solbær, citrusfrugter"
+   "raa": "Solbær, citrusfrugter",
+   "kom": "2025-01-09"
   },
   {
    "slug": "colombia-finca-las-flores",
@@ -1245,7 +1464,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "6a50f1a35d",
-   "raa": "Honning, hyldeblomst, fersken"
+   "raa": "Honning, hyldeblomst, fersken",
+   "kom": "2024-12-26"
   },
   {
    "slug": "kenya-gicherori",
@@ -1266,7 +1486,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "fbc01998f7",
-   "raa": "Skovbær, grapefrugt"
+   "raa": "Skovbær, grapefrugt",
+   "kom": "2024-11-28"
   },
   {
    "slug": "indonesien-camintoran",
@@ -1287,7 +1508,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "af6e7426ed",
-   "raa": "Vandmelon, dadler, kakaonibs"
+   "raa": "Vandmelon, dadler, kakaonibs",
+   "kom": "2024-11-27"
   },
   {
    "slug": "honduras-comicovel",
@@ -1308,7 +1530,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "1e357aebd7",
-   "raa": "Nødder, citrus"
+   "raa": "Nødder, citrus",
+   "kom": "2024-11-22"
   },
   {
    "slug": "julekaffe-2024",
@@ -1329,7 +1552,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "7644dfb409",
-   "raa": "Mørk chokolade, kirsebær, klementin"
+   "raa": "Mørk chokolade, kirsebær, klementin",
+   "kom": "2024-11-16"
   },
   {
    "slug": "mexico-el-arroyon",
@@ -1350,7 +1574,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "c456d18a23",
-   "raa": "Rørsukker, citrus"
+   "raa": "Rørsukker, citrus",
+   "kom": "2024-11-11"
   },
   {
    "slug": "costa-rica-carrizal",
@@ -1371,7 +1596,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "791127b3a9",
-   "raa": "Fersken, citrusfrugt, honning"
+   "raa": "Fersken, citrusfrugt, honning",
+   "kom": "2024-11-11"
   },
   {
    "slug": "el-salvador-marina-cumbre",
@@ -1392,7 +1618,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "1b2a729a68",
-   "raa": "Ahornsirup, røde æbler"
+   "raa": "Ahornsirup, røde æbler",
+   "kom": "2024-08-18"
   },
   {
    "slug": "kenya-ragati",
@@ -1413,7 +1640,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "e6dea3b3e1",
-   "raa": "Stikkelsbær, citrus"
+   "raa": "Stikkelsbær, citrus",
+   "kom": "2024-08-14"
   },
   {
    "slug": "colombia-finca-bet-el-anaerobic",
@@ -1434,7 +1662,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "6dde7bd4a9",
-   "raa": ""
+   "raa": "",
+   "kom": "2024-07-05"
   },
   {
    "slug": "colombia-finca-el-diviso-geisha",
@@ -1455,7 +1684,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "9cbadc0b09",
-   "raa": "Citrus, honningmelon"
+   "raa": "Citrus, honningmelon",
+   "kom": "2024-06-12"
   },
   {
    "slug": "rwanda-coko",
@@ -1476,7 +1706,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "b3f4d0138c",
-   "raa": "Mandarin, honning"
+   "raa": "Mandarin, honning",
+   "kom": "2024-05-08"
   },
   {
    "slug": "peru-del-futuro",
@@ -1497,7 +1728,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "c290cc33bc",
-   "raa": "Mørk chokolade"
+   "raa": "Mørk chokolade",
+   "kom": "2024-05-08"
   },
   {
    "slug": "brasilien-paulo-da-silva",
@@ -1518,7 +1750,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "b2e273dd9f",
-   "raa": "Nougat, bagt æble"
+   "raa": "Nougat, bagt æble",
+   "kom": "2024-04-19"
   },
   {
    "slug": "etiopien-gotiti",
@@ -1539,7 +1772,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "082e7d9755",
-   "raa": "Jordbær, vanilje"
+   "raa": "Jordbær, vanilje",
+   "kom": "2024-02-03"
   },
   {
    "slug": "colombia-la-regina",
@@ -1560,7 +1794,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "d11c285c61",
-   "raa": "Stenfrugter, honning"
+   "raa": "Stenfrugter, honning",
+   "kom": "2023-12-23"
   },
   {
    "slug": "etiopien-megadu",
@@ -1581,7 +1816,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "e87c81bc86",
-   "raa": "Modne blommer, mælkechokolade"
+   "raa": "Modne blommer, mælkechokolade",
+   "kom": "2023-12-12"
   },
   {
    "slug": "julekaffe-2023",
@@ -1602,7 +1838,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "b1b95a637e",
-   "raa": "Citrusfrugter, karamel"
+   "raa": "Citrusfrugter, karamel",
+   "kom": "2023-11-23"
   },
   {
    "slug": "costa-rica-aquiares-anaerobic-honey",
@@ -1623,7 +1860,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "bc208695e7",
-   "raa": "Honning, vanilje"
+   "raa": "Honning, vanilje",
+   "kom": "2023-10-11"
   },
   {
    "slug": "costa-rica-aquiares-red-honey",
@@ -1644,7 +1882,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "0a414166b8",
-   "raa": "Fersken, hasselnød"
+   "raa": "Fersken, hasselnød",
+   "kom": "2023-07-27"
   },
   {
    "slug": "costa-rica-aquiares-peaberry",
@@ -1665,7 +1904,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "9bfdea4cc3",
-   "raa": "Chokolade, karamel, citrusfrugt"
+   "raa": "Chokolade, karamel, citrusfrugt",
+   "kom": "2023-07-14"
   },
   {
    "slug": "kenya-gakuyu-ini-2023",
@@ -1686,7 +1926,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "2dba49fc20",
-   "raa": "Solbær, brombær"
+   "raa": "Solbær, brombær",
+   "kom": "2023-06-08"
   },
   {
    "slug": "brasilien-santo-antonio",
@@ -1707,7 +1948,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "f14364a687",
-   "raa": "Brownie, bagt æble"
+   "raa": "Brownie, bagt æble",
+   "kom": "2023-05-07"
   },
   {
    "slug": "rwanda-abakundakawa",
@@ -1728,7 +1970,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "55eb7a1825",
-   "raa": "Mandarin, honning"
+   "raa": "Mandarin, honning",
+   "kom": "2023-04-08"
   },
   {
    "slug": "etiopien-derikocha",
@@ -1749,7 +1992,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "6648bffd76",
-   "raa": "Bærkompot"
+   "raa": "Bærkompot",
+   "kom": "2023-03-12"
   },
   {
    "slug": "etiopien-belekara",
@@ -1770,7 +2014,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "0fbad35a7f",
-   "raa": "Citrusfrugt"
+   "raa": "Citrusfrugt",
+   "kom": "2023-02-16"
   },
   {
    "slug": "el-salvador-finca-atzumpa",
@@ -1791,7 +2036,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "bb9832ad05",
-   "raa": "Blomme, kirsebær, hvid chokolade"
+   "raa": "Blomme, kirsebær, hvid chokolade",
+   "kom": "2023-01-06"
   },
   {
    "slug": "kenya-kabingara",
@@ -1812,7 +2058,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "05911eb5d3",
-   "raa": "Ribs, marcipan, hvid chokolade"
+   "raa": "Ribs, marcipan, hvid chokolade",
+   "kom": "2023-01-05"
   },
   {
    "slug": "julekaffe-2022",
@@ -1833,7 +2080,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "0e339b6110",
-   "raa": "Klementin, nougat"
+   "raa": "Klementin, nougat",
+   "kom": "2022-11-17"
   },
   {
    "slug": "costa-rica-hacienda-sonora-2022",
@@ -1854,7 +2102,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "c7423d694b",
-   "raa": "Tørret frugt, tropiske frugter, brun farin"
+   "raa": "Tørret frugt, tropiske frugter, brun farin",
+   "kom": "2022-09-16"
   },
   {
    "slug": "guatemala-finca-medina-yellow-honey",
@@ -1875,7 +2124,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "08c3e3a792",
-   "raa": "Mælkechokolade, blodappelsin"
+   "raa": "Mælkechokolade, blodappelsin",
+   "kom": "2022-08-14"
   },
   {
    "slug": "colombia-finca-la-soledad",
@@ -1896,7 +2146,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "55104f6442",
-   "raa": "Mandarin, lime, afstemt syrlighed"
+   "raa": "Mandarin, lime, afstemt syrlighed",
+   "kom": "2022-05-08"
   },
   {
    "slug": "colombia-aponte-2022",
@@ -1917,7 +2168,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "686f92a7b6",
-   "raa": "Stenfrugt"
+   "raa": "Stenfrugt",
+   "kom": "2022-03-12"
   },
   {
    "slug": "etiopien-harbegona",
@@ -1938,7 +2190,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "b7b27f5e58",
-   "raa": "Honning, melon, skovbær"
+   "raa": "Honning, melon, skovbær",
+   "kom": "2022-01-06"
   },
   {
    "slug": "julekaffe-2021",
@@ -1959,7 +2212,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "628e18645c",
-   "raa": "Klementin, chokolade"
+   "raa": "Klementin, chokolade",
+   "kom": "2021-11-16"
   },
   {
    "slug": "el-salvador-finca-atzumpa-22",
@@ -1980,7 +2234,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "ea67db1c83",
-   "raa": "Karamel"
+   "raa": "Karamel",
+   "kom": "2021-10-07"
   },
   {
    "slug": "etiopien-chelchele",
@@ -2001,7 +2256,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "67436b46ef",
-   "raa": "Blåbær, lime, en karamelagtig finish"
+   "raa": "Blåbær, lime, en karamelagtig finish",
+   "kom": "2021-10-01"
   },
   {
    "slug": "honduras-pedro-sagastume",
@@ -2022,7 +2278,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "dec120b0ea",
-   "raa": "Mørk chokolade, rørsukker, rødt æble"
+   "raa": "Mørk chokolade, rørsukker, rødt æble",
+   "kom": "2021-09-07"
   },
   {
    "slug": "guatemala-el-boqueron",
@@ -2043,7 +2300,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "bd723f43ed",
-   "raa": "Kakao, blomme"
+   "raa": "Kakao, blomme",
+   "kom": "2021-08-18"
   },
   {
    "slug": "colombia-la-cristalina",
@@ -2064,7 +2322,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "03e6981871",
-   "raa": "Mælkechokolade, blodappelsin, kirsebær, kiwi"
+   "raa": "Mælkechokolade, blodappelsin, kirsebær, kiwi",
+   "kom": "2021-06-14"
   },
   {
    "slug": "kenya-kagongo",
@@ -2085,7 +2344,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "16508b3892",
-   "raa": "Solbær, vanilje"
+   "raa": "Solbær, vanilje",
+   "kom": "2021-06-03"
   },
   {
    "slug": "rwanda-muteteli",
@@ -2106,7 +2366,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "d1692f345d",
-   "raa": "Æble"
+   "raa": "Æble",
+   "kom": "2021-03-01"
   },
   {
    "slug": "brasilien-manasses-sampaio",
@@ -2127,7 +2388,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "0a9b072198",
-   "raa": "Hasselnød, karamel"
+   "raa": "Hasselnød, karamel",
+   "kom": "2021-02-28"
   },
   {
    "slug": "etiopien-shakiso",
@@ -2148,7 +2410,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "75e4a852af",
-   "raa": ""
+   "raa": "",
+   "kom": "2021-01-04"
   },
   {
    "slug": "julekaffe-2020",
@@ -2169,7 +2432,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "aa918d28f2",
-   "raa": "Karamel, chokolade"
+   "raa": "Karamel, chokolade",
+   "kom": "2020-12-01"
   },
   {
    "slug": "etiopien-aricha",
@@ -2190,7 +2454,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "e3548cdd18",
-   "raa": "Jordbær"
+   "raa": "Jordbær",
+   "kom": "2020-05-29"
   },
   {
    "slug": "nicaragua-colibri-azul",
@@ -2211,7 +2476,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "318d7565bd",
-   "raa": ""
+   "raa": "",
+   "kom": "2019-11-26"
   },
   {
    "slug": "kenya-ruka-chui",
@@ -2232,7 +2498,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "3448b5e419",
-   "raa": "Mørke bær"
+   "raa": "Mørke bær",
+   "kom": "2019-11-16"
   },
   {
    "slug": "costa-rica-finca-sonora",
@@ -2253,7 +2520,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "2fe2a928b6",
-   "raa": "Karamel, grapefrugt"
+   "raa": "Karamel, grapefrugt",
+   "kom": "2019-06-25"
   },
   {
    "slug": "papua-new-guinea-sigri",
@@ -2274,7 +2542,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "7e1f1da270",
-   "raa": ""
+   "raa": "",
+   "kom": "2019-06-07"
   },
   {
    "slug": "congo-kawa-kabuya",
@@ -2295,7 +2564,8 @@
    "foerst": "2026-12-24",
    "sidst": "2026-12-30",
    "mrk": "e6cbafb674",
-   "raa": "Skovbær"
+   "raa": "Skovbær",
+   "kom": "2019-02-01"
   }
  ]
 }
