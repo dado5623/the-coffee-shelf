@@ -26,7 +26,7 @@ const iGrp=(g,V,r,x,D)=>g.o.some(o=>V.includes(o[0])&&i(g,o,r,x,D));
 // ---------- Søgning. Den forstår tal med enhed, fx "93 grader", "2 hæld", "15 g" og "under 3 min", og leder ellers i teksten
 const TAL={en:1,et:1,'ét':1,to:2,tre:3,fire:4,fem:5,seks:6,one:1,two:2,three:3,four:4,five:5},tn=s=>TAL[s]||+String(s).replace(',','.'),N='(\\d+(?:[.,]\\d+)?)';
 const R=[[/(^|\s)(?:uden|ingen|no|without)\s+blooms?(?=\s|$)/,()=>(r,x)=>!x.bloom],[/(^|\s)(?:med\s+)?blooms?(?=\s|$)/,()=>(r,x)=>!!x.bloom],
- [/(^|\s)(\d+|en|et|ét|to|tre|fire|fem|seks|one|two|three|four|five)\s*(?:hæld|hældninger|pours?)(?=\s|$)/,m=>(r,x)=>x.haeld===tn(m[2])],
+ [/(^|\s)(\d+|en|et|ét|to|tre|fire|fem|seks|one|two|three|four|five)\s*(?:hæld|hældninger|pours?)(?=\s|$)/,m=>(r,x,D,t)=>x.haeld===tn(m[2])||t.includes(m[0].trim())],
  [new RegExp('(^|\\s)(under|over)\\s+(\\d+)(?::(\\d\\d))?\\s*(min\\w*\\.?|sek\\w*\\.?)?(?=\\s|$)'),m=>{const s=/^sek/.test(m[5]||'')?+m[3]:m[3]*60+ +(m[4]||0);return(r,x)=>x.tot!=null&&(m[2]==='under'?x.tot<s:x.tot>s)}],
  [new RegExp('(^|\\s)'+N+'\\s*(?:°\\s*c?|grader\\w*|c)(?=\\s|$)'),m=>(r,x)=>x.t!=null&&Math.abs(x.t-tn(m[2]))<=.5],
  [new RegExp('(^|\\s)'+N+'\\s*(?:g|gram)(?=\\s|$)'),m=>(r)=>[r.c,r.w].some(v=>Math.abs(v-tn(m[2]))<=.5)]],FYLD=['med','og','ved','vand','på','i','til','opskrift','opskrifter','metode','metoder'];
