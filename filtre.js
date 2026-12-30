@@ -18,10 +18,12 @@ const mellem=(a,b)=>v=>v>=a&&v<b,G=[
  {k:'pos',n:'Position',v:x=>x.pos,o:[['Normal','Filteret nedad'],['Omvendt','Omvendt']]},
  {k:'fort',n:'Fortynding',v:x=>x.fort==null?null:x.fort?'ja':'nej',o:[['ja','Fortyndes til sidst'],['nej','Fortyndes ikke']]},
  {k:'rist',n:'Ristning',v:x=>x.ri,o:[['Lys','Til lyse bønner'],['Mørk','Til mørke bønner']]},
- {k:'vis',n:'Vis kun',o:[['fav','Favoritter',(r,D)=>D.fav(r)],['egne','Mine egne',(r)=>!!r.egen],['ny','Ikke prøvet',(r,D)=>!D.proevet(r)],['proevet','Prøvet før',(r,D)=>D.proevet(r)],['let','Nemme',r=>(r.tag||[]).includes('let')],['vm','Fra VM',r=>(r.tag||[]).includes('vm')],['is','Kolde',r=>(r.tag||[]).includes('is')],['stor','Store bryg',r=>(r.tag||[]).includes('stor')]]}];
+ // Står som en kontakt over filtrene og ikke som et filter i rækken
+ {k:'mine',n:'Hvilke',o:[['fav','Favoritter',(r,D)=>D.fav(r)],['egne','Mine egne',r=>!!r.egen]]},
+ {k:'vis',n:'Vis kun',o:[['ny','Ikke prøvet',(r,D)=>!D.proevet(r)],['proevet','Prøvet før',(r,D)=>D.proevet(r)],['let','Nemme',r=>(r.tag||[]).includes('let')],['vm','Fra VM',r=>(r.tag||[]).includes('vm')],['is','Kolde',r=>(r.tag||[]).includes('is')],['stor','Store bryg',r=>(r.tag||[]).includes('stor')]]}];
 const grp=k=>G.find(g=>g.k===k),es=r=>+SKUD.includes(r.m);
 // Falder opskriften i en af mulighederne?
-const i=(g,o,r,x,D)=>{if(g.k==='vis')return o[2](r,D);if(g.f){const v=g.f(x);return v!=null&&(o[3]==null||o[3]===es(r))&&o[2](v)}return g.v(x)===o[0]};
+const i=(g,o,r,x,D)=>{if(g.k==='vis'||g.k==='mine')return o[2](r,D);if(g.f){const v=g.f(x);return v!=null&&(o[3]==null||o[3]===es(r))&&o[2](v)}return g.v(x)===o[0]};
 const iGrp=(g,V,r,x,D)=>g.o.some(o=>V.includes(o[0])&&i(g,o,r,x,D));
 // ---------- Søgning. Den forstår tal med enhed, fx "93 grader", "2 hæld", "15 g" og "under 3 min", og leder ellers i teksten
 const TAL={en:1,et:1,'ét':1,to:2,tre:3,fire:4,fem:5,seks:6,one:1,two:2,three:3,four:4,five:5},tn=s=>TAL[s]||+String(s).replace(',','.'),N='(\\d+(?:[.,]\\d+)?)';
@@ -33,12 +35,12 @@ const R=[[/(^|\s)(?:uden|ingen|no|without)\s+blooms?(?=\s|$)/,()=>(r,x)=>!x.bloo
 function soeg(q){let s=' '+String(q||'').toLowerCase().replace(/\s+/g,' ').trim()+' ';const T=[];for(const[re,f]of R)for(let m;m=s.match(re);){T.push(f(m));s=s.replace(re,' ')}
  for(const o of s.split(/[\s,]+/).filter(o=>o&&!FYLD.includes(o)))T.push((r,x,D,t)=>t.includes(o)||/^\d+([.,]\d+)?$/.test(o)&&[x.t,r.c,r.w].includes(tn(o)));return T}
 const tekst=(r,x,D)=>[r.n,r.da,r.by,r.g,D.met(r.m),D.kaffe(r),x.pos,x.ri&&(x.ri==='Lys'?'lyse bønner lys ristning':'mørke bønner mørk ristning'),...(r.tag||[]).map(t=>({vm:'vm mester wac',let:'nem nemme',is:'iskaffe kold',stor:'stor store'})[t])].filter(Boolean).join(' ').toLowerCase();
-const nyt=()=>({q:'',v:{},aab:''}),antal=f=>Object.values(f.v).filter(V=>V.length).length,aktiv=f=>!!f.q.trim()||antal(f)>0;
+const nyt=()=>({q:'',v:{},aab:''}),antal=f=>Object.values(f.v).filter(V=>V.length).length,aktiv=f=>!!f.q.trim()||antal(f)>0,filtre=f=>!!f.q.trim()||Object.entries(f.v).some(([k,V])=>k!=='mine'&&V.length);
 // Hver opskrift skal passe i alle de grupper, man har valgt noget i, og i mindst én af mulighederne i hver gruppe
 function koer(L,f,D){const T=soeg(f.q),P=L.map(r=>({r,x:traek(r)})),A=P.filter(p=>{const t=tekst(p.r,p.x,D);return T.every(h=>h(p.r,p.x,D,t))}),valgt=G.filter(g=>f.v[g.k]?.length),
  pas=(p,uden)=>valgt.every(g=>g===uden||iGrp(g,f.v[g.k],p.r,p.x,D)),
  // En gruppe er kun med, når der er mindst to forskellige svar i listen, eller når man allerede har valgt noget i den
- grupper=G.map(g=>({g,o:g.o.filter(o=>P.some(p=>i(g,o,p.r,p.x,D))||f.v[g.k]?.includes(o[0]))})).filter(({g,o})=>f.v[g.k]?.length||(g.k==='vis'||g.k==='rist'?o.length&&P.length>1:o.length>1)).map(({g,o})=>{const B=A.filter(p=>pas(p,g));return{g,o:o.map(x=>({k:x[0],n:x[1],antal:B.filter(p=>i(g,x,p.r,p.x,D)).length,valgt:!!f.v[g.k]?.includes(x[0])})),ukendt:g.mgl?B.filter(p=>!g.o.some(x=>i(g,x,p.r,p.x,D))).length:0}});
+ grupper=G.filter(g=>g.k!=='mine').map(g=>({g,o:g.o.filter(o=>P.some(p=>i(g,o,p.r,p.x,D))||f.v[g.k]?.includes(o[0]))})).filter(({g,o})=>f.v[g.k]?.length||(g.k==='vis'||g.k==='rist'?o.length&&P.length>1:o.length>1)).map(({g,o})=>{const B=A.filter(p=>pas(p,g));return{g,o:o.map(x=>({k:x[0],n:x[1],antal:B.filter(p=>i(g,x,p.r,p.x,D)).length,valgt:!!f.v[g.k]?.includes(x[0])})),ukendt:g.mgl?B.filter(p=>!g.o.some(x=>i(g,x,p.r,p.x,D))).length:0}});
  return{L:A.filter(p=>pas(p)).map(p=>p.r),grupper}}
 const skift=(f,k,v)=>{const V=f.v[k]||[];f.v[k]=V.includes(v)?V.filter(x=>x!==v):[...V,v]};
-return{traek,koer,skift,nyt,aktiv,antal,grp}})();
+return{traek,koer,skift,nyt,aktiv,filtre,antal,grp}})();
