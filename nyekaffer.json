@@ -1,0 +1,3913 @@
+{
+ "opdateret": "2026-12-30",
+ "butikker": {
+  "cc": {
+   "n": "Coffee Collective",
+   "u": "https://coffeecollective.dk",
+   "opdateret": ""
+  },
+  "lacabra": {
+   "n": "La Cabra",
+   "u": "https://lacabra.com",
+   "opdateret": "2026-12-30"
+  },
+  "prolog": {
+   "n": "Prolog",
+   "u": "https://www.prologcoffee.com",
+   "opdateret": "2026-12-30"
+  },
+  "april": {
+   "n": "April",
+   "u": "https://www.aprilcoffeeroasters.com",
+   "opdateret": "2026-12-30"
+  },
+  "stiller": {
+   "n": "Stiller’s Coffee",
+   "u": "https://stillerscoffee.dk",
+   "opdateret": "2026-12-30"
+  },
+  "lajmi": {
+   "n": "Lajmi",
+   "u": "https://lajmi.dk",
+   "opdateret": "2026-12-30"
+  },
+  "nrc": {
+   "n": "Nordic Roasting Co.",
+   "u": "https://www.nordicroasting.com",
+   "opdateret": "2026-12-30"
+  },
+  "am": {
+   "n": "Andersen & Maillard",
+   "u": "https://www.andersenmaillard.dk",
+   "opdateret": "2026-12-30"
+  },
+  "sensei": {
+   "n": "Sensei",
+   "u": "https://sensei.coffee",
+   "opdateret": "2026-12-30"
+  },
+  "artisan": {
+   "n": "The Artisan",
+   "u": "https://theartisan.dk",
+   "opdateret": "2026-12-30"
+  },
+  "clever": {
+   "n": "Clever Coffee",
+   "u": "https://clevercoffee.dk",
+   "opdateret": "2026-12-30"
+  }
+ },
+ "kaffer": [
+  {
+   "ris": "lacabra",
+   "slug": "hacienda-la-papaya-natural-geisha",
+   "name": "Hacienda La Papaya Natural Geisha",
+   "origin": "",
+   "omraade": "Saraguro, Loja",
+   "process": "Natural",
+   "variety": "Geisha",
+   "hoejde": "2100",
+   "notes": "Fersken, rose, citrus",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 100,
+     "kr": 245,
+     "lager": true
+    }
+   ],
+   "url": "https://lacabra.com/products/hacienda-la-papaya-natural-geisha",
+   "kom": "2026-12-08",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "lacabra",
+   "slug": "hermanos-aguilera",
+   "name": "Hermanos Aguilera",
+   "origin": "Costa Rica",
+   "omraade": "West Valley, Costa Rica",
+   "process": "Honey",
+   "variety": "SL28",
+   "hoejde": "1500",
+   "notes": "",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 200,
+     "kr": 155,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 739,
+     "lager": true
+    }
+   ],
+   "url": "https://lacabra.com/products/hermanos-aguilera",
+   "kom": "2026-11-25",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "lacabra",
+   "slug": "la-divina-natural",
+   "name": "La Divina Natural",
+   "origin": "El Salvador",
+   "omraade": "Apaneca-Ilamatepec (Palo de Campana), El Salvador",
+   "process": "Natural",
+   "variety": "Pacamara",
+   "hoejde": "1550-1830",
+   "notes": "Stenfrugt, rødvin, brun farin",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 200,
+     "kr": 240,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 899,
+     "lager": true
+    }
+   ],
+   "url": "https://lacabra.com/products/la-divina-natural",
+   "kom": "2026-11-25",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "lacabra",
+   "slug": "nazareth",
+   "name": "Nazareth",
+   "origin": "El Salvador",
+   "omraade": "Apaneca-Ilamatepec",
+   "process": "Natural",
+   "variety": "Typica",
+   "hoejde": "1600",
+   "notes": "Kakao, hasselnød, kirsebær",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 159,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 599,
+     "lager": true
+    }
+   ],
+   "url": "https://lacabra.com/products/nazareth",
+   "kom": "2026-11-25",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "lacabra",
+   "slug": "haji-bule",
+   "name": "Haji Bule",
+   "origin": "",
+   "omraade": "Guji",
+   "process": "Vasket",
+   "variety": "Heirloom",
+   "hoejde": "2100",
+   "notes": "Jasmin, sort te, abrikos",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 159,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 599,
+     "lager": true
+    }
+   ],
+   "url": "https://lacabra.com/products/haji-bule",
+   "kom": "2026-10-21",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "lacabra",
+   "slug": "kii",
+   "name": "Kii",
+   "origin": "",
+   "omraade": "Kirinyaga",
+   "process": "Vasket",
+   "variety": "SL28, Ruiru 11, Batian",
+   "hoejde": "1800",
+   "notes": "",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 155,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 575,
+     "lager": true
+    }
+   ],
+   "url": "https://lacabra.com/products/kii",
+   "kom": "2026-07-07",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "lacabra",
+   "slug": "megadu",
+   "name": "Megadu",
+   "origin": "",
+   "omraade": "Guji",
+   "process": "Natural",
+   "variety": "Heirloom",
+   "hoejde": "2100",
+   "notes": "Brun farin, brombærmarmelade, abrikos",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 159,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 599,
+     "lager": true
+    }
+   ],
+   "url": "https://lacabra.com/products/megadu",
+   "kom": "2026-09-29",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "lacabra",
+   "slug": "profiles-subscription-terra",
+   "name": "Terra",
+   "origin": "",
+   "omraade": "",
+   "process": "",
+   "variety": "",
+   "hoejde": "",
+   "notes": "",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 139,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 278,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 515,
+     "lager": true
+    }
+   ],
+   "url": "https://lacabra.com/products/profiles-subscription",
+   "kom": "2025-12-11",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "lacabra",
+   "slug": "profiles-subscription-luna",
+   "name": "Luna",
+   "origin": "",
+   "omraade": "",
+   "process": "",
+   "variety": "",
+   "hoejde": "",
+   "notes": "",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 139,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 278,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 515,
+     "lager": true
+    }
+   ],
+   "url": "https://lacabra.com/products/profiles-subscription",
+   "kom": "2025-12-11",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "prolog",
+   "slug": "kigari-aa",
+   "name": "Kigari AA",
+   "origin": "Kenya",
+   "omraade": "Meru county",
+   "process": "Vasket",
+   "variety": "Ruiru 11, sl 28, batian",
+   "hoejde": "1600-1900",
+   "notes": "Røde frugter, granatæble, sort te",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 163,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 643,
+     "lager": false
+    }
+   ],
+   "url": "https://www.prologcoffee.com/products/kigari-aa",
+   "kom": "2026-09-02",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "prolog",
+   "slug": "diima-danche",
+   "name": "Diima Danche",
+   "origin": "Etiopien",
+   "omraade": "Gedeo, gedeb",
+   "process": "Natural",
+   "variety": "Heirloom",
+   "hoejde": "2000-2300",
+   "notes": "Bærmarmelade, viol, mælkechokolade",
+   "til": "",
+   "oeko": true,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 154,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 603,
+     "lager": false
+    }
+   ],
+   "url": "https://www.prologcoffee.com/products/diima-danche",
+   "kom": "2026-08-12",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "prolog",
+   "slug": "chelchele-washed",
+   "name": "Chelchele Washed",
+   "origin": "Etiopien",
+   "omraade": "Gedeo, gedeb",
+   "process": "Vasket",
+   "variety": "Heirloom",
+   "hoejde": "1900-2100",
+   "notes": "Fersken, jasmin, citronskal",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 152,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 596,
+     "lager": false
+    }
+   ],
+   "url": "https://www.prologcoffee.com/products/chelchele-washed",
+   "kom": "2020-08-21",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "prolog",
+   "slug": "la-mina-caturra-semi-washed",
+   "name": "La Mina Caturra Semi-Washed",
+   "origin": "Colombia",
+   "omraade": "Nariño",
+   "process": "Halvvasket",
+   "variety": "Caturra",
+   "hoejde": "1900-2100",
+   "notes": "Røde bær, stenfrugt, te",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 140,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 544,
+     "lager": true
+    }
+   ],
+   "url": "https://www.prologcoffee.com/products/la-mina-caturra-semi-washed",
+   "kom": "2026-11-25",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "prolog",
+   "slug": "aponte-caturra-washed",
+   "name": "Aponte Caturra Washed",
+   "origin": "Colombia",
+   "omraade": "Nariño",
+   "process": "Vasket",
+   "variety": "Caturra",
+   "hoejde": "2150",
+   "notes": "Brun farin, yellow blomme, æble",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 139,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 540,
+     "lager": false
+    }
+   ],
+   "url": "https://www.prologcoffee.com/products/aponte-caturra-washed",
+   "kom": "2024-05-14",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "prolog",
+   "slug": "juanachute",
+   "name": "Juanachute",
+   "origin": "Costa Rica",
+   "omraade": "Los santos, tarrazú",
+   "process": "Vasket",
+   "variety": "Catuaí",
+   "hoejde": "1600",
+   "notes": "Yellow blomme, macadamia, karamel",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 132,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 508,
+     "lager": false
+    }
+   ],
+   "url": "https://www.prologcoffee.com/products/juanachute",
+   "kom": "2026-07-29",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "prolog",
+   "slug": "la-pomarrosa-bourbon",
+   "name": "La Pomarrosa Bourbon Organic",
+   "origin": "Peru",
+   "omraade": "Colasay",
+   "process": "Vasket",
+   "variety": "Bourbon",
+   "hoejde": "1700-1850",
+   "notes": "Æble, nektarin, honning",
+   "til": "",
+   "oeko": true,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 165,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 653,
+     "lager": false
+    }
+   ],
+   "url": "https://www.prologcoffee.com/products/la-pomarrosa-bourbon",
+   "kom": "2026-07-29",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "prolog",
+   "slug": "la-higuera",
+   "name": "La Higuera Organic",
+   "origin": "Peru",
+   "omraade": "Colasay",
+   "process": "Vasket",
+   "variety": "Bourbon",
+   "hoejde": "1800-2200",
+   "notes": "Brun farin, rødt æble, stenfrugt",
+   "til": "",
+   "oeko": true,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 148,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 542,
+     "lager": false
+    }
+   ],
+   "url": "https://www.prologcoffee.com/products/la-higuera",
+   "kom": "2024-02-19",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "prolog",
+   "slug": "el-obraje-typica-washed",
+   "name": "El Obraje Typica Washed",
+   "origin": "Colombia",
+   "omraade": "Nariño",
+   "process": "Vasket",
+   "variety": "Typica",
+   "hoejde": "2300",
+   "notes": "Sød appelsin, stenfrugt, saftig",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 125,
+     "kr": 188,
+     "lager": true
+    }
+   ],
+   "url": "https://www.prologcoffee.com/products/el-obraje-typica-washed",
+   "kom": "2026-12-08",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "april",
+   "slug": "el-socorro-guatemala-washed-orange-geisha",
+   "name": "El Socorro, Washed Orange Geisha",
+   "origin": "Guatemala",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "Orange Geisha",
+   "hoejde": "",
+   "notes": "Fersken, mandarin, blomster",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 125,
+     "kr": 320,
+     "lager": true
+    },
+    {
+     "g": 250,
+     "kr": 511,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 1869,
+     "lager": true
+    }
+   ],
+   "url": "https://www.aprilcoffeeroasters.com/product/el-socorro-guatemala-washed-orange-geisha",
+   "kom": "",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "april",
+   "slug": "elinjerto-guatemala-washedgeisha",
+   "name": "El Injerto, Washed Geisha",
+   "origin": "Guatemala",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "Geisha (Auction Lot Los Nogales 2026)",
+   "hoejde": "",
+   "notes": "Jasmin, fersken, citron",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 125,
+     "kr": 633,
+     "lager": true
+    },
+    {
+     "g": 250,
+     "kr": 1012,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 3871,
+     "lager": true
+    }
+   ],
+   "url": "https://www.aprilcoffeeroasters.com/product/elinjerto-guatemala-washedgeisha",
+   "kom": "",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "april",
+   "slug": "kamavindi-kenya-washed-sl34-ab",
+   "name": "Kamavindi, Washed SL34 (AA)",
+   "origin": "Kenya",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "SL34 (AA)",
+   "hoejde": "",
+   "notes": "Bær, blomster, rødt æble, blomme",
+   "til": "Filter",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 125,
+     "kr": 150,
+     "lager": true
+    },
+    {
+     "g": 250,
+     "kr": 242,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 899,
+     "lager": true
+    }
+   ],
+   "url": "https://www.aprilcoffeeroasters.com/product/kamavindi-kenya-washed-sl34-ab",
+   "kom": "",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "april",
+   "slug": "el-morito-guatemala-washed-pacamara",
+   "name": "El Morito, Washed Red Pacamara",
+   "origin": "Guatemala",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "Red Pacamara",
+   "hoejde": "",
+   "notes": "Pomelo, røde frugter, blomster",
+   "til": "Filter",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 125,
+     "kr": 171,
+     "lager": true
+    },
+    {
+     "g": 250,
+     "kr": 275,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 918,
+     "lager": true
+    }
+   ],
+   "url": "https://www.aprilcoffeeroasters.com/product/el-morito-guatemala-washed-pacamara",
+   "kom": "",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "april",
+   "slug": "kamavindi-kenya-washed-mixed-varietals-aa",
+   "name": "Kamavindi, Washed SL28 & SL34 (AB)",
+   "origin": "Kenya",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "SL34 & SL28 (AB)",
+   "hoejde": "",
+   "notes": "Bær, rødt æble, blomme",
+   "til": "Filter",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 125,
+     "kr": 140,
+     "lager": true
+    },
+    {
+     "g": 250,
+     "kr": 225,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 759,
+     "lager": true
+    }
+   ],
+   "url": "https://www.aprilcoffeeroasters.com/product/kamavindi-kenya-washed-mixed-varietals-aa",
+   "kom": "",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "april",
+   "slug": "tadesse-ethiopia-washed-krume-74158",
+   "name": "Tadesse, Washed Krume 74158",
+   "origin": "Etiopien",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "Krume 74158",
+   "hoejde": "",
+   "notes": "Fersken, jasmin, candied citron",
+   "til": "Filter",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 125,
+     "kr": 146,
+     "lager": true
+    },
+    {
+     "g": 250,
+     "kr": 234,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 757,
+     "lager": true
+    }
+   ],
+   "url": "https://www.aprilcoffeeroasters.com/product/tadesse-ethiopia-washed-krume-74158",
+   "kom": "",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "april",
+   "slug": "el-morito-guatemala-washed-red-pacamara-new-launch-filter-copy",
+   "name": "El Morito, Washed Red Pacamara",
+   "origin": "Guatemala",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "Red Pacamara",
+   "hoejde": "",
+   "notes": "Pomelo, røde frugter, blomster",
+   "til": "Espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 275,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 918,
+     "lager": true
+    }
+   ],
+   "url": "https://www.aprilcoffeeroasters.com/product/el-morito-guatemala-washed-red-pacamara-new-launch-filter-copy",
+   "kom": "",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "april",
+   "slug": "tadesse-ethiopia-washed-krume-74159",
+   "name": "Tadesse, Washed Krume 74158",
+   "origin": "Etiopien",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "Krume 74158",
+   "hoejde": "",
+   "notes": "Fersken, jasmin, candied citron",
+   "til": "Espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 234,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 757,
+     "lager": true
+    }
+   ],
+   "url": "https://www.aprilcoffeeroasters.com/product/tadesse-ethiopia-washed-krume-74159",
+   "kom": "",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "april",
+   "slug": "kamavindi-kenya-washed-mixed-varietals-aa-1",
+   "name": "Kamavindi, Washed SL28 & SL34 (AB)",
+   "origin": "Kenya",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "SL34 & SL28 (AB)",
+   "hoejde": "",
+   "notes": "Bær, rødt æble, blomme",
+   "til": "Espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 225,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 759,
+     "lager": true
+    }
+   ],
+   "url": "https://www.aprilcoffeeroasters.com/product/kamavindi-kenya-washed-mixed-varietals-aa-1",
+   "kom": "",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "april",
+   "slug": "el-socorro-guatemala-washed-maracaturra",
+   "name": "El Socorro, Washed Maracaturra",
+   "origin": "Guatemala",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "Maracaturra",
+   "hoejde": "",
+   "notes": "Stone fuit, nougat, herbs",
+   "til": "Espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 217,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 691,
+     "lager": true
+    }
+   ],
+   "url": "https://www.aprilcoffeeroasters.com/product/el-socorro-guatemala-washed-maracaturra",
+   "kom": "",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "april",
+   "slug": "el-socorro-guatemala-red-honey-maracaturra-copy",
+   "name": "El Socorro, Washed Maracaturra",
+   "origin": "Guatemala",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "Maracaturra",
+   "hoejde": "",
+   "notes": "Stenfrugt, nougat, herbs",
+   "til": "Filter",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 125,
+     "kr": 136,
+     "lager": true
+    },
+    {
+     "g": 250,
+     "kr": 217,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 691,
+     "lager": true
+    }
+   ],
+   "url": "https://www.aprilcoffeeroasters.com/product/el-socorro-guatemala-red-honey-maracaturra-copy",
+   "kom": "",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "april",
+   "slug": "volcan-azul-costa-rica-natural-sl28-3",
+   "name": "Volcan Azul, Natural SL28",
+   "origin": "Costa Rica",
+   "omraade": "",
+   "process": "Natural",
+   "variety": "SL28",
+   "hoejde": "",
+   "notes": "Red blomme, grapefrugt, bær",
+   "til": "Espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 249,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 816.57,
+     "lager": true
+    }
+   ],
+   "url": "https://www.aprilcoffeeroasters.com/product/volcan-azul-costa-rica-natural-sl28-3",
+   "kom": "",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "april",
+   "slug": "volcan-azul-costa-rica-natural-sl28-2",
+   "name": "Volcan Azul, Natural SL28",
+   "origin": "Costa Rica",
+   "omraade": "",
+   "process": "Natural",
+   "variety": "SL28",
+   "hoejde": "",
+   "notes": "Red blomme, grapefrugt, bær",
+   "til": "Filter",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 125,
+     "kr": 168.06,
+     "lager": true
+    },
+    {
+     "g": 250,
+     "kr": 249,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 816.57,
+     "lager": true
+    }
+   ],
+   "url": "https://www.aprilcoffeeroasters.com/product/volcan-azul-costa-rica-natural-sl28-2",
+   "kom": "",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "april",
+   "slug": "ethiopia-kayon-mountain-natural-heirloom-organic",
+   "name": "Ethiopia, Kayon Mountain, Natural Heirloom",
+   "origin": "Etiopien",
+   "omraade": "",
+   "process": "Natural",
+   "variety": "Heirloom",
+   "hoejde": "",
+   "notes": "Figen, rød drue, blomster",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 180,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 540,
+     "lager": true
+    }
+   ],
+   "url": "https://www.aprilcoffeeroasters.com/product/ethiopia-kayon-mountain-natural-heirloom-organic",
+   "kom": "",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "april",
+   "slug": "sustainable-profile-coffee-costa-rica-copy",
+   "name": "Sustainable Profile Coffee",
+   "origin": "Guatemala",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "Yellow Bourbon",
+   "hoejde": "",
+   "notes": "Macadamia, honeydew melon",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 120,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 400,
+     "lager": true
+    }
+   ],
+   "url": "https://www.aprilcoffeeroasters.com/product/sustainable-profile-coffee-costa-rica-copy",
+   "kom": "",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "april",
+   "slug": "sustainable-beans",
+   "name": "Sustainable Profile Coffee",
+   "origin": "Costa Rica",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "Caturra & Catuai",
+   "hoejde": "",
+   "notes": "Mælkechokolade, brun farin, red kirsebær",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 120,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 400,
+     "lager": true
+    }
+   ],
+   "url": "https://www.aprilcoffeeroasters.com/product/sustainable-beans",
+   "kom": "",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "april",
+   "slug": "sustainable-profile-coffee-kenya-1",
+   "name": "Sustainable Profile Coffee",
+   "origin": "Kenya",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "Ruiru 11",
+   "hoejde": "",
+   "notes": "Chokolade, hindbær, brombær",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 120,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 400,
+     "lager": true
+    }
+   ],
+   "url": "https://www.aprilcoffeeroasters.com/product/sustainable-profile-coffee-kenya-1",
+   "kom": "",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "april",
+   "slug": "sustainable-profile-coffee-decaf",
+   "name": "Sustainable Profile Coffee, Decaf",
+   "origin": "Costa Rica",
+   "omraade": "",
+   "process": "Honey",
+   "variety": "Caturra",
+   "hoejde": "",
+   "notes": "Rosin, nougat, røde frugter",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "kf": true,
+   "lager": false,
+   "str": [
+    {
+     "g": 250,
+     "kr": 120,
+     "lager": false
+    },
+    {
+     "g": 1000,
+     "kr": 400,
+     "lager": false
+    }
+   ],
+   "url": "https://www.aprilcoffeeroasters.com/product/sustainable-profile-coffee-decaf",
+   "kom": "",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "stiller",
+   "slug": "16-el-salvador-natural-fermented-pacamara",
+   "name": "El Salvador, natural fermented pacamara",
+   "origin": "El Salvador",
+   "omraade": "",
+   "process": "Natural",
+   "variety": "Pacamara",
+   "hoejde": "",
+   "notes": "Chokolade, mørke frugter, karamel, melasse, fersken, citron, lime",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 130,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 250,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 400,
+     "lager": true
+    }
+   ],
+   "url": "https://stillerscoffee.dk/products/16-el-salvador-natural-fermented-pacamara",
+   "kom": "2026-09-27",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "stiller",
+   "slug": "5-champion-coffee-costa-rica-honey-processed-sl-28",
+   "name": "Champion Coffee Costa Rica, Honey processed SL 28",
+   "origin": "Costa Rica",
+   "omraade": "",
+   "process": "Honey",
+   "variety": "SL28",
+   "hoejde": "",
+   "notes": "Mælkechokolade, karamel, hindbær, mandarin",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 100,
+     "kr": 100,
+     "lager": false
+    },
+    {
+     "g": 250,
+     "kr": 200,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 300,
+     "lager": true
+    }
+   ],
+   "url": "https://stillerscoffee.dk/products/5-champion-coffee-costa-rica-honey-processed-sl-28",
+   "kom": "2025-12-13",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "stiller",
+   "slug": "costa-rica-natural-villa-sarchi",
+   "name": "Costa Rica, natural Villa Sarchi",
+   "origin": "Costa Rica",
+   "omraade": "",
+   "process": "Natural",
+   "variety": "Villa Sarchi",
+   "hoejde": "",
+   "notes": "Mørk chokolade, karamel, hasselnød, kirsebær",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 130,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 200,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 350,
+     "lager": true
+    }
+   ],
+   "url": "https://stillerscoffee.dk/products/costa-rica-natural-villa-sarchi",
+   "kom": "2021-03-16",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "stiller",
+   "slug": "40-costa-rica-anaerobe-rwanda",
+   "name": "Costa Rica, Anaerobe Rwanda",
+   "origin": "Costa Rica",
+   "omraade": "",
+   "process": "Anaerob",
+   "variety": "",
+   "hoejde": "",
+   "notes": "Mørk chokolade, vilde bær, vin",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 130,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 250,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 400,
+     "lager": true
+    }
+   ],
+   "url": "https://stillerscoffee.dk/products/40-costa-rica-anaerobe-rwanda",
+   "kom": "2023-09-21",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "stiller",
+   "slug": "22-costa-rica-laurina-variety",
+   "name": "Costa Rica, Laurina variety",
+   "origin": "Costa Rica",
+   "omraade": "",
+   "process": "Natural",
+   "variety": "Laurina",
+   "hoejde": "",
+   "notes": "Mælkechokolade, sød tropisk frugt, blomster, emon/lime",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 200,
+     "lager": true
+    }
+   ],
+   "url": "https://stillerscoffee.dk/products/22-costa-rica-laurina-variety",
+   "kom": "2026-10-04",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "stiller",
+   "slug": "39-costa-rica-anerobe-java",
+   "name": "Costa Rica, Competition coffee Anaerobe Java",
+   "origin": "Costa Rica",
+   "omraade": "",
+   "process": "Anaerob",
+   "variety": "Java",
+   "hoejde": "",
+   "notes": "Mørk chokolade, granatæble, hvidvin",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 100,
+     "kr": 100,
+     "lager": false
+    },
+    {
+     "g": 250,
+     "kr": 200,
+     "lager": true
+    }
+   ],
+   "url": "https://stillerscoffee.dk/products/39-costa-rica-anerobe-java",
+   "kom": "2025-01-22",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "stiller",
+   "slug": "38-costa-rica-anaerobe-bourbon",
+   "name": "Costa Rica, Anaerobe Bourbon Anaranjado",
+   "origin": "Costa Rica",
+   "omraade": "",
+   "process": "Anaerob",
+   "variety": "Bourbon",
+   "hoejde": "",
+   "notes": "Mælkechokolade, karamel, fersken, hasselnød",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 130,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 200,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 400,
+     "lager": true
+    }
+   ],
+   "url": "https://stillerscoffee.dk/products/38-costa-rica-anaerobe-bourbon",
+   "kom": "2023-03-12",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "stiller",
+   "slug": "5-champion-coffee-costa-rica-anaerobe-processed-sl-28",
+   "name": "Champion Coffee Costa Rica, Anaerobe processed SL 28",
+   "origin": "Costa Rica",
+   "omraade": "",
+   "process": "Anaerob",
+   "variety": "SL28",
+   "hoejde": "",
+   "notes": "Mælkechokolade, karamel, hindbær, blåbær, mandarin",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 200,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 300,
+     "lager": true
+    }
+   ],
+   "url": "https://stillerscoffee.dk/products/5-champion-coffee-costa-rica-anaerobe-processed-sl-28",
+   "kom": "2019-03-24",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "stiller",
+   "slug": "4-costa-rica-red-honey-san-isidro",
+   "name": "Costa Rica, red honey San Isidro",
+   "origin": "Costa Rica",
+   "omraade": "",
+   "process": "Honey",
+   "variety": "",
+   "hoejde": "",
+   "notes": "Mælkechokolade, karamel, vanilje, hyben, æble",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 130,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 200,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 350,
+     "lager": true
+    }
+   ],
+   "url": "https://stillerscoffee.dk/products/4-costa-rica-red-honey-san-isidro",
+   "kom": "2019-12-06",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "stiller",
+   "slug": "17-costa-rica-yellow-honey-h3",
+   "name": "Costa Rica, Yellow honey H3",
+   "origin": "Costa Rica",
+   "omraade": "",
+   "process": "Honey",
+   "variety": "",
+   "hoejde": "",
+   "notes": "Mælkechokolade, karamel, fersken, vanilje",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 130,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 200,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 350,
+     "lager": true
+    }
+   ],
+   "url": "https://stillerscoffee.dk/products/17-costa-rica-yellow-honey-h3",
+   "kom": "2019-02-22",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "stiller",
+   "slug": "25-costa-rica-natural-processed-obata",
+   "name": "Costa Rica, natural processed Obata",
+   "origin": "Costa Rica",
+   "omraade": "",
+   "process": "Natural",
+   "variety": "Obata",
+   "hoejde": "",
+   "notes": "Chokolade, karamel, honning, jordbær, mandel, citron, mandarin",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 130,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 200,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 350,
+     "lager": true
+    }
+   ],
+   "url": "https://stillerscoffee.dk/products/25-costa-rica-natural-processed-obata",
+   "kom": "2021-06-06",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "stiller",
+   "slug": "00-colombia-decaf-amenaza-menor",
+   "name": "Colombia, Decaf Amenaza Menor",
+   "origin": "Colombia",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "",
+   "hoejde": "",
+   "notes": "Papaya like fruit, bagte røde æbler, karamel, rosin",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "kf": true,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 130,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 200,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 350,
+     "lager": true
+    }
+   ],
+   "url": "https://stillerscoffee.dk/products/00-colombia-decaf-amenaza-menor",
+   "kom": "2026-02-25",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "stiller",
+   "slug": "10-costa-rica-natural-caturra",
+   "name": "Costa Rica, Natural Caturra",
+   "origin": "Costa Rica",
+   "omraade": "",
+   "process": "Natural",
+   "variety": "Caturra",
+   "hoejde": "",
+   "notes": "Chokolade, kirsebær, blomme, papaya, vanilje",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 130,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 200,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 350,
+     "lager": true
+    }
+   ],
+   "url": "https://stillerscoffee.dk/products/10-costa-rica-natural-caturra",
+   "kom": "2019-03-06",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "stiller",
+   "slug": "8-colombia-el-lote-by-hector-garden",
+   "name": "Colombia, El Lote By Hector Garden",
+   "origin": "Colombia",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "Castillo",
+   "hoejde": "",
+   "notes": "Mørk chokolade, hyben, marmelade, black, tart",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 130,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 200,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 350,
+     "lager": true
+    }
+   ],
+   "url": "https://stillerscoffee.dk/products/8-colombia-el-lote-by-hector-garden",
+   "kom": "2026-08-19",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "stiller",
+   "slug": "7-honduras-wet-fermented-ih-90",
+   "name": "Honduras, Wet fermented IH-90",
+   "origin": "Honduras",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "",
+   "hoejde": "",
+   "notes": "Karamel, gul frugt, dark mælkechokolade, dark blomme, herbal",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 130,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 200,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 350,
+     "lager": true
+    }
+   ],
+   "url": "https://stillerscoffee.dk/products/7-honduras-wet-fermented-ih-90",
+   "kom": "2026-05-27",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "stiller",
+   "slug": "60-colombia-ombligon-wet-fermented-cofermented",
+   "name": "Colombia, Ombligon wet fermented /cofermented",
+   "origin": "Colombia",
+   "omraade": "",
+   "process": "Co-fermenteret",
+   "variety": "Ombligon",
+   "hoejde": "",
+   "notes": "Karamel, appelsin, honning, pollen, røde bær, kirsebær, chokolade",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 200,
+     "lager": true
+    }
+   ],
+   "url": "https://stillerscoffee.dk/products/60-colombia-ombligon-wet-fermented-cofermented",
+   "kom": "2025-12-03",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "stiller",
+   "slug": "18-kenya-chania-estate",
+   "name": "Kenya, Chania Estate",
+   "origin": "Kenya",
+   "omraade": "",
+   "process": "",
+   "variety": "",
+   "hoejde": "",
+   "notes": "Honning, tomat, mælk, mælkechokolade, brombær, æble",
+   "til": "Filter",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 150,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 250,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 400,
+     "lager": true
+    }
+   ],
+   "url": "https://stillerscoffee.dk/products/18-kenya-chania-estate",
+   "kom": "2026-01-27",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "stiller",
+   "slug": "8-colombia-la-argelia-1-by-lisandro-aldana",
+   "name": "Colombia, La Argelia #1 by Lisandro Aldana",
+   "origin": "Colombia",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "",
+   "hoejde": "",
+   "notes": "Toffee, mango, tørret frugt, fudge, mandel, black current",
+   "til": "Espresso",
+   "oeko": false,
+   "lager": false,
+   "str": [
+    {
+     "g": 250,
+     "kr": 130,
+     "lager": false
+    },
+    {
+     "g": 500,
+     "kr": 200,
+     "lager": false
+    },
+    {
+     "g": 1000,
+     "kr": 350,
+     "lager": false
+    }
+   ],
+   "url": "https://stillerscoffee.dk/products/8-colombia-la-argelia-1-by-lisandro-aldana",
+   "kom": "2026-01-22",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "stiller",
+   "slug": "30-rwanda-mahembe",
+   "name": "Rwanda, Mahembe",
+   "origin": "Rwanda",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "Bourbon",
+   "hoejde": "",
+   "notes": "Kakao, karamel, tangerie, hibiscus, vanilje",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 130,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 200,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 350,
+     "lager": true
+    }
+   ],
+   "url": "https://stillerscoffee.dk/products/30-rwanda-mahembe",
+   "kom": "2024-11-06",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "stiller",
+   "slug": "costa-rica-natural-typica",
+   "name": "Costa Rica, Natural Typica",
+   "origin": "Costa Rica",
+   "omraade": "",
+   "process": "Natural",
+   "variety": "Typica",
+   "hoejde": "",
+   "notes": "Chokolade, jordbær, hyben, vin",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 150,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 250,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 400,
+     "lager": true
+    }
+   ],
+   "url": "https://stillerscoffee.dk/products/costa-rica-natural-typica",
+   "kom": "2019-09-23",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "stiller",
+   "slug": "36-costa-rica-dobbelt-fermented-caturra",
+   "name": "Costa Rica, Dobbelt fermented Caturra",
+   "origin": "Costa Rica",
+   "omraade": "",
+   "process": "Fermenteret",
+   "variety": "Caturra",
+   "hoejde": "",
+   "notes": "Mørk chokolade, papaya",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 150,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 250,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 400,
+     "lager": true
+    }
+   ],
+   "url": "https://stillerscoffee.dk/products/36-costa-rica-dobbelt-fermented-caturra",
+   "kom": "2022-11-03",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "stiller",
+   "slug": "2-champion-coffee-costa-rica-anerobe-caturra-gesha",
+   "name": "Champion Coffee Costa Rica, Anerobe Caturra/Gesha",
+   "origin": "Costa Rica",
+   "omraade": "",
+   "process": "",
+   "variety": "Geisha, Caturra",
+   "hoejde": "",
+   "notes": "Karamel, fersken/honning, jasmin sweetness, mandarin, citric, french nougat",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 150,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 250,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 400,
+     "lager": true
+    }
+   ],
+   "url": "https://stillerscoffee.dk/products/2-champion-coffee-costa-rica-anerobe-caturra-gesha",
+   "kom": "2019-03-06",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "stiller",
+   "slug": "37-costa-rica-anaerobe-san-isidro",
+   "name": "Costa Rica, Anaerobe San Isidro",
+   "origin": "Costa Rica",
+   "omraade": "",
+   "process": "Anaerob",
+   "variety": "",
+   "hoejde": "",
+   "notes": "Hyben, karamel, camomile",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 130,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 225,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 400,
+     "lager": true
+    }
+   ],
+   "url": "https://stillerscoffee.dk/products/37-costa-rica-anaerobe-san-isidro",
+   "kom": "2022-12-26",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "stiller",
+   "slug": "1-champion-coffee-costa-rica-honey-gesha",
+   "name": "Champion Coffee Costa Rica, Honey Gesha",
+   "origin": "Costa Rica",
+   "omraade": "",
+   "process": "Honey",
+   "variety": "Geisha",
+   "hoejde": "",
+   "notes": "Mælkechokolade, honning, blåbær, jasmin, lime/rød drue fruit",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 100,
+     "kr": 99,
+     "lager": true
+    },
+    {
+     "g": 250,
+     "kr": 250,
+     "lager": true
+    }
+   ],
+   "url": "https://stillerscoffee.dk/products/1-champion-coffee-costa-rica-honey-gesha",
+   "kom": "2020-06-26",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "stiller",
+   "slug": "costa-rica-cascarra-from-alejo-castro",
+   "name": "Costa Rica, Cascarra from Alejo Castro",
+   "origin": "Costa Rica",
+   "omraade": "",
+   "process": "",
+   "variety": "",
+   "hoejde": "",
+   "notes": "",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 150,
+     "kr": 89,
+     "lager": true
+    }
+   ],
+   "url": "https://stillerscoffee.dk/products/costa-rica-cascarra-from-alejo-castro",
+   "kom": "2024-05-17",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "stiller",
+   "slug": "kaffe-abonnement-pa-12x500g-kaffe",
+   "name": "Kaffe abonnement på 12x500g kaffe",
+   "origin": "",
+   "omraade": "",
+   "process": "",
+   "variety": "",
+   "hoejde": "",
+   "notes": "",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 500,
+     "kr": 2800,
+     "lager": true
+    }
+   ],
+   "url": "https://stillerscoffee.dk/products/kaffe-abonnement-pa-12x500g-kaffe",
+   "kom": "2019-04-03",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "stiller",
+   "slug": "kaffe-abonnement-pa-12x1000g-kaffe",
+   "name": "Kaffe abonnement på 12x1000g kaffe.",
+   "origin": "",
+   "omraade": "",
+   "process": "",
+   "variety": "",
+   "hoejde": "",
+   "notes": "",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 1000,
+     "kr": 4100,
+     "lager": true
+    }
+   ],
+   "url": "https://stillerscoffee.dk/products/kaffe-abonnement-pa-12x1000g-kaffe",
+   "kom": "2019-02-25",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "stiller",
+   "slug": "kaffe-abonnement-pa-12x-250g-kaffe",
+   "name": "Kaffe abonnement på 12x 250g kaffe",
+   "origin": "",
+   "omraade": "",
+   "process": "",
+   "variety": "",
+   "hoejde": "",
+   "notes": "12x 250 g, stiller's coffee",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 1900,
+     "lager": true
+    }
+   ],
+   "url": "https://stillerscoffee.dk/products/kaffe-abonnement-pa-12x-250g-kaffe",
+   "kom": "2019-02-25",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "stiller",
+   "slug": "coffee-gin-in-colab-with-njord-gin",
+   "name": "Coffee Gin in Colab with Njord Gin",
+   "origin": "",
+   "omraade": "",
+   "process": "",
+   "variety": "",
+   "hoejde": "",
+   "notes": "",
+   "til": "",
+   "oeko": false,
+   "lager": false,
+   "str": [
+    {
+     "g": 500,
+     "kr": 498,
+     "lager": false
+    }
+   ],
+   "url": "https://stillerscoffee.dk/products/coffee-gin-in-colab-with-njord-gin",
+   "kom": "2021-12-04",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "lajmi",
+   "slug": "honduras-ceiba",
+   "name": "Ceiba ØKO",
+   "origin": "Honduras",
+   "omraade": "",
+   "process": "Honey",
+   "variety": "",
+   "hoejde": "",
+   "notes": "Brun farin, cashewnød, mørk chokolade, tørret frugt",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 120,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 210,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 375,
+     "lager": true
+    }
+   ],
+   "url": "https://lajmi.dk/products/honduras-ceiba",
+   "kom": "2021-03-04",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "lajmi",
+   "slug": "chania-estate",
+   "name": "Chania Estate",
+   "origin": "Kenya",
+   "omraade": "",
+   "process": "Fermenteret",
+   "variety": "",
+   "hoejde": "",
+   "notes": "Solbær, appelsin, sort te, lime",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 145,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 255,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 450,
+     "lager": true
+    }
+   ],
+   "url": "https://lajmi.dk/products/chania-estate",
+   "kom": "2026-08-18",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "lajmi",
+   "slug": "los-naranjos",
+   "name": "Los Naranjos",
+   "origin": "El Salvador",
+   "omraade": "",
+   "process": "Natural",
+   "variety": "",
+   "hoejde": "",
+   "notes": "Hindbær, kakao, rørsukker, moden frugt",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 135,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 235,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 420,
+     "lager": true
+    }
+   ],
+   "url": "https://lajmi.dk/products/los-naranjos",
+   "kom": "2026-08-18",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "lajmi",
+   "slug": "colombia-el-porvenir",
+   "name": "El Porvenir Wush Wush",
+   "origin": "Colombia",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "Wush Wush",
+   "hoejde": "",
+   "notes": "",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 165,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 300,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 570,
+     "lager": true
+    }
+   ],
+   "url": "https://lajmi.dk/products/colombia-el-porvenir",
+   "kom": "2025-12-29",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "lajmi",
+   "slug": "colombia-bourbon-aji-perla-negra",
+   "name": "Bourbon Aji (Perla Negra)",
+   "origin": "Colombia",
+   "omraade": "",
+   "process": "Fermenteret",
+   "variety": "Bourbon",
+   "hoejde": "",
+   "notes": "Skumbanan, melon, fanta! saftig, citrusagtig syrlighed, semi-cremet krop, en chokoladeagtig eftersmag, der bliver hængende",
+   "til": "Filter",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 200,
+     "lager": true
+    }
+   ],
+   "url": "https://lajmi.dk/products/colombia-bourbon-aji-perla-negra",
+   "kom": "2026-09-03",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "lajmi",
+   "slug": "maragogype",
+   "name": "Maragogype",
+   "origin": "Nicaragua",
+   "omraade": "",
+   "process": "Karbonisk maceration",
+   "variety": "Typica, Maragogype",
+   "hoejde": "",
+   "notes": "",
+   "til": "Filter",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 145,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 260,
+     "lager": true
+    }
+   ],
+   "url": "https://lajmi.dk/products/maragogype",
+   "kom": "2026-08-18",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "lajmi",
+   "slug": "etiopien-mana-mufti",
+   "name": "Mana Mufti ØKO",
+   "origin": "Etiopien",
+   "omraade": "",
+   "process": "",
+   "variety": "",
+   "hoejde": "",
+   "notes": "Honning, blomster, citronskal, kokos",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 130,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 225,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 400,
+     "lager": true
+    }
+   ],
+   "url": "https://lajmi.dk/products/etiopien-mana-mufti",
+   "kom": "2024-01-26",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "lajmi",
+   "slug": "brazil-mantiqueira-ruby",
+   "name": "Mantiqueira RUBY",
+   "origin": "Brasilien",
+   "omraade": "",
+   "process": "",
+   "variety": "",
+   "hoejde": "",
+   "notes": "Mørk chokolade, karamel, kakao",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 85,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 145,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 250,
+     "lager": true
+    }
+   ],
+   "url": "https://lajmi.dk/products/brazil-mantiqueira-ruby",
+   "kom": "2022-04-07",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "lajmi",
+   "slug": "brazil-mantiqueira-azul",
+   "name": "Mantiqueira Azul",
+   "origin": "Brasilien",
+   "omraade": "",
+   "process": "",
+   "variety": "",
+   "hoejde": "",
+   "notes": "Marcipan, chokolade, nødder, røde bær",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 90,
+     "lager": true
+    },
+    {
+     "g": 500,
+     "kr": 155,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 265,
+     "lager": true
+    }
+   ],
+   "url": "https://lajmi.dk/products/brazil-mantiqueira-azul",
+   "kom": "2020-01-28",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "nrc",
+   "slug": "la-morena-decaf",
+   "name": "La Morena, Decaf",
+   "origin": "Guatemala",
+   "omraade": "Huehuetenango & Baja Verapaz",
+   "process": "Vasket",
+   "variety": "Bourbon, Catuai, Caturra",
+   "hoejde": "1400-1700",
+   "notes": "",
+   "til": "",
+   "oeko": false,
+   "kf": true,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 135,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 405,
+     "lager": true
+    }
+   ],
+   "url": "https://www.nordicroasting.com/products/la-morena-decaf",
+   "kom": "2026-12-21",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "nrc",
+   "slug": "los-naranjos",
+   "name": "Los Naranjos",
+   "origin": "El Salvador",
+   "omraade": "Sonsonate",
+   "process": "Anaerob natural",
+   "variety": "Geisha",
+   "hoejde": "1350",
+   "notes": "",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 265,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 795,
+     "lager": true
+    }
+   ],
+   "url": "https://www.nordicroasting.com/products/los-naranjos",
+   "kom": "2026-11-16",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "nrc",
+   "slug": "pluma-hidalgo-oaxaca-mexico",
+   "name": "Pluma Hidalgo, Oaxaca",
+   "origin": "Mexico",
+   "omraade": "Sierra Mazateca, Oaxaca",
+   "process": "Vasket",
+   "variety": "Typica, Mundo Novo, Bourbon",
+   "hoejde": "1500-1650",
+   "notes": "",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 128,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 384,
+     "lager": true
+    }
+   ],
+   "url": "https://www.nordicroasting.com/products/pluma-hidalgo-oaxaca-mexico",
+   "kom": "2020-10-30",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "nrc",
+   "slug": "ankole",
+   "name": "Ankole",
+   "origin": "Uganda",
+   "omraade": "",
+   "process": "",
+   "variety": "",
+   "hoejde": "1200-1900",
+   "notes": "",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 95,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 285,
+     "lager": true
+    }
+   ],
+   "url": "https://www.nordicroasting.com/products/ankole",
+   "kom": "2026-11-16",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "nrc",
+   "slug": "antonio-barrantes",
+   "name": "Antonio Barrantes",
+   "origin": "Costa Rica",
+   "omraade": "Vallée de l'Ouest",
+   "process": "Vasket",
+   "variety": "Kenya",
+   "hoejde": "1500-1550",
+   "notes": "",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 165,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 495,
+     "lager": true
+    }
+   ],
+   "url": "https://www.nordicroasting.com/products/antonio-barrantes",
+   "kom": "2026-10-26",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "nrc",
+   "slug": "wilton-benitez-sudan-rume",
+   "name": "Wilton Benitez, Sudan Rume",
+   "origin": "Colombia",
+   "omraade": "",
+   "process": "Anaerob",
+   "variety": "Sudan Rume",
+   "hoejde": "1950",
+   "notes": "",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 285,
+     "lager": true
+    }
+   ],
+   "url": "https://www.nordicroasting.com/products/wilton-benitez-sudan-rume",
+   "kom": "2026-10-26",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "nrc",
+   "slug": "granja-paraiso-92-decaf",
+   "name": "Granja Paraiso 92, Decaf",
+   "origin": "Colombia",
+   "omraade": "",
+   "process": "Anaerob",
+   "variety": "Red Bourbon",
+   "hoejde": "1950",
+   "notes": "Citrongræs, green mandarin, citron balm",
+   "til": "",
+   "oeko": false,
+   "kf": true,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 150,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 450,
+     "lager": true
+    }
+   ],
+   "url": "https://www.nordicroasting.com/products/granja-paraiso-92-decaf",
+   "kom": "2025-06-17",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "nrc",
+   "slug": "namisuni",
+   "name": "Namisuni",
+   "origin": "Uganda",
+   "omraade": "Mt Elgon",
+   "process": "Natural",
+   "variety": "SL 14, SL 28",
+   "hoejde": "1800-2100",
+   "notes": "",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 165,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 495,
+     "lager": true
+    }
+   ],
+   "url": "https://www.nordicroasting.com/products/namisuni",
+   "kom": "2026-09-17",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "nrc",
+   "slug": "tabe-burka",
+   "name": "Tabe Burka",
+   "origin": "Etiopien",
+   "omraade": "",
+   "process": "Natural",
+   "variety": "74110, 74112",
+   "hoejde": "2330",
+   "notes": "",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 165,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 495,
+     "lager": true
+    }
+   ],
+   "url": "https://www.nordicroasting.com/products/tabe-burka",
+   "kom": "2026-08-17",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "nrc",
+   "slug": "volcan-galeras",
+   "name": "Volcan Galeras",
+   "origin": "Colombia",
+   "omraade": "Narino",
+   "process": "Vasket",
+   "variety": "Castillo, Caturra, Colombia, Maragogype, Pink Bourbon",
+   "hoejde": "",
+   "notes": "Mælkechokolade, mandel, buttery, æble",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 144,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 432,
+     "lager": true
+    }
+   ],
+   "url": "https://www.nordicroasting.com/products/volcan-galeras",
+   "kom": "2026-07-20",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "nrc",
+   "slug": "wilton-benitez-pink-bourbon-p09",
+   "name": "Wilton Benitez, Pink Bourbon P09",
+   "origin": "Colombia",
+   "omraade": "",
+   "process": "Fermenteret",
+   "variety": "Pink Bourbon",
+   "hoejde": "1950",
+   "notes": "Mango, papaya, ananas",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 200,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 600,
+     "lager": true
+    }
+   ],
+   "url": "https://www.nordicroasting.com/products/wilton-benitez-pink-bourbon-p09",
+   "kom": "2025-10-16",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "nrc",
+   "slug": "yiver-vargas-pink-bourbon-huila-colombia",
+   "name": "Yiver Vargas, Pink Bourbon, Huila",
+   "origin": "Colombia",
+   "omraade": "",
+   "process": "Anaerob",
+   "variety": "Pink Bourbon",
+   "hoejde": "1650",
+   "notes": "Æble cider, drue, kakaonibs",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 165,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 495,
+     "lager": true
+    }
+   ],
+   "url": "https://www.nordicroasting.com/products/yiver-vargas-pink-bourbon-huila-colombia",
+   "kom": "2021-01-20",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "nrc",
+   "slug": "lensa-gari",
+   "name": "Lensa Gari",
+   "origin": "Etiopien",
+   "omraade": "",
+   "process": "Natural",
+   "variety": "Ethiopian Heirlooms JARC Varieties",
+   "hoejde": "1950-2100",
+   "notes": "",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 144,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 432,
+     "lager": true
+    }
+   ],
+   "url": "https://www.nordicroasting.com/products/lensa-gari",
+   "kom": "2026-04-28",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "nrc",
+   "slug": "la-chacra-d-dago-wiracocha-lot-peru",
+   "name": "La Chacra D’Dago, Wiracocha lot",
+   "origin": "Peru",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "Red Obata, Catigua, Tabi",
+   "hoejde": "1620-1740",
+   "notes": "Appelsin, melasse, karamel",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 144,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 432,
+     "lager": true
+    }
+   ],
+   "url": "https://www.nordicroasting.com/products/la-chacra-d-dago-wiracocha-lot-peru",
+   "kom": "2022-12-28",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "nrc",
+   "slug": "fazenda-dois-irmaos",
+   "name": "Fazenda Dois Irmãos, Minas Gerais",
+   "origin": "Brasilien",
+   "omraade": "",
+   "process": "Natural",
+   "variety": "Red Catuai",
+   "hoejde": "1000-1200",
+   "notes": "",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 128,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 384,
+     "lager": true
+    }
+   ],
+   "url": "https://www.nordicroasting.com/products/fazenda-dois-irmaos",
+   "kom": "2020-10-30",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "nrc",
+   "slug": "san-mateo-washed-arabica-oaxaca-mexico",
+   "name": "San Mateo, Oaxaca",
+   "origin": "Mexico",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "Typica, Mundo Novo, Bourbon",
+   "hoejde": "",
+   "notes": "",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 165,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 495,
+     "lager": true
+    }
+   ],
+   "url": "https://www.nordicroasting.com/products/san-mateo-washed-arabica-oaxaca-mexico",
+   "kom": "2024-05-30",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "nrc",
+   "slug": "hambella",
+   "name": "Hambella, Guji",
+   "origin": "Etiopien",
+   "omraade": "Guji",
+   "process": "Vasket",
+   "variety": "74110, 74112, 74140, 75227, Heirloom",
+   "hoejde": "2100-2200",
+   "notes": "Honning, appelsinblomst, fersken",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 144,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 432,
+     "lager": true
+    }
+   ],
+   "url": "https://www.nordicroasting.com/products/hambella",
+   "kom": "2021-09-16",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "nrc",
+   "slug": "morobe-papua-new-guinea",
+   "name": "Morobe",
+   "origin": "Papua Ny Guinea",
+   "omraade": "Wantoat District, Morobe Province",
+   "process": "Vasket",
+   "variety": "Typica, Bourbon",
+   "hoejde": "1500-1650",
+   "notes": "",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 128,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 384,
+     "lager": true
+    }
+   ],
+   "url": "https://www.nordicroasting.com/products/morobe-papua-new-guinea",
+   "kom": "2025-11-24",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "nrc",
+   "slug": "wilton-benitez-la-macarena",
+   "name": "Wilton Benitez, Chiroso",
+   "origin": "Colombia",
+   "omraade": "",
+   "process": "Fermenteret",
+   "variety": "Chiroso",
+   "hoejde": "1950",
+   "notes": "Aromatic krydderi, herbal, stenfrugt",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 200,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 600,
+     "lager": true
+    }
+   ],
+   "url": "https://www.nordicroasting.com/products/wilton-benitez-la-macarena",
+   "kom": "2025-06-11",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "nrc",
+   "slug": "monte-nevado-washed-arabica-copan-honduras",
+   "name": "Monte Nevado, Copan",
+   "origin": "Honduras",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "Caturra, Lempira, Parainema",
+   "hoejde": "1800",
+   "notes": "",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 117,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 351,
+     "lager": true
+    }
+   ],
+   "url": "https://www.nordicroasting.com/products/monte-nevado-washed-arabica-copan-honduras",
+   "kom": "2020-10-30",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "nrc",
+   "slug": "las-nubes-natural-arabica-tolima-colombia",
+   "name": "Las Nubes, Tolima",
+   "origin": "Colombia",
+   "omraade": "Tolima",
+   "process": "Anaerob natural",
+   "variety": "Colombia, Pacamara, Caturra, Bourbon, Geisha",
+   "hoejde": "1600-2000",
+   "notes": "Hindbær, kirsebær, drue, nelliker, honning, winey, mælk",
+   "til": "Filter",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 150,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 450,
+     "lager": true
+    }
+   ],
+   "url": "https://www.nordicroasting.com/products/las-nubes-natural-arabica-tolima-colombia",
+   "kom": "2024-12-06",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "nrc",
+   "slug": "demo-darkness-my-old-friend-organic-espresso-dark-roast-100-arabica",
+   "name": "Darkness My Old Friend (Espresso Dark Roast) 100% Arabica",
+   "origin": "",
+   "omraade": "",
+   "process": "",
+   "variety": "Caturra, Lempira, Parainema",
+   "hoejde": "",
+   "notes": "Mørk chokolade, hasselnød, karamel",
+   "til": "Espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 128,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 384,
+     "lager": true
+    }
+   ],
+   "url": "https://www.nordicroasting.com/products/demo-darkness-my-old-friend-organic-espresso-dark-roast-100-arabica",
+   "kom": "2020-11-30",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "nrc",
+   "slug": "vikings-do-it-better",
+   "name": "Vikings Do It Better (Modern Italian Espresso) 100% Arabica, Light Roast",
+   "origin": "",
+   "omraade": "",
+   "process": "",
+   "variety": "",
+   "hoejde": "",
+   "notes": "Hasselnød, fersken, mandel",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 117,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 351,
+     "lager": true
+    }
+   ],
+   "url": "https://www.nordicroasting.com/products/vikings-do-it-better",
+   "kom": "2020-10-30",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "nrc",
+   "slug": "easy-like-sunday-morning-nordic-filter-blend-100-arabica",
+   "name": "Easy Like Sunday Morning (Nordic Filter Blend) 100% Arabica",
+   "origin": "",
+   "omraade": "",
+   "process": "",
+   "variety": "",
+   "hoejde": "",
+   "notes": "Hasselnød, karamel, mælkechokolade",
+   "til": "Filter",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 117,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 351,
+     "lager": true
+    }
+   ],
+   "url": "https://www.nordicroasting.com/products/easy-like-sunday-morning-nordic-filter-blend-100-arabica",
+   "kom": "2020-10-30",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "nrc",
+   "slug": "don-t-let-me-down-organic-espresso-medium-roast-75-arabica-25-robusta",
+   "name": "Don't Let Me Down (Organic Espresso Medium Roast) 75% Arabica 25% Robusta",
+   "origin": "",
+   "omraade": "",
+   "process": "",
+   "variety": "",
+   "hoejde": "",
+   "notes": "Mandel, hasselnød, mælkechokolade",
+   "til": "Espresso",
+   "oeko": true,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 117,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 351,
+     "lager": true
+    }
+   ],
+   "url": "https://www.nordicroasting.com/products/don-t-let-me-down-organic-espresso-medium-roast-75-arabica-25-robusta",
+   "kom": "2020-10-30",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "am",
+   "slug": "four-smallholders-4-farms-castillo-washed",
+   "name": "Four smallholders, 4 farms",
+   "origin": "Colombia",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "Castillo",
+   "hoejde": "",
+   "notes": "Karamel, moden appelsin, saftig",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 139,
+     "lager": true
+    }
+   ],
+   "url": "https://www.andersenmaillard.dk/products/four-smallholders-4-farms-castillo-washed",
+   "kom": "2026-12-02",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "am",
+   "slug": "gesha-village-bochesa-illubabor-washed",
+   "name": "Gesha Village, Bochesa",
+   "origin": "Etiopien",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "Illubabor",
+   "hoejde": "",
+   "notes": "Nektarin, honning, grapefrugtskal",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 169,
+     "lager": true
+    }
+   ],
+   "url": "https://www.andersenmaillard.dk/products/gesha-village-bochesa-illubabor-washed",
+   "kom": "2026-10-21",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "am",
+   "slug": "small-scale-coffee-farmers-la-cima-caturra-bourbon-washed",
+   "name": "Small-scale coffee farmers, La Cima",
+   "origin": "Peru",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "Caturra, Bourbon",
+   "hoejde": "",
+   "notes": "Chokolade, karamel, citrus",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 129,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 389,
+     "lager": true
+    }
+   ],
+   "url": "https://www.andersenmaillard.dk/products/small-scale-coffee-farmers-la-cima-caturra-bourbon-washed",
+   "kom": "2026-10-19",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "am",
+   "slug": "several-co-operatives-smallholder-farms-ruiru-sl-28-batian-washed",
+   "name": "Several co-operatives, Smallholder farms",
+   "origin": "Kenya",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "Ruiru, SL 28, Batian",
+   "hoejde": "",
+   "notes": "Hindbær, ribs, blomster",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 149,
+     "lager": true
+    }
+   ],
+   "url": "https://www.andersenmaillard.dk/products/several-co-operatives-smallholder-farms-ruiru-sl-28-batian-washed",
+   "kom": "2026-09-08",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "am",
+   "slug": "fundacion-mundo-mujer-finca-santa-barbara-striped-red-bourbon-washed",
+   "name": "Fundacion Mundo Mujer, Finca Santa Barbara",
+   "origin": "Colombia",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "Striped red bourbon",
+   "hoejde": "",
+   "notes": "Grapefrugt, appelsinblomst, hindbær, kompleks",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 159,
+     "lager": true
+    }
+   ],
+   "url": "https://www.andersenmaillard.dk/products/fundacion-mundo-mujer-finca-santa-barbara-striped-red-bourbon-washed",
+   "kom": "2026-08-17",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "am",
+   "slug": "luz-helena-salazar-maracay-decaf",
+   "name": "Luz Helena Salazar, Maracay, koffeinfri",
+   "origin": "Colombia",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "Caturra",
+   "hoejde": "",
+   "notes": "Mælkechokolade, dadel, æble",
+   "til": "",
+   "oeko": false,
+   "kf": true,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 139,
+     "lager": true
+    }
+   ],
+   "url": "https://www.andersenmaillard.dk/products/luz-helena-salazar-maracay-decaf",
+   "kom": "2026-03-30",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "sensei",
+   "slug": "gitega-hills",
+   "name": "Rwanda Gitega Hills",
+   "origin": "Rwanda",
+   "omraade": "",
+   "process": "",
+   "variety": "",
+   "hoejde": "",
+   "notes": "Solbær, sort te, kiwi, hindbær, rødt æble",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 185,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 740,
+     "lager": true
+    }
+   ],
+   "url": "https://sensei.coffee/products/gitega-hills",
+   "kom": "2026-08-01",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "sensei",
+   "slug": "maya",
+   "name": "Maya",
+   "origin": "Guatemala",
+   "omraade": "Huehuetenango",
+   "process": "Vasket",
+   "variety": "Bourbon, Caturra, Catuai",
+   "hoejde": "1750",
+   "notes": "Chokolade, kokos, pære",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 150,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 600,
+     "lager": true
+    }
+   ],
+   "url": "https://sensei.coffee/products/maya",
+   "kom": "2026-10-28",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "sensei",
+   "slug": "el-filo-2",
+   "name": "San Sebastian",
+   "origin": "Colombia",
+   "omraade": "Cauca",
+   "process": "Vasket",
+   "variety": "Castillo",
+   "hoejde": "1700-2000",
+   "notes": "Grønt æble, citronskal, nougat",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": false,
+   "str": [
+    {
+     "g": 250,
+     "kr": 175,
+     "lager": false
+    },
+    {
+     "g": 1000,
+     "kr": 700,
+     "lager": false
+    }
+   ],
+   "url": "https://sensei.coffee/products/el-filo-2",
+   "kom": "2023-11-15",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "sensei",
+   "slug": "dhilgee-wete",
+   "name": "Ethiopia Dhilgee Banko Gotiti",
+   "origin": "Etiopien",
+   "omraade": "Yirgacheffee",
+   "process": "Vasket",
+   "variety": "Heirloom",
+   "hoejde": "1950-2000",
+   "notes": "Nektarin, gul frugt, marmelade, hvid drue, sort te",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 185,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 740,
+     "lager": true
+    }
+   ],
+   "url": "https://sensei.coffee/products/dhilgee-wete",
+   "kom": "2024-09-12",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "sensei",
+   "slug": "kelloo-wuri",
+   "name": "Kenya Inoi Ndimi",
+   "origin": "Kenya",
+   "omraade": "Kirinyaga",
+   "process": "Vasket",
+   "variety": "SL 28, SL34, Batian, Ruiru 11",
+   "hoejde": "1650-1800",
+   "notes": "Grøn te, citron",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 185,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 740,
+     "lager": true
+    }
+   ],
+   "url": "https://sensei.coffee/products/kelloo-wuri",
+   "kom": "2023-11-15",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "sensei",
+   "slug": "el-filo-2-copy",
+   "name": "Colombia Buesaco",
+   "origin": "Colombia",
+   "omraade": "Narino",
+   "process": "Honey",
+   "variety": "Caturra, Castillo, Colombia",
+   "hoejde": "2000",
+   "notes": "Vibrant, ren, moden blomme, chocolatey undertones",
+   "til": "Filter og espresso",
+   "oeko": false,
+   "lager": false,
+   "str": [
+    {
+     "g": 250,
+     "kr": 150,
+     "lager": false
+    },
+    {
+     "g": 1000,
+     "kr": 600,
+     "lager": false
+    }
+   ],
+   "url": "https://sensei.coffee/products/el-filo-2-copy",
+   "kom": "2025-03-19",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "artisan",
+   "slug": "da-koffeinfri-kaffe-chevere",
+   "name": "Koffeinfri Chevere",
+   "origin": "Colombia",
+   "omraade": "",
+   "process": "",
+   "variety": "",
+   "hoejde": "",
+   "notes": "Karamel, chokolade, afrundet, filterkaffe",
+   "til": "",
+   "oeko": false,
+   "kf": true,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 155,
+     "lager": true
+    }
+   ],
+   "url": "https://theartisan.dk/butik/da-koffeinfri-kaffe-chevere/",
+   "kom": "",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "artisan",
+   "slug": "cs-honey-anaerobisk-fermentering",
+   "name": "CS Honey",
+   "origin": "Peru",
+   "omraade": "",
+   "process": "Anaerob honey",
+   "variety": "Caturra",
+   "hoejde": "",
+   "notes": "",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 155,
+     "lager": true
+    }
+   ],
+   "url": "https://theartisan.dk/butik/cs-honey-anaerobisk-fermentering/",
+   "kom": "",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "artisan",
+   "slug": "da-natural-anaerobisk-fermentering",
+   "name": "DA Natural",
+   "origin": "Peru",
+   "omraade": "",
+   "process": "Anaerob natural",
+   "variety": "Catuai, Typica",
+   "hoejde": "",
+   "notes": "En elegant, nuanceret kaffe, lys frugtighed, behagelig aciditet, en silkeblød krop, afbalanceret smag, der søger finesse",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 155,
+     "lager": true
+    }
+   ],
+   "url": "https://theartisan.dk/butik/da-natural-anaerobisk-fermentering/",
+   "kom": "",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "artisan",
+   "slug": "da-natural-langtidsfermenteret",
+   "name": "DA Natural",
+   "origin": "Peru",
+   "omraade": "",
+   "process": "Anaerob natural",
+   "variety": "Catuai, Typica",
+   "hoejde": "",
+   "notes": "Forvent en livlig, kompleks kaffe, blød syrlighed, en ren",
+   "til": "",
+   "oeko": false,
+   "lager": false,
+   "str": [
+    {
+     "g": 200,
+     "kr": 155,
+     "lager": false
+    }
+   ],
+   "url": "https://theartisan.dk/butik/da-natural-langtidsfermenteret/",
+   "kom": "",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "artisan",
+   "slug": "da-washed",
+   "name": "DA Washed",
+   "origin": "Peru",
+   "omraade": "",
+   "process": "Anaerob vasket",
+   "variety": "Caturra, Catuai",
+   "hoejde": "",
+   "notes": "",
+   "til": "",
+   "oeko": false,
+   "lager": false,
+   "str": [
+    {
+     "g": 250,
+     "kr": 135,
+     "lager": false
+    },
+    {
+     "g": 1000,
+     "kr": 455,
+     "lager": false
+    }
+   ],
+   "url": "https://theartisan.dk/butik/da-washed/",
+   "kom": "",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "artisan",
+   "slug": "cs-washed",
+   "name": "CS Washed",
+   "origin": "Peru",
+   "omraade": "",
+   "process": "Anaerob vasket",
+   "variety": "Red Bourbon, Caturra",
+   "hoejde": "",
+   "notes": "",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 135,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 455,
+     "lager": true
+    }
+   ],
+   "url": "https://theartisan.dk/butik/cs-washed/",
+   "kom": "",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "clever",
+   "slug": "choco-cherry-guatemala",
+   "name": "Choco Cherry",
+   "origin": "Guatemala",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "",
+   "hoejde": "",
+   "notes": "Søde kirsebær, røde bær, citrus, mandel, mælkechokolade, vanilje",
+   "til": "",
+   "oeko": true,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 159,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 499,
+     "lager": true
+    }
+   ],
+   "url": "https://clevercoffee.dk/products/choco-cherry-guatemala",
+   "kom": "2026-10-28",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "clever",
+   "slug": "kenya-cola-kenya",
+   "name": "Kenya Cola",
+   "origin": "Kenya",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "",
+   "hoejde": "",
+   "notes": "Sød lemonade, kolanød, karamel",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 159,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 499,
+     "lager": true
+    }
+   ],
+   "url": "https://clevercoffee.dk/products/kenya-cola-kenya",
+   "kom": "2026-11-25",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "clever",
+   "slug": "peachy-blossom-etiopien",
+   "name": "Peachy Blossom",
+   "origin": "Etiopien",
+   "omraade": "",
+   "process": "Vasket",
+   "variety": "",
+   "hoejde": "",
+   "notes": "Ferskner, friske pærer, hyldeblomst, jordbær, aroma af jasmin-, earl grey-te te",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 159,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 499,
+     "lager": true
+    }
+   ],
+   "url": "https://clevercoffee.dk/products/peachy-blossom-etiopien",
+   "kom": "2026-10-06",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "clever",
+   "slug": "monkey-punch-honduras",
+   "name": "Monkey Punch",
+   "origin": "Honduras",
+   "omraade": "",
+   "process": "Anaerob honey",
+   "variety": "",
+   "hoejde": "",
+   "notes": "Vanilje",
+   "til": "",
+   "oeko": true,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 159,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 499,
+     "lager": true
+    }
+   ],
+   "url": "https://clevercoffee.dk/products/monkey-punch-honduras",
+   "kom": "2026-08-31",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "clever",
+   "slug": "champagne-honduras",
+   "name": "Crispy Apple",
+   "origin": "Honduras",
+   "omraade": "",
+   "process": "Anaerob natural",
+   "variety": "",
+   "hoejde": "",
+   "notes": "Grønne æbler, pink drue, jordbær",
+   "til": "",
+   "oeko": true,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 159,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 499,
+     "lager": true
+    }
+   ],
+   "url": "https://clevercoffee.dk/products/champagne-honduras",
+   "kom": "2026-07-30",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "clever",
+   "slug": "nutty-brasilien",
+   "name": "Nutty Natural",
+   "origin": "Brasilien",
+   "omraade": "",
+   "process": "Natural",
+   "variety": "",
+   "hoejde": "",
+   "notes": "Mandler, karamel, tørrede figner",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 250,
+     "kr": 159,
+     "lager": true
+    },
+    {
+     "g": 1000,
+     "kr": 499,
+     "lager": true
+    }
+   ],
+   "url": "https://clevercoffee.dk/products/nutty-brasilien",
+   "kom": "2026-03-10",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "clever",
+   "slug": "dark-caramel",
+   "name": "Dark Caramel",
+   "origin": "Brasilien",
+   "omraade": "",
+   "process": "Natural",
+   "variety": "",
+   "hoejde": "",
+   "notes": "Karamel, hasselnødder",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 1000,
+     "kr": 359,
+     "lager": true
+    }
+   ],
+   "url": "https://clevercoffee.dk/products/dark-caramel",
+   "kom": "2025-08-19",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "clever",
+   "slug": "chocolate-crush",
+   "name": "Chocolate Crush",
+   "origin": "Brasilien",
+   "omraade": "",
+   "process": "",
+   "variety": "",
+   "hoejde": "",
+   "notes": "Chokolade, karamel",
+   "til": "",
+   "oeko": false,
+   "lager": true,
+   "str": [
+    {
+     "g": 1000,
+     "kr": 359,
+     "lager": true
+    }
+   ],
+   "url": "https://clevercoffee.dk/products/chocolate-crush",
+   "kom": "2023-10-07",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  },
+  {
+   "ris": "clever",
+   "slug": "sweet-honey",
+   "name": "Sweet Honey",
+   "origin": "Honduras",
+   "omraade": "",
+   "process": "Honey",
+   "variety": "",
+   "hoejde": "",
+   "notes": "Chokolade, honning",
+   "til": "",
+   "oeko": true,
+   "lager": true,
+   "str": [
+    {
+     "g": 1000,
+     "kr": 359,
+     "lager": true
+    }
+   ],
+   "url": "https://clevercoffee.dk/products/sweet-honey",
+   "kom": "2023-10-10",
+   "foerst": "2026-12-30",
+   "sidst": "2026-12-30"
+  }
+ ]
+}
