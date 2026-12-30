@@ -32,7 +32,7 @@ function lag(m){const kant=m?'#1c201e':'#fff';K.addSource('s',{type:'geojson',da
 let jeg=null;
 const saetJeg=p=>{jeg=p;K?.getSource?.('jeg')?.setData({type:'FeatureCollection',features:p?[{type:'Feature',geometry:{type:'Point',coordinates:[p.lon,p.lat]},properties:{}}]:[]})};
 // Sætter kortet ind i pladsen på siden. c er midten, o.fast er det lille kort, man kun kan trykke på
-async function vist(plads,c,steder,o){cb=o;vis=steder;const m=matchMedia('(prefers-color-scheme:dark)').matches;
+async function vist(plads,c,steder,o){cb=o;vis=steder;const T=document.documentElement.dataset.theme,m=T?T==='dark':matchMedia('(prefers-color-scheme:dark)').matches;
  if(K&&mork!==m){K.remove();K=null}
  if(!K){const L=await hentLib();if(!plads.isConnected)return;if(K)return vist(plads,c,steder,o);el=document.createElement('div');el.className='kortet';plads.append(el);mork=m;klar=false;
   K=new L.Map({container:el,style:stil(m),center:[c.lon,c.lat],zoom:o.zoom||13,minZoom:4,maxZoom:18,attributionControl:false,dragRotate:false,pitchWithRotate:false,touchPitch:false,fadeDuration:120});
