@@ -25,17 +25,27 @@ function fakta(n,kort,lang){const alt=kort+' '+lang,o={origin:LANDE.find(l=>n.to
 // Hjemmesiden skriver nogle gange PHP-advarsler før selve listen
 const json=t=>{const i=t.search(/\[\s*(?:\{\s*"|\]\s*$)/);if(i<0)throw Error('Svaret er ikke en liste: '+t.slice(0,120));return JSON.parse(t.slice(i))};
 let gl={kaffer:[]};try{gl=JSON.parse(readFileSync(FIL,'utf8'))}catch{}
+const vaegt=t=>{const m=String(t||'').match(/^(\d+(?:[.,]\d+)?)\s*(k?)g\b/i);return m?Math.round(+m[1].replace(',','.')*(m[2]?1000:1)):0},VAR=[];
 const M=new Map((gl.kaffer||[]).map(k=>[k.slug,k])),raekke=[];let sider=1,nye=0;
-for(let s=1;s<=sider&&s<=30;s++){const r=await hent(`${API}?per_page=50&page=${s}&_fields=name,slug,permalink,prices,is_in_stock,categories,short_description,description`);sider=+r.headers.get('x-wp-totalpages')||1;
+for(let s=1;s<=sider&&s<=30;s++){const r=await hent(`${API}?per_page=50&page=${s}&_fields=name,slug,permalink,prices,is_in_stock,categories,variations,short_description,description`);sider=+r.headers.get('x-wp-totalpages')||1;
  for(const v of json(await r.text())){const til=(v.categories||[]).map(c=>TIL[c.slug]).find(Boolean),slug=decodeURIComponent(String(v.slug||'')).replace(/[^\w-]/g,'').toLowerCase();if(!til||!slug||spring(slug,tekst(v.name)))continue;
   const kort=tekst(v.short_description),lang=tekst(v.description),n=navn(tekst(v.name),slug),g=M.get(slug),mrk=createHash('sha1').update(kort).digest('hex').slice(0,10),e=10**(v.prices?.currency_minor_unit??2),pr=v.prices?.price_range,kr=x=>x&&+x?Math.round(+x/e):null,url=String(v.permalink||'');
   // Julekaffen genbruger måske den samme adresse næste år. Er teksten skrevet om, læses kaffen forfra. Er kun lidt ændret, står de samme noter der stadig
   const nyTekst=g?.mrk&&g.mrk!==mrk&&noter(kort)&&g.raa!==noter(kort),f=!g||nyTekst?fakta(n,kort,lang):{};if(!g)nye++;
   const k={slug,name:g&&!nyTekst?g.name:n,origin:'',omraade:'',process:'',variety:'',hoejde:'',notes:'',...(nyTekst?{}:g),...f,til,lager:!!v.is_in_stock,pris:kr(pr?.min_amount||v.prices?.price),maks:kr(pr?.max_amount||v.prices?.price),url:/^https:\/\/idealkaffe\.dk\//.test(url)?url:`https://idealkaffe.dk/shop/${slug}/`,rec:nyTekst?null:g?.rec||null,mrk,raa:noter(kort),foerst:nyTekst?idag:g?.foerst||idag,sidst:idag};
-  M.set(slug,k);raekke.push(slug)}
+  M.set(slug,k);raekke.push(slug);
+  // Hver størrelse er en vare for sig. Her findes numrene, og priserne hentes samlet bagefter
+  if(k.lager)for(const x of v.variations||[]){const a=n=>(x.attributes||[]).find(a=>n.test(a.name))?.value||'',g=vaegt(a(/vægt|størrelse/i)),f=a(/formaling/i);if(g&&(!f||/^hele/i.test(f)))VAR.push({id:x.id,slug,g})}}
  await vent(PAUSE)}
 // Skriv kun, når butikken faktisk kunne læses, så en fejl ikke får alt til at se udsolgt ud
 if(raekke.length<5){console.error('For få kaffer kunne læses. Filen er ikke ændret.');process.exit(1)}
+// Prisen for hver pose. Går det galt, bliver de gamle priser liggende, og prisdato siger, hvornår de er fra
+let prisdato=gl.priser||'',priser=0;try{const P=new Map();for(let i=0;i<VAR.length;i+=50){const r=await hent(`${API}?type=variation&per_page=100&include=${VAR.slice(i,i+50).map(x=>x.id).join(',')}&_fields=id,prices,is_in_stock`);for(const v of json(await r.text()))P.set(v.id,{kr:+v.prices?.price/10**(v.prices?.currency_minor_unit??2),lager:!!v.is_in_stock});await vent(PAUSE)}
+ for(const slug of new Set(VAR.map(x=>x.slug))){const L=VAR.filter(x=>x.slug===slug&&P.get(x.id)?.kr>0).map(x=>({g:x.g,...P.get(x.id)})),str=[...new Set(L.map(x=>x.g))].sort((a,b)=>a-b).map(g=>L.filter(x=>x.g===g).sort((a,b)=>b.lager-a.lager||a.kr-b.kr)[0]);if(str.length){M.get(slug).str=str;priser++}}
+ if(priser)prisdato=idag}catch(e){console.log('Priserne kunne ikke læses:',e.message)}
+// Hvornår kaffen blev lagt i butikken. Kun til at vise, hvad der er nyt
+try{const ny=raekke.filter(s=>!M.get(s).kom);for(let i=0;i<ny.length;i+=50){for(const x of json(await(await hent(`/wp-json/wp/v2/product?per_page=100&slug=${ny.slice(i,i+50).join(',')}&_fields=slug,date`)).text())){const k=M.get(x.slug);if(k&&/^\d{4}-\d\d-\d\d/.test(x.date||''))k.kom=x.date.slice(0,10)}await vent(PAUSE)}}catch(e){console.log('Datoerne kunne ikke læses:',e.message)}
+console.log(`${priser} kaffer med pris`);
 const nr=new Map(raekke.map((s,i)=>[s,i]));for(const k of M.values())if(!nr.has(k.slug))k.lager=false;
 console.log(`${raekke.length} kaffer læst, ${nye} nye, ${[...M.values()].filter(k=>k.lager).length} på lager, ${M.size} i alt`);
-writeFileSync(FIL,JSON.stringify({opdateret:idag,kaffer:[...M.values()].sort((a,b)=>b.lager-a.lager||(nr.get(a.slug)??999)-(nr.get(b.slug)??999))},null,1)+'\n');
+writeFileSync(FIL,JSON.stringify({opdateret:idag,...(prisdato?{priser:prisdato}:{}),kaffer:[...M.values()].sort((a,b)=>b.lager-a.lager||(nr.get(a.slug)??999)-(nr.get(b.slug)??999))},null,1)+'\n');
