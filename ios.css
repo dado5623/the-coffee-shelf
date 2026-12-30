@@ -114,3 +114,6 @@ svg[width="64"][height="64"],.mi[width="72"]{border-radius:14px}
 .mvalg>:is(label,button)::after{content:"";position:absolute;right:20px;top:50%;width:8px;height:8px;margin-top:-6px;border:solid var(--dim);border-width:0 2px 2px 0;transform:rotate(45deg);pointer-events:none}
 .mraad{color:#fff;background:light-dark(#17402f,#143a2a);margin-top:14px}
 body:not(.paatur):has(.lag .ufod) #toast{bottom:calc(env(safe-area-inset-bottom) + 100px)}
+
+.rude strong{font-weight:600;color:var(--ink);white-space:nowrap}.rude[aria-expanded=true]{box-shadow:inset 0 0 0 2.5px var(--skov)}p.tpv{margin-top:10px}
+.tpk{background:var(--kort);border-radius:22px;padding:14px 16px;gap:12px}[data-stil=pose] .tpk .step{background:var(--bg)}.tpk .kvl{border-top:.5px solid var(--line);padding-top:12px}.tpk .to{gap:8px}.tpb{display:flex;align-items:center;justify-content:center;gap:8px;min-width:0}.tpb svg{flex:none;width:28px;height:28px;border-radius:7px}

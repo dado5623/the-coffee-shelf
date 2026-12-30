@@ -127,15 +127,20 @@ document.addEventListener('input',e=>{if(['pki','pkr','pvg','pg'].includes(e.tar
 const kaffe=id=>D.kaffe.find(k=>k.id===id),port=id=>D.portioner.find(p=>p.id===id);
 const alleM=()=>[...METODER,...D.metoder],met=id=>alleM().find(m=>m.id===id)||{id,n:'Andet'};
 // D.gamle er slettede opskrifter, som der er logget bryg med. De står ikke på nogen liste, men bryggene kan stadig slå trin og tider op
-const alleO=()=>[...D.egne,...OPSKRIFTER],glO=()=>D.gamle||[],ops=id=>alleO().find(r=>r.id===id)||tmp[id]||neoOps(id)||glO().find(r=>r.id===id),erVaek=r=>!!r&&glO().some(g=>g.id===r.id||'neo-'+g.id===r.id);
+const alleO=()=>[...D.egne,...OPSKRIFTER],glO=()=>D.gamle||[],ops=id=>alleO().find(r=>r.id===id)||tmp[id]||neoOps(id)||glO().find(r=>r.id===id),erVaek=r=>!!r&&glO().some(g=>[g.id,'neo-'+g.id,'v60-'+g.id].includes(r.id));
 // Opskriften bag den, der står på skærmen. Et bryg med egne tal er en kopi, der peger på den rigtige i fra
 const aegte=r=>{const id=r&&(r.fra||r.id),o=id&&(alleO().find(x=>x.id===id)||neoOps(id));return o&&!erVaek(o)?o:null};
-const opsBrugt=id=>alleLog().filter(l=>l.ops===id||l.ops==='neo-'+id);
+const opsBrugt=id=>alleLog().filter(l=>[id,'neo-'+id,'v60-'+id].includes(l.ops));
 const favO=()=>D.fav.map(id=>aegte({id})).filter(r=>r&&!D.skjult.includes(r.m));
 // En V60-opskrift på V60 Neo: samme trin, men kværnet ét hak finere. Den findes ud fra sit id, så dagbogen kan finde den igen. Kværntal til en almindelig V60 passer ikke og er pillet ud
 const FINERE={'Grov':'Middelgrov','Middelgrov':'Middel','Middel':'Middelfin','Middelfin':'Fin-middel'};
-function neoOps(id){const o=/^neo-/.test(id||'')&&[...alleO(),...glO()].find(r=>r.m==='v60'&&'neo-'+r.id===id);if(!o)return;const g=FINERE[o.g],x={...o,id,m:'neo',v60:1,g:g||o.g,o:[o.o,'Lavet til V60.'+(g?' Kværningen er sat lidt finere, fordi vandet løber hurtigere gennem en Neo.':'')].filter(Boolean).join(' ')};
+// Den anden vej gælder det samme: en Neo-opskrift på en almindelig V60 kværnes ét hak grovere. v60 på opskriften betyder, at den er ført over fra den anden brygger
+const GROVERE=Object.fromEntries(Object.entries(FINERE).map(([a,b])=>[b,a])),SOS={neo:'v60',v60:'neo'};
+function sosLav(o){const m=SOS[o.m],neo=m==='neo',g=(neo?FINERE:GROVERE)[o.g],x={...o,id:m+'-'+o.id,m,v60:1,g:g||o.g,o:[o.o,neo?'Lavet til V60.'+(g?' Kværningen er sat lidt finere, fordi vandet løber hurtigere gennem en Neo.':''):'Lavet til V60 Neo.'+(g?' Kværningen er sat lidt grovere, fordi vandet løber langsommere gennem en almindelig V60.':'')].filter(Boolean).join(' ')};
  if(x.egen)x.egenT=1;for(const n of['egen','stj','ku','qa','kvt'])delete x[n];return x}
+function neoOps(id){const p=/^(neo|v60)-/.exec(id||'')?.[1],o=p&&[...alleO(),...glO()].find(r=>r.m===SOS[p]&&p+'-'+r.id===id);return o?sosLav(o):undefined}
+// Samme opskrift på den anden brygger. Opskrifter uden for listerne, fx risteriets egne tal, bliver kun husket, mens appen er åben
+function sosId(r){const o=aegte(r)||ops(r.fra)||r;if(!SOS[o.m])return'';if(o.v60&&ops(o.id.slice(4)))return o.id.slice(4);const id=SOS[o.m]+'-'+o.id;if(!ops(id))tmp[id]=sosLav(o);return id}
 // Alle opskrifter, man kan vælge til en metode
 const opsTil=m=>[...alleO().filter(r=>r.m===m),...(m==='neo'?alleO().filter(r=>r.m==='v60').map(r=>neoOps('neo-'+r.id)):[])];
 const skud=m=>['esp','flair','zesp'].includes(m);
@@ -698,7 +703,13 @@ const bedstKid=m=>{const A=[...new Set(aktive().filter(p=>!frys(p)).map(p=>p.kid
 // Kværn og tal til næste bryg med en opskrift. set er ens eget tal, og a er det anbefalede område, når der ikke er et
 function kvNu(kid,m,g){const l=kid&&logs(kid).find(l=>l.m===m&&l.set),v=egenKv(kid,m);if(l){const ks=kvSkift(kid,m),q=ks?ks.q:kv(l.kv),set=ks?ks.set:forslag(kid,m,l.kv)?.set||l.set;return{q,set,t:ks?.t||'',a:set?null:kvAnb(q,m,g)}}
  const x=kid&&andres(kid,m).find(x=>x.l.set);if(x&&(!v||v===x.l.kv))return{q:kv(x.l.kv),set:x.l.set,t:`Som ${fornavn(x.b)} bruger`};const q=kv(nyKv(kid,m));return{q,set:'',t:'',a:kvAnb(q,m,g)}}
-const kvKnap=(kid,m,g)=>{if(D.malet)return'';const x=kvNu(kid,m,g),k=x.set&&klikTxt(x.set,x.q);return`<button type="button" class="kvl row sp" data-a="kvskift" data-v="${kid||''}" data-m="${m}"><span class="g">Kværn: ${esc(kvN(x.q))}${x.set?` <b>${esc(x.set)}</b>${k?` (${k})`:''}`:x.a?`, prøv <b>${x.a.t}</b>`:''}${x.t?`<br><span class="sm">${esc(x.t)}</span>`:''}</span><span class="kvsk">Skift</span></button>`};
+// Det samme, når man står med en opskrift. ks er et tal, man selv har sat på siden. Skifter man kværn, bliver det regnet om. Ellers går opskriftens eget tal til kværnen forud for et område
+const kvPaa=({r,kid,bl,ks})=>{const n=bl?{q:kv(bl.kv),set:bl.set||'',t:''}:kvNu(kid,r.m,r.g);if(ks?.m===r.m){const v=ks.q===n.q.id?ks.v:kvOm(kv(ks.q),n.q,ks.v);if(v)return{...n,set:v,t:ks.q===n.q.id?'':`Regnet om fra ${ks.v} på ${kv(ks.q).n}. Det er et skøn`,a:null,egen:1}}
+ const g=!n.set&&kvFind(n.q),e=!n.set&&(g==='kultra'&&r.ku||g==='qair'&&r.qa||kvtMin(n.q,r));return e?{...n,set:e,a:null}:n};
+const kvKnap=x0=>{const x=kvPaa(x0),k=x.set&&klikTxt(x.set,x.q),i=`<span class="g">Kværn: ${esc(kvN(x.q))}${x.set?` <b>${esc(x.set)}</b>${k?` (${k})`:''}`:x.a?`, prøv <b>${x.a.t}</b>`:''}${x.t?`<br><span class="sm">${esc(x.t)}</span>`:''}</span>`;return x0.bl?`<div class="kvl row">${i}</div>`:`<button type="button" class="kvl row sp" data-a="kvskift" data-v="${x0.kid||''}" data-m="${x0.r.m}">${i}<span class="kvsk">Skift</span></button>`};
+// Ét klik eller ét trin finere eller grovere. Tom, når appen ikke kender kværnens trin
+function kvHop(x,d){const{q,set}=kvPaa(x),a=kvAnb(q,x.r.m,x.r.g);if(q.pr){const n=tilKlik(set,q)??(a&&KVDB[a.g].omg?a.v:null)??tilKlik('0.6.0',q);return fraKlik(n+d,q)}
+ const g=kvFind(q),v=g&&!KVDB[g].omg?(set?kvLaes(g,set):null)??a?.v:null;return v==null?'':kvTal(g,Math.max(0,v+d*KVDB[g].d))}
 // ---------- Menuen "Hvilken opskrift?" på metodens side
 // Bryggene med en opskrift, det bedste først. Er der valgt en kaffe, tæller kun bryg med den
 const opsLog=(r,kid)=>D.log.filter(l=>l.m===r.m&&l.ops===r.id&&(!kid||l.kid===kid)).sort((a,b)=>(b.top||0)-(a.top||0)||(b.stj||0)-(a.stj||0)||b.ts-a.ts);
@@ -732,7 +743,7 @@ function visMetode(t){const m=met(t.m),f=valgtOps(t)||foresl(t.m,t.kid),K=D.kaff
  <div class="p row wrap" style="gap:0 22px;margin-top:10px"><button class="lnk" data-a="nyops" data-k="${t.kid||''}" data-m="${t.m}">Skriv din egen</button><button class="lnk" data-a="hentops">Hent fra en ven</button></div>`,over=hoved+(proevet&&!fraLaer?'':laer);
  if(!f)return bar()+over+'<p class="tomt">Ingen opskrifter endnu.</p>'+bund;
  // Vælger man en anden kaffe eller opskrift, gælder ens rettelser af kaffe, vand og temperatur ikke længere
- const n=[f.r.id,t.kid,f.c].join('|');if(t.nk!==n)Object.assign(t,{nk:n,c:f.c,c0:f.c,ra:0,tt:0,blo:0});t.id=f.r.id;
+ const n=[f.r.id,t.kid,f.c].join('|');if(t.nk!==n)Object.assign(t,{nk:n,c:f.c,c0:f.c,ra:0,tt:0,blo:0,cl:0,ks:null,b0:null},t.behold);delete t.behold;t.id=f.r.id;
  const r=medRaad(f.r,t.kid),fr=raadTil(t.kid,t.m),rd=fr?.c&&!fr.kaffe&&!fr.ud&&!(fr.c.k==='s'&&!raadOps(r,fr))?fr.c:null;
  return visOpskrift(t,{raad:!!rd,bund,over:P=>over+`<div class="p">${(h=>rd?`<div class="rk mraad"><span>${h}</span><b>${esc(rd.b)}</b><span>${esc(rd.s)}</span></div>`:`<p style="margin-top:14px">${h}</p>`)(esc(rd&&f.h==='Som du lavede den sidst'?'Som sidst, men med én ændring':f.h))}<p class="dim sm" style="margin-top:8px">${esc([r.by||(aegte(r)?.egen?'Din egen':''),(r.est?'cirka ':'')+iAlt(r,P)].filter(Boolean).join('. '))}</p>`})}
 // ---------- Omregner mellem kværne. Tal og regnestykke ligger i kvaerne.js
@@ -1480,7 +1491,7 @@ document.addEventListener('input',e=>{if(e.target.id==='lkl'){const x=e.target.v
 document.addEventListener('focusin',e=>{if(!/^(ls|lkl)$/.test(e.target.id)||!$('#hjul')?.hidden)return;top().hjul=1;$('#hjul').hidden=false;$('#hjh')?.remove();ringKlar()});
 const flet=(t,f)=>String(t).replace(/\{([\d.]+)\}/g,(_,x)=>dk(x*f,x*f<10?1:0));
 // Hæves ved hver udgivelse. Tallet efter punktummet er det samme som i sw.js
-const VERSION='2.33',UDGIVET='2026-12-30';
+const VERSION='2.34',UDGIVET='2026-12-30';
 const paaClaude=/claude/.test(location.hostname)||!!window.claude;
 const qr=t=>{const q=qrcode(0,'L');q.addData(t,'Byte');q.make();return q.createSvgTag({cellSize:4,margin:0,scalable:true})};
 const delInfo=r=>{const k=kaffe(r.kid)||(r.boenne&&{...r.boenne});return[k?[k.name,k.roaster||'',k.origin||'',k.process||'',k.variety||'',k.notes||'',k.no||0,/^https:\/\//.test(k.url||'')?k.url:'']:0,[r.ude??-1,r.stj||r.stjDelt||0,r.kvt||'',tmp[r.id]&&r.delt?r.delt:D.navn||'']]};
@@ -1513,11 +1524,11 @@ async function laas(on){try{if(on){vl=await navigator.wakeLock?.request('screen'
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&(G?.on||U.on))laas(true)});
 function bip(n=1){if(!D.lyd)return;try{ac??=new(window.AudioContext||window.webkitAudioContext)();ac.resume();for(let i=0;i<n;i++){const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+i*.22;o.frequency.value=n>1?880:660;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.3,t+.02);g.gain.exponentialRampToValueAtTime(.0001,t+.18);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.2)}}catch(e){}}
 // Opskriftens side. metode har det, der kun er med, når man kommer fra en metode: over er toppen, bund er det nederste, og raad siger, at rådet allerede står i toppen
-function visOpskrift(t,metode){const o=ops(t.id),æ=aegte(o);if(!o)return bar()+'<p class="p">Opskriften findes ikke længere.</p>';const kid=lagKid(o),r0=medRaad(o,kid),bf=t.blo&&bloomForslag(r0,kid),r=tilpas(bf?medBloom(r0,bf.n):r0,t);t.c??=t.c0??r0.c;const f=t.c/r.c,fv=æ&&D.fav.includes(æ.id),P=plan(r,f),x={r,f,c:t.c,kid,gr:t.gr,r0:bf?r0:null,raad:metode?.raad,ret:t.ra||t.tt||t.c!==(t.c0??r0.c)};
+function visOpskrift(t,metode){const o=ops(t.id),æ=aegte(o);if(!o)return bar()+'<p class="p">Opskriften findes ikke længere.</p>';const kid=lagKid(o),r0=medRaad(o,kid),bf=t.blo&&bloomForslag(r0,kid),r=tilpas(bf?medBloom(r0,bf.n):r0,t);t.c??=t.c0??r0.c;const f=t.c/r.c,fv=æ&&D.fav.includes(æ.id),P=plan(r,f),x={r,f,c:t.c,kid,gr:t.gr,r0:bf?r0:null,raad:metode?.raad,ks:t.ks,tt:t.tt,cl:t.cl};x.ret=tpRet({...t,r},t.c0??r0.c);
   return`${bar(!æ?'':`<button class="ic" data-a="fav" data-v="${æ.id}" aria-pressed="${fv}" aria-label="Favorit" style="color:${fv?'var(--hav)':'inherit'}">${ic('star',fv)}</button>`)}${metode?metode.over(P):`<div class="p">${opsHoved(x,P)}`}${erVaek(o)?'<p class="dim sm" style="margin-top:8px">Du har slettet opskriften. Den kan stadig ses her, fordi du har brygget efter den.</p>':''}
   ${r.stj?stjVis(r.stj):''}${r.note?`<p style="margin-top:8px">${esc(r.note)}</p>`:''}
   ${tmp[r.id]&&r.delt?(()=>{const b=r.boenne,h=b&&harBoenne(b),web=navigator.standalone===false&&!paaClaude;return`<div class="kasse stack" style="margin:0 0 14px"><div><b>Delt af ${esc(r.delt)}</b>${b?`<br>${esc(b.name)}${b.roaster?', '+esc(b.roaster):''}<br><span class="dim sm">${h?'Du har bønnen i forvejen. Opskriften bliver lagt på den.':'Du har ikke bønnen endnu. Den bliver gemt i dit arkiv sammen med opskriften.'}</span>`:''}${r.stjDelt?`<br><span class="sm">Afsenderen gav brygget ★ ${dk(r.stjDelt,2)}</span>`:''}</div>${web?`<p class="sm">Du er i Safari. Appen på hjemmeskærmen har sit eget lager, så kopiér opskriften, og hent den i appen under Bryg, Søg i alle opskrifter, Hent.</p><button class="btn w" data-a="kopier" data-v="${esc(pak(r))}">Kopiér til appen</button>`:''}<button class="btn ${web?'o':''} w" data-a="gemdelt" data-v="${r.id}">${b&&!h?'Gem opskrift og bønne':'Gem opskrift'}</button></div>`})():''}
-  ${overblik(x,P)}${kvKnap(kid,r.m,r.g)}${foerTegn(x,P)}
+  ${overblik(x,P)}${foerTegn(x,P)}
   ${r0!==o?'<p class="dim sm" style="margin-top:14px">Tiderne er rettet efter rådet fra dit seneste bryg.</p>':''}${trinTegn(x,P)}
   <h2 style="margin-top:34px">Mere om opskriften</h2>${r.o&&!FORB[r.m]&&!['moka','flair','drip'].includes(r.m)?`<p style="margin-top:10px">${esc(r.o)}</p>`:''}${kurve(r,f)}
   <div class="stack" style="margin:22px 0;gap:6px">${[['Ratio',`1:${dk(r.w/r.c)}${r.ef?`, og 1:${dk(ratio(r))} med vandet til sidst`:''}`],['Kværning',r.g+(maling(r.g)?', '+maling(r.g):'')],...(D.malet?[]:[...D.kvaerne.map(q=>[q.n,kvFraOps(q,r)||(a=>a?'prøv '+a.t:'')(kvAnb(q,r.m,r.g))]),['K-Ultra',harDb('kultra','k')?'':r.ku],['Q Air',harDb('qair','q')?'':r.qa]]),['Anden kværn',D.kvaerne.some(q=>kvtMin(q,r))?'':r.kvt],['Bønnens alder',r.ude!=null?r.ude+' dage':'']].filter(x=>x[1]).map(([a,b])=>`<div class="row" style="align-items:baseline"><span class="dim" style="flex:0 0 106px">${a}</span><span>${esc(b)}</span></div>`).join('')}</div>
@@ -1557,17 +1568,23 @@ function tilpas(r,{ra,tt}){if(!ra&&!tt)return r;const x={...r};if(tt)x.valgtT=tt
  if(ra){x.c=r.w/ra;x.c0=r.c0||r.c;x.s=r.s.map(s=>[s[0],s[1],s[2],s[3]&&String(s[3]).replace(/(Start med|De sidste) \{([\d.]+)\}/g,(_,a,g)=>`${a} {${(g*x.c/r.c).toFixed(4)}}`)])}return x}
 const ratio=r=>(r.w+efSum(r))/r.c;
 // Kværningen med ord. Kender appen både kværn og tal, følger ordet dem og ikke opskriften
-function maltNu({r,kid,bl}){if(D.malet)return'';const n=bl?{q:kv(bl.kv),set:bl.set}:kvNu(kid,r.m,r.g),g=n?.set&&n.q&&kvFind(n.q),v=g?kvLaes(g,n.set):null;if(v==null||v==='')return r.g||'';
+function maltNu(x){if(D.malet)return'';const{r}=x,n=kvPaa(x),g=n?.set&&n.q&&kvFind(n.q),v=g?kvLaes(g,n.set):null;if(v==null||v==='')return r.g||'';
  const m=malNavn(KVREGN.tilSkala(g,v));return String(r.g||'').split(',')[0]===m?r.g:m}
 const tpFelt=(n,navn,v,d)=>`<div class="row sp"><label for="tp-${n}">${navn}</label><div class="step"><button data-a="tp" data-n="${n}" data-v="-${d}" aria-label="${navn}, mindre">−</button><input id="tp-${n}" data-c="tp" data-n="${n}" inputmode="decimal" placeholder="–" value="${v}"><button data-a="tp" data-n="${n}" data-v="${d}" aria-label="${navn}, mere">+</button></div></div>`;
-function overblik(x,P,laast){const{r,f,c,kid,bl,gr}=x,fo=!bl&&raadTil(kid,r.m),vt=brygT(r,kid,bl,fo),w=Math.round(r.w*f),E=efVand(r,f),S=E.reduce((a,e)=>a+e.g,0),es=skud(r.m),tm=vt||!['drip','moka','cold'].includes(r.m),
- rude=(t,b,s,fast)=>{const i=`${t}<b class="tal">${b}</b><span>${s}</span>`;return laast||fast?`<div class="rude">${i}</div>`:`<button class="rude" data-a="tpvis" aria-expanded="${!!gr}">${i}</button>`};
- return`<div class="ruder">${P.pos?rude(tegning(P.pos),P.pos,(P.pos==='Omvendt'?'stemplet nedad':'filteret nedad')+(P.filt?'<br>2 filtre':''),1):rude(mik(r.m,57),'1:'+dk(ratio(r)),esc(met(r.m).n))}
-  ${rude(tegning('pose'),dk(c)+' g',esc(maltNu(x)||'kaffe').toLowerCase())}
-  ${es?rude(tegning('kop'),dk(r.w*f)+' g','i koppen'+(vt?`<br>${dk(vt)} °C`:'')):rude(tegning('vand'),dk(w+S,0)+' g',[r.m==='drip'?'koldt vand i tanken':r.m==='cold'&&!vt?'koldt vand':vt?dk(vt)+' °C':'vand',S?`${w} + ${S} til sidst`:P.E.some(e=>/^fortynd/i.test(e.n))?'+ mere til sidst':''].filter(Boolean).join('<br>'))}</div>
- ${laast?'':`<button class="lnk tpv" data-a="tpvis" aria-expanded="${!!gr}">${gr?'Skjul':`Tilpas kaffe, vand${tm?', temperatur':''} og ratio`}</button>`}
- ${gr&&!laast?`<div class="tp">${tpFelt('c','Gram kaffe',dk(c),1)}${es?tpFelt('w','Gram i koppen',dk(r.w*f),1):tpFelt('w','Gram vand',dk(w+S,0),w+S>=200?10:5)}${tm?tpFelt('t','Temperatur, °C',vt?dk(vt):'',1):''}${tpFelt('ra','Ratio, 1:',dk(ratio(r)),es?.1:.5)}<p class="dim sm">Ændrer du kaffen, følger ${es?'mængden i koppen':'vandet'} med. Ændrer du ${es?'mængden i koppen':'vandet'} eller ratio, bliver kaffen den samme.</p>${x.ret?'<button class="lnk" data-a="tpnul">Brug de første tal igen</button>':''}</div>`:''}
- ${laast?'':`<div style="margin-top:14px">${dosisNote(r,c)}</div>`}`}
+// De tre felter øverst. Hvert felt åbner det, man kan ændre der: ratio og brygger, kaffe og kværn, vand og temperatur
+function overblik(x,P,laast){const{r,f,c,kid,bl,gr,cl}=x,fo=!bl&&raadTil(kid,r.m),vt=brygT(r,kid,bl,fo),w=Math.round(r.w*f),E=efVand(r,f),S=E.reduce((a,e)=>a+e.g,0),es=skud(r.m),tm=vt||!['drip','moka','cold'].includes(r.m),k=D.malet?null:kvPaa(x),
+ rude=(v,t,b,s)=>{const i=`${t}<b class="tal">${b}</b><span>${s}</span>`;return laast?`<div class="rude">${i}</div>`:`<button class="rude" data-a="tpvis" data-v="${v}" aria-expanded="${gr===v}">${i}</button>`},
+ B=!G&&!r.delt&&SOS[r.m]&&!D.skjult.includes(SOS[r.m])?['v60','neo']:[],hop=k&&kvHop(x,1),
+ felt={ra:()=>`${B.length?`<div class="to" role="group" aria-label="Brygger">${B.map(m=>`<button type="button" class="chip tpb" data-a="tpbryg" data-v="${m}" aria-pressed="${m===r.m}">${mik(m,28)}${esc(met(m).n)}</button>`).join('')}</div>`:''}${tpFelt('ra','Ratio, 1:',dk(ratio(r)),es?.1:.5)}<p class="dim sm">${es?`Kaffen bliver på ${dk(c)} g, og mængden i koppen følger med.`:cl?`Du har selv valgt ${dk(c)} g kaffe, så det er vandet, der følger med.`:`Vandet bliver på ${dk(w+S,0)} g, og kaffen følger med.`}</p>`,
+  c:()=>`${tpFelt('c','Gram kaffe',dk(c),1)}<p class="dim sm">${es?'Mængden i koppen':'Vandet'} følger med, og ratioen er den samme.</p>${k?`${kvKnap(x)}<div class="row sp"><label for="tp-ks">Kværnindstilling</label><div class="step">${hop?'<button data-a="tpks" data-v="-1" aria-label="Finere">−</button>':''}<input id="tp-ks" data-c="tpks" autocomplete="off" placeholder="–" value="${esc(k.set)}">${hop?'<button data-a="tpks" data-v="1" aria-label="Grovere">+</button>':''}</div></div>`:''}`,
+  w:()=>`${es?tpFelt('w','Gram i koppen',dk(r.w*f),1):tpFelt('w','Gram vand',dk(w+S,0),w+S>=200?10:5)}<p class="dim sm">${es?`Kaffen bliver på ${dk(c)} g, og ratioen følger med.`:'Kaffen følger med, og ratioen er den samme.'}</p>${tm?tpFelt('t','Temperatur, °C',vt?dk(vt):'',1):''}`};
+ return`<div class="ruder">${rude('ra',P.pos?tegning(P.pos):mik(r.m,57),'1:'+dk(ratio(r)),P.pos?P.pos+', '+(P.pos==='Omvendt'?'stemplet nedad':'filteret nedad')+(P.filt?'<br>2 filtre':''):esc(met(r.m).n))}
+  ${rude('c',tegning('pose'),dk(c)+' g',(k?`${esc(k.q.n)} ${k.set?`<strong>${esc(k.set)}</strong>`:k.a?`<strong>${k.a.t}</strong>`:''}<br>`:'')+esc(maltNu(x)||(k?'':'kaffe')).toLowerCase())}
+  ${es?rude('w',tegning('kop'),dk(r.w*f)+' g','i koppen'+(vt?`<br>${dk(vt)} °C`:'')):rude('w',tegning('vand'),dk(w+S,0)+' g',[r.m==='drip'?'koldt vand i tanken':r.m==='cold'&&!vt?'koldt vand':vt?dk(vt)+' °C':'vand',S?`${w} + ${S} til sidst`:P.E.some(e=>/^fortynd/i.test(e.n))?'+ mere til sidst':''].filter(Boolean).join('<br>'))}</div>
+ ${laast?'':`${felt[gr]?`<div class="tp tpk">${felt[gr]()}</div>`:x.ret?'':'<p class="dim sm tpv">Tryk på et felt for at ændre det.</p>'}${x.ret?'<button class="lnk tpv" data-a="tpnul">Nulstil til originalen</button>':''}<div style="margin-top:14px">${dosisNote(r,c)}</div>`}`}
+// Den oprindelige opskrift, som Nulstil går tilbage til, og om tallene på skærmen er anderledes. Har appen kun ens eget bryg, er det de første tal
+const tpOrig=r=>{const o=aegte(r);return o&&{c:o.c,ra:o.w/o.c,t:o.t||0}},
+ tpRet=(x,c0)=>{const o=tpOrig(x.r);return!!(x.ks||x.b0||(o?dk(x.c)!==dk(o.c)||Math.abs(x.r.w/x.r.c/o.ra-1)>.004||x.tt&&x.tt!==o.t:x.ra||x.tt||x.c!==c0))};
 // ---------- Egne opskrifter: Overblik, Mål og Trin
 // Mens man skriver, har hvert trin sin egen mængde og varighed: n er navnet, g gram i trinnet, d sekunder og x noten.
 // Vægten i alt og klokkeslættene bliver regnet ud, når opskriften gemmes, så trin kan flyttes uden at man retter tal
@@ -1683,13 +1700,13 @@ const FORB={
  zoxo:()=>({trin:c=>['Skru pumpen og kurven af vandkammeret, og læg et papirfilter i kurven',`Kom ${c} g kaffe i, og pak den fast og jævnt med stamperen`,'Skru kurven på vandkammeret, og stil det på kanden','Stil det hele på vægten, og nulstil den'],valg:'Læg et papirfilter eller en puck screen på 58 mm oven på kaffen, før du hælder. Så laver vandet ikke huller i den.'}),
  zesp:()=>({trin:c=>[`Kom ${c} g kaffe i kurven, og gør den helt flad`,'Læg en puck screen oven på kaffen. Har du ikke en, kan du bruge et papirfilter','Stil koppen på vægten, og nulstil den'],valg:'Læg også et papirfilter i bunden af kurven, før du kommer kaffen i. Så løber den lettere igennem.'})},
  forbTegn=({r,c})=>{const b=FORB[r.m]?.(r);return b?`<ol class="klar nr">${b.trin(dk(c)).map(x=>`<li>${x}.</li>`).join('')}</ol><p class="klarv"><b>Valgfrit:</b> ${b.valg}</p>`:''};
-function klar({r,f,c,kid,bl,r0,raad},P){const fo=!bl&&raadTil(kid,r.m),bf=!bl&&!fo?.c&&bloomForslag(r0||r,kid),vt=brygT(r,kid,bl,fo),n=!bl&&!D.malet&&kvNu(kid,r.m,r.g),g=maling(skud(r.m)?r.g:maltNu({r,kid,bl})),E=efVand(r,f),w=Math.round(r.w*f),
+function klar({r,f,c,kid,bl,r0,raad,ks,tt},P){const fo=!bl&&raadTil(kid,r.m),bf=!bl&&!fo?.c&&bloomForslag(r0||r,kid),vt=brygT(r,kid,bl,fo),n=!bl&&!D.malet&&kvPaa({r,kid,ks}),g=maling(skud(r.m)?r.g:maltNu({r,kid,bl,ks})),bs=bl&&kvPaa({r,kid,bl,ks}).set,E=efVand(r,f),w=Math.round(r.w*f),
  varmt=E.filter(e=>!e.t||e.t>=(vt||90)-5&&e.t>30),lunkent=E.filter(e=>e.t>30&&!varmt.includes(e)),koldt=E.filter(e=>e.t&&e.t<=30),sum=A=>A.reduce((a,e)=>a+e.g,0),filt=P.filt?'begge filtre':'filteret',
- A=[!raad&&!bl&&fo?.c&&!(fo.c.k==='s'&&!raadOps(r,fo))?raadMed(r,fo)?`Ændret siden sidst: <b>${esc(fo.c.b)}</b>`:`Husk rådet fra sidst: <b>${esc(fo.c.b)}</b>${fo.c.k==='t'?`. ${esc(fo.c.s)}`:''}`:'',
-  bl?.set&&!D.malet?`${esc(kvN(kv(bl.kv)))} på <b>${esc(bl.set)}</b>${(x=>x&&` (${x})`)(klikTxt(bl.set,kv(bl.kv)))}`:'',
+ A=[!raad&&!bl&&fo?.c&&!(ks&&fo.c.k==='kv')&&!(tt&&fo.c.k==='t')&&!(fo.c.k==='s'&&!raadOps(r,fo))?raadMed(r,fo)?`Ændret siden sidst: <b>${esc(fo.c.b)}</b>`:`Husk rådet fra sidst: <b>${esc(fo.c.b)}</b>${fo.c.k==='t'?`. ${esc(fo.c.s)}`:''}`:'',
+  bs&&!D.malet?`${esc(kvN(kv(bl.kv)))} på <b>${esc(bs)}</b>${(x=>x&&` (${x})`)(klikTxt(bs,kv(bl.kv)))}`:'',
   D.ny&&g&&!D.malet?`Kaffen skal være ${g}`:'',
   D.ny&&!skud(r.m)?`Har du ingen vægt, er det cirka ${dk(Math.max(1,Math.round(c/5)),0)} spiseskefulde kaffe og ${dk(Math.round(r.w*f/50)/2)} dl vand`:'',
-  n?.set?kvLangt(n.q,n.set,r):'',
+  n?.set&&!n.egen?kvLangt(n.q,n.set,r):'',
   E.length?`Varm mindst ${w+sum(varmt)} g vand${vt?` op til ${dk(vt)} °C`:''}${lunkent.map(e=>`, og ${e.g} g til ${e.t} °C`).join('')}${koldt.length?`. Find også ${koldt.map(e=>`${e.g} g ${e.t<15?'koldt vand':'vand ved stuetemperatur'}`).join(' og ')}`:''}`:'',
   bl?'':gradTemp(r,kid,vt),
   bl?.sek?`${bl.igen?'Dengang var det':'Dit bedste var'} færdigt ved <b>${bl.sek<60?dk(bl.sek)+' sek.':bl.sek>=3600?tid(bl.sek):mmss(bl.sek)}</b>`:'',
@@ -1717,7 +1734,7 @@ function startGuide(id,c,bl,kid0){const kid=kid0??lagKid(ops(id)),r=bl?ops(id):m
 function tegnGuide(){const{r}=G;G.i=-1;document.body.style.overflow='hidden';
  $('#over').innerHTML=`<div class="guide" role="dialog" aria-modal="true" aria-label="Bryg"><div class="rulle" id="gr"><div class="in"><div class="bar"><button class="ic" data-a="g-ud" aria-label="Afslut bryg">${ic('x')}</button></div><div class="p"><div id="go"></div><div id="gt"></div></div></div></div><div class="ufod"><div class="in"><div class="clock${r.tot>=3600?' lang':''}" id="gu" role="timer"></div><div class="row" id="gk"><button class="ic" data-a="g-spring" data-v="-1" aria-label="Forrige trin">${ic('back')}</button><button class="ic" data-a="g-spring" data-v="1" aria-label="Næste trin"><span style="transform:scaleX(-1);display:grid">${ic('back')}</span></button></div><button class="btn moerk" data-a="g-slut">Færdig</button><button class="btn h" data-a="g-go" id="gg"></button></div></div></div>`;gtik();holdVagt()}
 function gtik(){if(!G||!$('#gu'))return;const{r,f}=G,t=nu(G),foer=!t&&!G.on&&!G.set,h=ur(t),u=$('#gu');if(u.dataset.h!==h){u.innerHTML=h;u.dataset.h=h}
- if(foer){if(G.i!==-2){G.i=-2;const P=G.P=plan(r,f);$('.guide').classList.remove('koer');$('#go').innerHTML=`${opsHoved(G,P)}${overblik({...G,ret:G.ra||G.tt||G.c!==G.c1},P)}${G.bl?'':kvKnap(G.kid,r.m,r.g)}${foerTegn(G,P)}`;$('#gt').innerHTML=trinTegn(G,P);$('#gg').textContent='Start uret'}return}
+ if(foer){if(G.i!==-2){G.i=-2;const P=G.P=plan(r,f);$('.guide').classList.remove('koer');$('#go').innerHTML=`${opsHoved(G,P)}${overblik({...G,ret:tpRet(G,G.c1)},P)}${foerTegn(G,P)}`;$('#gt').innerHTML=trinTegn(G,P);$('#gg').textContent='Start uret'}return}
  const P=G.P??=plan(r,f),A=[...P.T,...P.E];let i=0;A.forEach((s,j)=>{if(t>=s.start)i=j});const s=A[i];
  if(i!==G.i){if(G.i>=0&&G.on)bip();const ny=G.i<0;G.i=i;G.n3=false;$('.guide').classList.add('koer');if(ny)$('#go').innerHTML=opsHoved(G,P)+overblik(G,P,1);$('#gt').innerHTML=trinTegn(G,P,i);
   const e=$('.tl .nu'),R=$('#gr'),a=e.getBoundingClientRect(),b=R.getBoundingClientRect();R.scrollTo({top:Math.max(0,R.scrollTop+a.top-b.top-Math.max(60,(b.height-a.height)/2)),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
@@ -1732,10 +1749,21 @@ setInterval(()=>{G?gtik():tik()},150);
 function saet(o,vent){const x=G||top();if(G&&(G.on||nu(G)))return;Object.assign(x,o);if(G){G.r=tilpas(G.r,G);if(G.r0)G.r0=tilpas(G.r0,G);G.f=G.c/G.r.c;G.tot=totVed(G.r,G.f);G.P=null}
  const vis=()=>{if(x!==(G||top())||G&&(G.on||nu(G)))return;if(!G)return tegn();G.i=-1;gtik()};vent?setTimeout(vis,250):vis()}
 // Den opskrift, der står på skærmen, med de tal, man har valgt
-const tpNu=()=>{if(G)return{r:G.r,c:G.c,t:brygT(G.r,G.kid,G.bl,!G.bl&&raadTil(G.kid,G.r.m))};const t=top(),o=ops(t.id),kid=lagKid(o),r=tilpas(medRaad(o,kid),t);return{r,c:t.c,t:brygT(r,kid,null,raadTil(kid,r.m))}};
-function tpSaet(n,v,trin){const{r,c,t}=tpNu(),R=ratio(r),del=r.w/(r.w+efSum(r)),es=skud(r.m),nu={c,w:es?Math.round(R*c*10)/10:Math.round(R*c),t:t||93,ra:Math.round(R*10)/10}[n],
- x=Math.round((trin?nu+v:v)*10)/10,ra=y=>({ra:Math.min(50,Math.max(.5,y))*del});if(!(x>0))return saet({},!trin);
- saet(n==='c'?{c:Math.max(1,x)}:n==='t'?{tt:Math.min(100,x)}:ra(n==='w'?x/c:x),!trin)}
+const tpNu=()=>{if(G)return{r:G.r,c:G.c,cl:G.cl,t:brygT(G.r,G.kid,G.bl,!G.bl&&raadTil(G.kid,G.r.m))};const t=top(),o=ops(t.id),kid=lagKid(o),r=tilpas(medRaad(o,kid),t);return{r,c:t.c,cl:t.cl,t:brygT(r,kid,null,raadTil(kid,r.m))}};
+// Kaffe, vand og ratio hænger sammen. cl betyder, at man selv har valgt kaffen, og så ligger den fast:
+// kaffen ændres: vandet følger med. Ratioen ændres: kaffen følger med, eller vandet, hvis kaffen ligger fast. Vandet ændres: kaffen følger med.
+// Til espresso er det kurven, der bestemmer kaffen, så der er det altid koppen eller ratioen, der følger med
+function tpSaet(n,v,trin){const{r,c,t,cl}=tpNu(),R=ratio(r),del=r.w/(r.w+efSum(r)),es=skud(r.m),W=es?Math.round(R*c*10)/10:Math.round(R*c),nu={c,w:W,t:t||93,ra:R}[n],
+ x=Math.round((trin?Math.round(nu*10)/10+v:v)*10)/10,gr=y=>Math.min(50,Math.max(.5,y));if(!(x>0))return saet({},!trin);
+ saet(n==='c'?{c:Math.max(1,x),cl:1}:n==='t'?{tt:Math.min(100,x)}:es?{ra:gr(n==='w'?x/c:x)*del}:n==='w'?{c:Math.max(.5,x/R),cl:0}:{ra:gr(x)*del,...(cl?{}:{c:Math.max(.5,W/gr(x))})},!trin)}
+// Kværntallet på siden. Det følger med over i loggen
+function ksSaet(v,vent){const x=tpX(),q=kvPaa(x).q;v=String(v).trim().slice(0,12);if(q.pr&&/^\d+$/.test(v)&&+v>=q.tal)v=fraKlik(+v,q);saet({ks:v?{q:q.id,m:x.r.m,v}:null},vent)}
+const tpX=()=>{if(G)return G;const t=top();return{...tpNu(),kid:lagKid(ops(t.id)),ks:t.ks}};
+// Skift mellem V60 og V60 Neo. Kaffe, vand og en valgt temperatur bliver stående, og kværningen følger den nye brygger
+function tpBryg(m){const t=top(),{r,c}=tpNu();if(G||r.m===m)return;const id=sosId(r),b=t.b0||{m:r.m},o={c,ra:r.w/r.c,tt:t.tt,cl:t.cl,ks:null,blo:0,b0:b.m===m?null:b};if(!id)return;
+ if(t.k==='metode')Object.assign(t,{m,ops:id,nk:'',behold:o});else Object.assign(t,{id},o);tegn()}
+function tpNul(){const x=G||top();if(!G&&x.b0)tpBryg(x.b0.m);const r=tpNu().r,o=tpOrig(r);if(G){G.r=G.r1;G.r0=null}
+ saet({ra:o?o.ra:0,tt:o?o.t:0,c:o?o.c:G?G.c1:x.c0,cl:0,ks:null})}
 const skift=u=>{if(u===G)u.set=1;if(u.on){u.acc=nu(u);u.on=false;laas(false)}else{u.t0=Date.now();u.on=true;laas(true);bip()}};
 
 // ---------- Scanning
@@ -1977,9 +2005,9 @@ const H={
  med:(id,e)=>{const s=e.dataset.s,v=id[0]==='v';medFortryd({senere:v?'Gemt til at se senere':'Gemt til at læse senere',set:'Flyttet til arkivet',nej:'Du ser den ikke mere','':'Flyttet tilbage'}[s],()=>medSaet(id,s));tegn()},katkaffe:v=>{const b=KAT.find(b=>katKey(b)===v);if(b)aabn('katkaffe',{b})},
  katny:v=>{const b=KAT.find(b=>katKey(b)===v),h=harBoenne(fraBB(b));let k=h;rydEks();if(!k){k=fraBB(b);D.kaffe.unshift(k);gem()}lag=[];aabn('port',{p:{kid:k.id,sted:nySted(),pak:iso()}})},
  ops:v=>aabn('ops',{id:v}),fav:v=>{D.fav=D.fav.includes(v)?D.fav.filter(x=>x!==v):[...D.fav,v];gem();tegn()},
- tp:(v,e)=>{const n=e.dataset.n;tpSaet(n,+v,1);$(`[data-a=tp][data-n="${n}"][data-v="${v}"]`)?.focus()},tpvis:()=>{const x=G||top();saet({gr:!x.gr});$('.tpv')?.focus()},tpnul:()=>{if(G){G.r=G.r1;G.r0=null;saet({c:G.c1,ra:0,tt:0})}else saet({c:undefined,ra:0,tt:0});$('.tpv')?.focus()},
+ tp:(v,e)=>{const n=e.dataset.n;tpSaet(n,+v,1);$(`[data-a=tp][data-n="${n}"][data-v="${v}"]`)?.focus()},tpvis:v=>{const x=G||top();saet({gr:x.gr===v?'':v});$(`.rude[data-v=${v}]`)?.focus()},tpnul:()=>{tpNul();$('.rude')?.focus()},tpks:v=>{ksSaet(kvHop(tpX(),+v));$(`[data-a=tpks][data-v="${v}"]`)?.focus()},tpbryg:v=>{tpBryg(v);$(`[data-a=tpbryg][data-v=${v}]`)?.focus()},
  // Uret starter på opskriftens egen side, så overblikket bliver stående
- start:v=>{const t=top();startGuide(v,t.c);if(t.blo)H['g-bloom']();if(t.ra||t.tt)saet({ra:t.ra,tt:t.tt});H['g-go']()},
+ start:v=>{const t=top();startGuide(v,t.c);if(t.blo)H['g-bloom']();G.ks=t.ks;if(t.ra||t.tt)saet({ra:t.ra,tt:t.tt});H['g-go']()},
  fm:v=>{F.m=v;F.of&&Object.assign(F.of,{v:{...(F.of.v.vis?{vis:F.of.v.vis}:{}),...(F.of.v.mine?{mine:F.of.v.mine}:{})},aab:''});for(const b of document.querySelectorAll('#chm .chip'))b.setAttribute('aria-pressed',b.dataset.v===v);ofVis()},seg:v=>{brygSeg=v;tegn()},
  nyops:(v,e)=>aabn('opsform',{ny:1,r:nyOps({kid:e.dataset.k||'',m:e.dataset.m||F.m||'v60'})}),kopi:v=>{const t=top();aabn('opsform',{ny:1,rort:1,r:eoKopi(tilpas(ops(v),t),t.c)})},
  retops:v=>aabn('opsform',{r:JSON.parse(JSON.stringify(ops(v)))}),sletops:v=>aabn('sletspm',{id:v}),
@@ -2014,7 +2042,7 @@ const H={
  'r-las':v=>{D.ratio.l=v;gem();tegn()},'r-set':(v,e)=>{D.ratio.e=e.dataset.e==='1';if(D.ratio.l==='r')D.ratio.l='c';ratioRet('r',+v);tegn()},'r-tim':()=>{brygSeg='timer';tegn();toast(`${dk(D.ratio.c)} g kaffe til ${dk(D.ratio.w,0)} g`)},'r-ops':()=>H['t-gem'](),
  'g-bloom':()=>{if(!G&&['ops','metode'].includes(top()?.k)){top().blo=!top().blo;tegn();return $('[data-a=g-bloom]')?.focus()}if(!G||G.on||nu(G))return;const b=!G.r0&&bloomForslag(G.r,G.kid);if(G.r0){G.r=G.r0;G.r0=null}else if(b){G.r0=G.r;G.r=medBloom(G.r,b.n)}else return;G.tot=totVed(G.r,G.f);G.i=-1;gtik();$('[data-a=g-bloom]')?.focus()},
  'g-go':()=>{if($('#gg').dataset.slut)return H['g-slut']();skift(G);gtik()},'g-spring':v=>{if(!G.set){if(+v<0)return;G.set=1;G.i=-1;return gtik()}const s=[...G.P.T,...G.P.E],j=Math.max(0,Math.min(s.length-1,G.i+ +v));G.acc=s[j].start;G.t0=Date.now();gtik()},
- 'g-ud':()=>lukLag(),'g-luk':()=>{laas(false);G=null;lag.pop();tegn()},'g-slut':()=>{const g=G,t=(s=>s<(skud(g.r.m)?3:15)?0:s)(Math.round(nu(g)));laas(false);G=null;lag.pop();if(!tmp[g.r.id])D.sidst=g.r.id;gem();{const s=g.kid&&logs(g.kid).find(l=>l.m===g.r.m),fo=s&&raadTil(g.kid,g.r.m),ks=s&&kvSkift(g.kid,g.r.m),nb=s?nytBryg(g.kid,g.r.m,{},1):{};aabn('log',{ny:1,slut:{id:g.r.id},v:{...(g.r.fra?{ops:g.r.fra}:tmp[g.r.id]?{}:{ops:g.r.id}),kid:g.kid,m:g.r.m,kv:g.bl?.kv||(ks?ks.q.id:s?.kv||nyKv(g.kid,g.r.m)),set:g.bl?g.bl.set||'':nb.set||'',vand:g.bl?.vand||sidsteVand(),sek:t,...(g.bl?.bloom!=null?{bloom:g.bl.bloom,bsek:g.bl.bsek,bw:g.bl.bw}:(b=>b&&t>b?{bloom:1,bsek:b,bw:Math.round(opsBloomW(g.r)*g.f)}:{})(opsBloom(g.r))),...(x=>({...(x.drik?{drik:x.drik}:{}),...(x.maelk!=null?{maelk:x.maelk,mslags:x.mslags}:{})}))(skud(g.r.m)?g.bl||nb:{}),...(nb.kdel!=null?{kdel:nb.kdel}:{}),...(nb.kml?{kml:nb.kml}:{}),c:g.c,w:Math.round(g.r.w*g.f),t:brygT(g.r,g.kid,g.bl,fo)||null}})}},
+ 'g-ud':()=>lukLag(),'g-luk':()=>{laas(false);G=null;lag.pop();tegn()},'g-slut':()=>{const g=G,t=(s=>s<(skud(g.r.m)?3:15)?0:s)(Math.round(nu(g)));laas(false);G=null;lag.pop();if(!tmp[g.r.id])D.sidst=g.r.id;gem();{const s=g.kid&&logs(g.kid).find(l=>l.m===g.r.m),fo=s&&raadTil(g.kid,g.r.m),ks=s&&kvSkift(g.kid,g.r.m),nb=s?nytBryg(g.kid,g.r.m,{},1):{};aabn('log',{ny:1,slut:{id:g.r.id},v:{...(g.r.fra?{ops:g.r.fra}:tmp[g.r.id]?{}:{ops:g.r.id}),kid:g.kid,m:g.r.m,kv:g.ks&&!g.bl?kvPaa(g).q.id:g.bl?.kv||(ks?ks.q.id:s?.kv||nyKv(g.kid,g.r.m)),set:g.ks?kvPaa(g).set:g.bl?g.bl.set||'':nb.set||(D.malet?'':kvPaa(g).set),vand:g.bl?.vand||sidsteVand(),sek:t,...(g.bl?.bloom!=null?{bloom:g.bl.bloom,bsek:g.bl.bsek,bw:g.bl.bw}:(b=>b&&t>b?{bloom:1,bsek:b,bw:Math.round(opsBloomW(g.r)*g.f)}:{})(opsBloom(g.r))),...(x=>({...(x.drik?{drik:x.drik}:{}),...(x.maelk!=null?{maelk:x.maelk,mslags:x.mslags}:{})}))(skud(g.r.m)?g.bl||nb:{}),...(nb.kdel!=null?{kdel:nb.kdel}:{}),...(nb.kml?{kml:nb.kml}:{}),c:Math.round(g.c*10)/10,w:Math.round(g.r.w*g.f),t:brygT(g.r,g.kid,g.bl,fo)||null}})}},
  bak:async()=>{if(DEMO)return;await hentFotos();D.bakdato=iso();D.baknr=(D.aendret||0)+1;delete D.baksoevn;gem();tegn();const t=JSON.stringify(D),n=`coffee-shelf-backup-${iso()}.json`;if(paaClaude)return aabn('baktxt',{ud:1});await gemFil(t,n,'application/json')},
  bakkop:()=>kopi(val('bt')),hent:()=>aabn('baktxt'),
  opdater:async(v,e)=>{const m=t=>{const x=$('#vstat');if(x)x.textContent=t};if(e.dataset.klar)return location.reload();e.disabled=true;m('Søger…');
@@ -2037,6 +2065,7 @@ document.addEventListener('change',e=>{const t=e.target,c=t.dataset.c,v=t.datase
  else if(c==='bb'&&t.value!==''){const k=fraBB(KAT.find(b=>katKey(b)===t.value));delete k.id;for(const x of['mrk','foto','udsnit'])if(top().v[x])k[x]=top().v[x];top().v=k;tegn()}
  else if(c==='omfra'||c==='omtil'){const l=top();if(c==='omfra')l.v='';l[c.slice(2)]=t.value;D.omr={fra:l.fra,til:l.til};gem();tegn()}
  else if(c==='tp')tpSaet(t.dataset.n,num(t.value))
+ else if(c==='tpks')ksSaet(t.value,1)
  else if(c==='nyb'){t.checked?D.ny=1:delete D.ny;gem()}
  else if(c==='hvdag'){if(e.target.value)top().d=dage(e.target.value,iso())}else if(c==='logsted'){const l=top();if(l.ny){const foer={...l.v};laesLog(l);genfyld(l,foer);if(l.v.kv!==foer.kv){tegnBliv();toast(`Kværnen er skiftet til ${kvN(kv(l.v.kv))}`)}}}else if(c==='logny'){const l=top(),foer={...l.v};laesLog(l);if(l.v.m==='instant'){const d=dage(l.v.dato,iso());const{stj,note,bal:b}=l.v;lag.pop();nyInst({kop:1,d,tid:d>1?1:0});Object.assign(top().v,{stj:stj||0,note:note||'',...(b?{bal:b}:{})});return tegn()}if(l.ny){const u=l.v;if(!l.slut&&u.kid&&u.kid!==foer.kid&&u.m===foer.m&&!logs(u.kid).some(x=>x.m===u.m))u.m=sidstMet(u.kid,u.m);genfyld(l,foer)};l.sk=1;tegnBliv()}
  else if(c==='bsort'){// Den samme menu bliver stående. Får en ny menu fokus, åbner iPhone den igen
