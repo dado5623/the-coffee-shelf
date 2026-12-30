@@ -19,6 +19,7 @@
 ['Tynd','Kaffen smager af lidt og føles vandet. Prøv mere kaffe eller mindre vand.'],
 ['Tør i munden','En snerpende fornemmelse som i te, der har trukket for længe.'],
 ['Udtræk','Det, vandet tager med sig fra kaffen. For lidt giver en sur og tynd kop, og for meget giver en bitter og tør kop. Du styrer det med kværningen, tiden og vandets temperatur.'],
+['Smagsnoter','Det, kaffen minder om, når du smager på den. Der er ikke kommet jordbær eller nødder i. Start bredt med frugtig, sød eller chokolade og nødder. Resten kommer med øvelsen, og ingen smager helt det samme.'],
 ['Sort (varietet)','Kaffeplanter findes i mange sorter, ligesom æbler. Sorten står tit på posen og påvirker smagen lidt.']
 ].map(([n,t])=>({n,t})).sort((a,b)=>a.n.localeCompare(b.n,'da'));
 rod.Ordbog=ORD})(typeof self!=='undefined'?self:this);

@@ -67,7 +67,7 @@ function regel(k,op,m,X){const f=fam(m),{sur,toer,ujaevn,staerk,tynd,lys,moerk,s
  if(k==='b')return R('En længere bloom giver lyse bønner tid til at blive våde hele vejen igennem.','L','hedv');return null}
 const SD={H:.3,M:.45,L:.7},vaegt=(f,g,p)=>{const x=(TEK[g]||GREB[f][g])?.[p];return x?[x[0],SD[x[1]]*Math.abs(x[0])+.06]:[0,p==='E'?.1:.07]};
 // ---------- Smagsprofilen. Svarene giver et bud, og stjernerne retter det
-const FRUGT=['Bær','Frugt','Citrus','Blomster'],CHOKO=['Chokolade','Nødder','Karamel'],kl=(x,a,b)=>Math.max(a,Math.min(b,x));
+const FRUGT=['Bær','Frugt','Citrus','Blomster'],CHOKO=['Chokolade','Nødder','Karamel','Ristet'],kl=(x,a,b)=>Math.max(a,Math.min(b,x));
 // En bønne på de samme akser som kafferne i den blindsmagning, startpunktet er trænet på: lys mod mellem, bærtørret og mørk
 function akser(k){const F=k.fam||[],fr=F.filter(x=>FRUGT.includes(x)).length,ch=F.filter(x=>CHOKO.includes(x)).length,g={Lys:1,Mellem:-.4,'Mørk':-1}[k.grad],n=fr+ch?(fr-ch)/(fr+ch):null;
  return[1,g==null?n==null?0:.7*n:n==null?.8*g:.5*g+.5*n,{Natural:.6,Fermenteret:1,Honey:.3}[k.proces]||0,k.grad==='Mørk'?1:0]}
@@ -131,7 +131,7 @@ function byg({bryg,kopper=[],kaffe,svar={}}){
  // Stjernerne uden det, fejlene kostede, siger noget om bønnen og om ens smag
  const pris=x=>{const P=st[grp(x.m)],e=M.E.punkt(x),s=M.S.punkt(x),u=M.U.punkt(x),c=P.sur*halv(-e.m,e.s2)+P.over*halv(e.m,e.s2)+P.kraftig*halv(s.m,s.s2)+P.tynd*halv(-s.m,s.s2)+P.u*halv(u.m,u.s2);return LOFT*(1-Math.exp(-c/LOFT))};
  const pos=x=>x._p||(x._p=['E','S'].map(p=>greb(x).reduce((s,[l,n])=>s+(l==='a'||l==='d'?0:n*vg(x,l,p)[0]),0)));
- const Kv=V.kov,ind=(a,b)=>{let s=0;for(let i=0;i<4;i++)for(let j=0;j<4;j++)s+=a[i]*Kv[i][j]*b[j];return s},fs=(a,b)=>{const x=a.fam||[],y=b.fam||[],n=x.filter(f=>y.includes(f)).length;return n?n/Math.sqrt(x.length*y.length):0};
+ const Kv=V.kov,ind=(a,b)=>{let s=0;for(let i=0;i<4;i++)for(let j=0;j<4;j++)s+=a[i]*Kv[i][j]*b[j];return s},sf=k=>[...new Set((k.fam||[]).map(f=>f==='Sød'?'Karamel':f))],/* Sød ligner karamel, men siger ikke, om kaffen er frugtig eller mørk */fs=(a,b)=>{const x=sf(a),y=sf(b),n=x.filter(f=>y.includes(f)).length;return n?n/Math.sqrt(x.length*y.length):0};
  const kk=x=>x.k||K(x.kid),kR=(x,y)=>{const a=kk(x),b=kk(y),g=x.g===y.g?1:.7;let s=g*ind(A(x.k||x.kid),A(y.k||y.kid))+.25**2*fs(a,b)+(a.proces&&a.proces===b.proces?.15**2:0)+(a.land&&a.land===b.land?.15**2:0);if(x.kid&&x.kid===y.kid){s+=.3**2;if(x.m&&x.m===y.m){const p=pos(x),q=pos(y);s+=.2**2+.35**2*Math.exp(-((p[0]-q[0])**2+(p[1]-q[1])**2)/2.9)}}return s},mR=x=>{const a=A(x.k||x.kid),q=q0[x.g];return a.reduce((s,v,i)=>s+v*q[i],0)};
  const OB=[...B.filter(b=>b.stj&&(b.kid||b.k)).map(b=>{b.g=grp(b.m);const p=pris(b);return{x:b,y:b.stj+p,v:V.stoej**2+.05+.35*fejlgrad(b.bal)}}),...kopper.slice(0,60).map(c=>({x:c,y:c.stj+.2,v:V.stoej**2+.25}))],R=gp(OB,kR,mR);
  // Chancen er trukket lidt ned mod halvdelen, for når modellen blev prøvet på de 118 smagere fra UC Davis, ramte den lidt sjældnere, end den selv troede
