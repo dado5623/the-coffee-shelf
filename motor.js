@@ -18,6 +18,7 @@ const TIPKILDER={
  hjem:['En hjemmebryggers erfaring','https://lemmy.sdf.org/comment/3623041'],hjema:['En hjemmebryggers erfaring','https://www.badgerandblade.com/forum/threads/aeropress-issues-bitter-coffee.286892/'],
  raov:['Scott Rao om vand','https://www.scottrao.com/blog/2023/6/4/demystifying-water-for-coffee'],scaf:['SCA om friske bønner','https://sca.coffee/sca-news/2012/02/15/what-is-the-shelf-life-of-roasted-coffee-a-literature-review-on-coffee-staling'],
  raof:['Scott Rao om kaffestøv','https://www.scottrao.com/blog/2017/8/27/fines-fine-for-espresso-not-so-fine-for-filter'],cchr:['Coffee Chronicler om kaffestøv','https://coffeechronicler.com/stalling-choking-pour-over/'],pdg:['Perfect Daily Grind, stempelkande','https://perfectdailygrind.com/2018/11/should-you-grind-finer-for-better-french-press-coffee/'],
+ temp:['SCA om vandets temperatur','https://sca.coffee/sca-news/25/issue-15/how-hot-is-hot-enough-brew-temperature-sensory-profile-and-consumer-acceptance-of-brewed-coffee-5dj5b'],fs:['Five Senses om temperatur og espresso','https://www.fivesenses.com.au/blog/brew-temperature-and-its-effects-on-espresso/'],
  bh:['Barista Hustle','https://www.baristahustle.com/?p=188865'],t94:['Test med 94 kaffedrikkere','https://www.mdpi.com/2306-5710/5/2/27'],
  gactt:['Great American Coffee Taste Test','https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-05-14'],cotter:['Smagsdata fra UC Davis','https://doi.org/10.25338/B8993H']};
 // Hvor sikkert kilderne ved det: H er flere kilder, der peger samme vej, M er ét forsøg eller en anerkendt kaffeperson, og L er én persons metode eller få brugere
@@ -28,7 +29,7 @@ const FIL=['v60','neo','chemex','kalita','origami','orea','drip'],TRK=['aero','z
 // fin: ét trin finere, r: 7 % mere kaffe til vandet, t: 3 grader varmere, s: mere trækketid, u: 12 % mere ud i koppen, b: længere bloom,
 // a: to uger ældre bønner, d: løb 15 % langsommere end ventet. Tallene er skøn ud fra kilderne, og bogstavet siger, hvor meget egne bryg må flytte dem
 const GREB={
- fil:{fin:{E:[.75,'H'],S:[.25,'M'],U:[.3,'M']},r:{E:[-.2,'M'],S:[.75,'H']},t:{E:[.38,'M'],S:[.04,'M']},b:{E:[.2,'L'],U:[-.2,'L']},a:{E:[-.2,'M'],S:[-.08,'M']},d:{E:[.2,'L'],S:[.08,'L']}},
+ fil:{fin:{E:[.75,'H'],S:[.25,'M'],U:[.3,'M']},r:{E:[-.2,'M'],S:[.75,'H']},t:{E:[.34,'L'],S:[.04,'M']},b:{E:[.2,'L'],U:[-.2,'L']},a:{E:[-.2,'M'],S:[-.08,'M']},d:{E:[.2,'L'],S:[.08,'L']}},
  trk:{fin:{E:[.5,'M'],S:[.2,'M'],U:[.12,'L']},r:{E:[-.12,'M'],S:[.75,'H']},t:{E:[.35,'M'],S:[.04,'M']},s:{E:[.6,'M'],S:[.12,'M']},b:{E:[.1,'L']},a:{E:[-.1,'M']},d:{}},
  esp:{fin:{E:[.45,'M'],S:[.3,'M'],U:[.6,'H']},u:{E:[.7,'M'],S:[-.55,'H']},t:{E:[.3,'L']},b:{E:[.1,'L']},a:{E:[-.25,'M'],S:[-.12,'M']},d:{E:[.2,'L'],S:[.12,'L']}},
  moka:{fin:{E:[.55,'M'],S:[.2,'M']},r:{S:[.6,'M']},a:{E:[-.1,'M']},d:{}}};
@@ -52,15 +53,15 @@ const teknik=(m,X)=>{const{sur,over,toer,ujaevn,tynd,staerk,lys,k46,uklar}=X,A=[
 function regel(k,op,m,X){const f=fam(m),{sur,toer,ujaevn,staerk,tynd,lys,moerk,smag,flad,over,uklar,fyldig}=X,R=(h,s,...q)=>({h,s,k:q});
  // En flad kop mangler syre. I forsøgene fra UC Davis steg syren med styrken og faldt, når der blev trukket mere ud
  if(flad&&!over){if(k==='c'&&op)return R('Syren bliver tydeligere, når koppen er kraftigere, så mere kaffe til den samme mængde vand giver mere liv.','M','davis','cotter');if(k==='u'&&!op)return R('Mindre vand gennem kaffen giver en kraftigere kop med tydeligere syre.','M','e23','davis');
-  if(!op&&(k==='kv'||k==='s'))return R(`${k==='kv'?'Grovere kværning':'Kortere tid'} trækker mindre ud af kaffen, og så træder syren tydeligere frem.`,'M','davis');if(!op&&k==='t')return R('Køligere vand trækker mindre ud af kaffen, og så træder syren tydeligere frem.','L','davis')}
+  if(!op&&(k==='kv'||k==='s'))return R(`${k==='kv'?'Grovere kværning':'Kortere tid'} trækker mindre ud af kaffen, og så træder syren tydeligere frem.`,'M','davis');if(!op&&k==='t')return R('Køligere vand trækker mindre ud af kaffen, og så træder syren tydeligere frem.','L','kort')}
  if(uklar&&k==='kv'&&!op)return R('Grovere kværning giver mindre kaffestøv i koppen, og så bliver smagen renere.','M','raof',...(f==='trk'?['pdg']:[]));
  if(fyldig&&k==='c')return R(`${op?'Mere':'Mindre'} kaffe til den samme mængde vand gør koppen ${op?'fyldigere og kraftigere':'lettere i munden'}.`,'M','davis','cotter');
  if(k==='kv'){if(op&&toer)return R('Nogle hjemmebryggere fik først styr på tørheden, da de gik finere.','L','hjem');
   if(op)return R(f==='esp'?'Finere kværning bremser vandet, så espressoen bliver kraftigere og mindre surt.':'Finere kværning trækker mere ud af kaffen, så den smager mindre surt og tyndt.',f==='fil'?'H':'M',f==='esp'?'dav':'davis',...(f==='esp'?[]:['hedv']));
   if(ujaevn)return R('Surt og bittert på én gang tyder på, at vandet løb ujævnt gennem kaffen. Grovere kværning giver et mere jævnt løb.',f==='esp'?'H':'L',f==='esp'?'hendon':'raot','hud');
   if(toer)return R('Tørhed kommer ofte af, at vandet løber i kanaler gennem kaffen. Grovere kværning giver et mere jævnt løb.',f==='esp'?'H':'M','raot',...(f==='esp'?['hendon']:[]));
-  return R('Grovere kværning trækker mindre ud af kaffen, så den smager mindre bittert.',f==='fil'?'H':'M',...(f==='esp'?['dav']:f==='moka'?['hoffm']:['davis','hedv']))}
- if(k==='t')return op?lys?R('Lyse bønner er sværere at trække smag ud af, så de har godt af varmere vand, helt op til kogepunktet.','M','hoffv'):R('Varmere vand trækker mere ud af kaffen, så den smager mindre surt.','M',f==='trk'?'hoffa':'davis'):moerk?R('Mørke bønner giver hurtigt for meget fra sig, så de har godt af vand ned mod 90 °C.','M','hoffk'):R('Køligere vand trækker mindre ud af kaffen, så den smager mindre bittert.','M','hedv');
+  return R('Grovere kværning trækker mindre ud af kaffen, så den smager mindre bittert.',f==='fil'?'H':'M',...(f==='esp'?['dav']:f==='moka'?['hoffm']:['kort','hedv']))}
+ if(k==='t')return op?lys?R('Lyse bønner er sværere at trække smag ud af, så de har godt af varmere vand, helt op til kogepunktet.','M','hoffv'):R('Varmere vand trækker hurtigere smag ud af kaffen, så den smager mindre surt. Forskellen er ofte lille.',f==='trk'?'M':'L',f==='trk'?'hoffa':f==='esp'?'fs':'temp'):moerk?R('Mørke bønner giver hurtigt for meget fra sig, så de har godt af vand ned mod 90 °C.','M','hoffk'):R('Køligere vand trækker langsommere smag ud af kaffen, så den smager mindre bittert. Forskellen er ofte lille.','L',f==='esp'?'fs':'hedv');
  if(k==='c')return op?R('Mere kaffe til den samme mængde vand gør koppen kraftigere.',smag?'M':'H',smag?'kort':'davis',...(smag?[]:['davis2'])):staerk&&sur?R('Mindre kaffe til den samme mængde vand gør koppen både lettere og mindre sur. Finere kværning ville gøre den kraftigere.','M','davis'):staerk?R('Mindre kaffe til den samme mængde vand gør koppen lettere.','H','davis','davis2'):R('En lettere kop smager mindre skarpt.','M',smag?'kort':'davis');
  if(k==='s')return op?R('Under to minutter giver mere tid stadig mere smag.','M','hoffa'):R('Kortere tid trækker mindre ud af kaffen, så den smager mindre bittert.','L','hjema');
  if(k==='u')return op?R(staerk&&!sur?'Mere vand gennem kaffen gør koppen lettere.':'Mere vand gennem kaffen trækker mere ud og tager den skarpe syre.','M',...(lys?['hedf','e23']:['e23','hedf'])):tynd?R('Mindre vand gennem kaffen gør koppen kraftigere.','M','e23'):R('Den sidste del af espressoen er den mest bitre, så stop lidt før.','M','dav');
@@ -124,7 +125,7 @@ function byg({bryg,kopper=[],kaffe,svar={}}){
  const W={f:oenske(bryg,svarFor(svar,'f'),'f'),e:oenske(bryg,svarFor(svar,'e'),'e')};
  const greb=x=>x._g||(x._g=[...LEV.filter(l=>x.x[l]).map(l=>[l,x.x[l]]),...Object.entries(x.x.tek||{}).map(([l,n])=>[l,n])]);
  // Lyse bønner er sværere at trække ud, og mørke lettere. Vand og gram ud betyder mest der
- const vg=(x,l,p)=>{const w=vaegt(fam(x.m),l,p),g=K(x.kid).grad;return p==='E'&&(l==='t'&&(g==='Lys'||g==='Mørk')||l==='u'&&g==='Lys')?[w[0]+(l==='t'?.22:.1),w[1]]:w};
+ const vg=(x,l,p)=>{const w=vaegt(fam(x.m),l,p),g=K(x.kid).grad;return p==='E'&&(l==='t'&&(g==='Lys'||g==='Mørk')||l==='u'&&g==='Lys')?[w[0]+(l==='t'?g==='Lys'?.18:.1:.1),w[1]]:w};
  const mid=p=>x=>id[grp(x.m)][p]+(p==='U'?.15:p==='E'?{Lys:-.35,'Mørk':.45}[K(x.kid).grad]||0:0)+greb(x).reduce((s,[l,n])=>s+n*vg(x,l,p)[0],0);
  const ker=p=>{const q=SPR[p],a=q.alle**2,f=q.fam**2,k=q.kaffe**2,o=q.sted**2;return(x,y)=>{const fs=fam(x.m)===fam(y.m),ks=x.kid===y.kid&&!!x.kid,ss=ks&&x.m===y.m;let s=a+(fs?f:0)+(ks?k:0)+(ss&&x.kv===y.kv?o:0);if(fs){const G=greb(y);for(const[l,n]of greb(x)){const z=G.find(e=>e[0]===l);if(z)s+=n*z[1]*vaegt(fam(x.m),l,p)[1]**2*(ss?1:.5)}}return s}};
  const B=bryg.slice(0,140),M={};for(const p of['E','S','U'])M[p]=gp(B.flatMap(b=>{const o=(b.o||(b.o=set(b.bal||{},b.stj,id[grp(b.m)],W[grp(b.m)])))[p];return o?[{x:b,y:o[0],v:o[1]}]:[]}),ker(p),mid(p));
