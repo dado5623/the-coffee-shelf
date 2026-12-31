@@ -1,5 +1,5 @@
 // Søgning og filtre på opskrifter. Alt bliver regnet ud fra opskriftens tal og trin, så ens egne opskrifter virker uden ekstra felter.
-// Valgfrie felter på en opskrift: ri = 'Lys' eller 'Mørk' (lavet til den ristning), bl = 1 (har bloom, selv om trinet hedder noget andet), da = dansk navn, man også kan søge på
+// Valgfrie felter på en opskrift: ri = 'Lys' eller 'Mørk' (lavet til den ristning), bl = 1 (har bloom, selv om trinet hedder noget andet), en = kildens eget navn, man også kan søge på
 self.OpsFilter=(()=>{
 const SKUD=['esp','flair','zesp'],UDEN=['drip','moka','cold'],TRAGT=['v60','neo','chemex','kalita','origami','orea','switch','clever','french','drip'],erBloom=s=>/bloom/i.test(s[1]);
 // Det, man kan filtrere på. null betyder, at kilden ikke siger noget om det
@@ -34,7 +34,7 @@ const R=[[/(^|\s)(?:uden|ingen|no|without)\s+blooms?(?=\s|$)/,()=>(r,x)=>!x.bloo
  [new RegExp('(^|\\s)'+N+'\\s*(?:g|gram)(?=\\s|$)'),m=>(r)=>[r.c,r.w].some(v=>Math.abs(v-tn(m[2]))<=.5)]],FYLD=['med','og','ved','vand','på','i','til','opskrift','opskrifter','metode','metoder'];
 function soeg(q){let s=' '+String(q||'').toLowerCase().replace(/\s+/g,' ').trim()+' ';const T=[];for(const[re,f]of R)for(let m;m=s.match(re);){T.push(f(m));s=s.replace(re,' ')}
  for(const o of s.split(/[\s,]+/).filter(o=>o&&!FYLD.includes(o)))T.push((r,x,D,t)=>t.includes(o)||/^\d+([.,]\d+)?$/.test(o)&&[x.t,r.c,r.w].includes(tn(o)));return T}
-const tekst=(r,x,D)=>[r.n,r.da,r.by,r.g,D.met(r.m),D.kaffe(r),x.pos,x.ri&&(x.ri==='Lys'?'lyse bønner lys ristning':'mørke bønner mørk ristning'),...(r.tag||[]).map(t=>({vm:'vm mester wac',let:'nem nemme',is:'iskaffe kold',stor:'stor store'})[t])].filter(Boolean).join(' ').toLowerCase();
+const tekst=(r,x,D)=>[r.n,r.en,r.by,r.g,D.met(r.m),D.kaffe(r),x.pos,x.ri&&(x.ri==='Lys'?'lyse bønner lys ristning':'mørke bønner mørk ristning'),...(r.tag||[]).map(t=>({vm:'vm mester wac',let:'nem nemme',is:'iskaffe kold',stor:'stor store'})[t])].filter(Boolean).join(' ').toLowerCase();
 const nyt=()=>({q:'',v:{},aab:''}),antal=f=>Object.values(f.v).filter(V=>V.length).length,aktiv=f=>!!f.q.trim()||antal(f)>0,filtre=f=>!!f.q.trim()||Object.entries(f.v).some(([k,V])=>k!=='mine'&&V.length);
 // Hver opskrift skal passe i alle de grupper, man har valgt noget i, og i mindst én af mulighederne i hver gruppe
 function koer(L,f,D){const T=soeg(f.q),P=L.map(r=>({r,x:traek(r)})),A=P.filter(p=>{const t=tekst(p.r,p.x,D);return T.every(h=>h(p.r,p.x,D,t))}),valgt=G.filter(g=>f.v[g.k]?.length),

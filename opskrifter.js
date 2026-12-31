@@ -2,7 +2,7 @@
 // c = gram kaffe, w = gram vand (espresso/Flair: gram i koppen), t = grader, tot = sekunder i alt
 // s = trin: [start i sekunder, titel, vand i alt på vægten eller null, note]. {70} i en note skaleres med dosen.
 // ef = vand, der hældes i til sidst: [gram, grader]. Uden grader er det varmt, 20 er stuetemperatur, og 8 er koldt
-// n = kildens eget navn. Har kilden ikke et, er navnet dansk. da = det danske navn, man også kan søge på. ri = 'Lys' eller 'Mørk', når opskriften er lavet til den ristning.
+// n = kildens eget navn. Har kilden ikke et, er navnet dansk. da = det danske navn, som appen viser. Nederst i filen bliver kildens navn til en. ri = 'Lys' eller 'Mørk', når opskriften er lavet til den ristning.
 // est: true = kilden giver ikke alle klokkeslæt, så trinene er vejledende. tag: vm, let, is, stor
 const METODER=[
  {id:'v60',n:'V60'},
@@ -169,3 +169,5 @@ const BERRYBEAN=[
 {no:8,name:'KIFARU, Nordic Espresso',origin:'Tanzania',p:'02-2000-kifaru-no-8-nordic-espresso-tanzania'},
 {no:4,name:'KIFARU, Espresso',origin:'Tanzania',p:'02-1100-kifaru-no-4-espresso'},
 {no:3,name:'KIFARU, Standard Filter',origin:'Tanzania',p:'02-1000-kifaru-no-3-standard-filter'}];
+// Appen viser det danske navn. Kildens eget navn (en) står på opskriftens side, og man kan stadig søge på det
+for(const r of OPSKRIFTER)if(r.da){r.en=r.n;r.n=r.da}

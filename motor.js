@@ -39,7 +39,7 @@ const TEK={
  hoej:{S:[.35,'M'],E:[.15,'M'],b:'Hæld højere oppefra i en samlet stråle',k:['penn'],h:'Strålen rører bedre op i kaffen, så koppen bliver kraftigere.'},
  fordel:{U:[-.7,'H'],b:'Fordel kaffen helt jævnt, før du stamper',k:['hendon','hud'],h:'Så finder vandet ikke en genvej, der giver både surt og bittert.'},
  kammer:{E:[.55,'M'],b:'Varm kammeret en ekstra gang, og brug vand, der lige har kogt',k:['hedf'],h:'Et koldt kammer køler vandet, og så bliver lyse bønner sure.'},
- varme:{E:[-.85,'M'],U:[-.2,'M'],b:'Skru ned for varmen, og stop, når den sprutter',k:['hoffm'],h:'Det sidste, der kommer op, er varmest og mest bittert.'},
+ varme:{E:[-.85,'M'],U:[-.2,'M'],b:'Skru ned for varmen, og stop ved det første sprut',k:['hoffm'],h:'Det sidste, der kommer op, er varmest og mest bittert.'},
  spaed:{S:[-1,'H'],b:'Spæd op med varmt vand',k:['davis'],h:'Vandet gør koppen lettere uden at ændre brygget.'},
  stoev:{U:[-.5,'L'],b:'Hæld roligere, så du rører mindre op i kaffen',k:['raof','cchr'],h:'Så kommer der mindre kaffestøv med ud, og smagene bliver lettere at skille ad.'},
  bund:{U:[-.45,'L'],b:'Lad kaffen stå og falde til ro, og skænk langsomt',k:['pdg'],h:'Så bliver kaffestøvet på bunden, og koppen bliver klarere.'},

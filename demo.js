@@ -19,8 +19,8 @@ function data(d,forDage,nu=Date.now()){
   k('sidamo','Etiopien Sidamo',R1,'Etiopien','Natural','Blåbær, blomster','Lys','Heirloom')];
  // En pose: g er tilbage, g0 er den nye pose, r er dage siden ristning og fr dage på frost
  const p=(id,kid,g,g0,i,r,pris,kode,fr)=>({id,kid,g,g0,i,sted:fr?'Fryseren':'Skuffen',rist:forDage(r),pak:forDage(r-3),kob:forDage(r-3),kode,pris,log:fr?[[forDage(fr),1]]:[]});
- d.portioner=[p('p1','guji',165,250,'Originalpose',19,129,''),p('p2','nyeri',220,250,'Originalpose',15,139,''),p('p3','huila',310,500,'Airscape',24,215,''),p('p4','antigua',34,250,'ZWILLING-pose',47,109,'A7KM'),
-  p('p5','rwanda',250,250,'ZWILLING-pose',21,145,'D4RN',12),p('p6','cerrado',500,500,'ZWILLING-pose',30,189,'F9TC',20),p('p7','guji',250,250,'ZWILLING-pose',19,129,'H3VE',14)];
+ d.portioner=[p('p1','guji',165,250,'Originalpose',19,129,''),p('p2','nyeri',220,250,'Originalpose',15,139,''),p('p3','huila',310,500,'Lufttæt dåse',24,215,''),p('p4','antigua',34,250,'Vakuumpose',47,109,'A7KM'),
+  p('p5','rwanda',250,250,'Vakuumpose',21,145,'D4RN',12),p('p6','cerrado',500,500,'Vakuumpose',30,189,'F9TC',20),p('p7','guji',250,250,'Vakuumpose',19,129,'H3VE',14)];
  const rist={guji:19,nyeri:15,huila:24,antigua:47};
  // Et bryg: n er dage siden. x er resten: smag, noter, temperatur, opskrift og andet
  let nr=0;const b=(kid,n,m,set,sek,c,w,stj,smag,x={})=>d.log.push({id:'b'+ ++nr,kid,m,kv:'k',set,sek,c,w,stj,smag,ude:rist[kid]==null?null:Math.max(0,rist[kid]-n),dato:forDage(n),ts:nu-n*DAG-nr*6e4,...x});
