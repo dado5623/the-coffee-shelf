@@ -31,7 +31,7 @@ function lag(m){const kant=m?'#1c201e':'#fff';K.addSource('s',{type:'geojson',da
  K.addLayer({id:'jeg',type:'circle',source:'jeg',paint:{'circle-radius':7,'circle-color':'#2f7fd0','circle-stroke-width':3,'circle-stroke-color':'#fff'}})}
 let jeg=null;
 const saetJeg=p=>{jeg=p;K?.getSource?.('jeg')?.setData({type:'FeatureCollection',features:p?[{type:'Feature',geometry:{type:'Point',coordinates:[p.lon,p.lat]},properties:{}}]:[]})};
-// Sætter kortet ind i pladsen på siden. c er midten, o.fast er det lille kort, man kun kan trykke på
+// Sætter kortet ind i pladsen på siden. c er midten
 async function vist(plads,c,steder,o){cb=o;vis=steder;const T=document.documentElement.dataset.theme,m=T?T==='dark':matchMedia('(prefers-color-scheme:dark)').matches;
  if(K&&mork!==m){K.remove();K=null}
  if(!K){const L=await hentLib();if(!plads.isConnected)return;if(K)return vist(plads,c,steder,o);el=document.createElement('div');el.className='kortet';plads.append(el);mork=m;klar=false;
@@ -40,9 +40,8 @@ async function vist(plads,c,steder,o){cb=o;vis=steder;const T=document.documentE
   K.on('style.load',()=>{lag(m);klar=true;saetJeg(jeg);data(vis);cb.flyttet?.(graenser(),0)});
   K.on('error',e=>{if(!klar)cb.fejl?.(e.error)});
   K.on('moveend',e=>{if(klar)cb.flyttet?.(graenser(),!!e.originalEvent)});
-  K.on('click',async e=>{if(cb.fast)return;const r=16,B=[[e.point.x-r,e.point.y-r],[e.point.x+r,e.point.y+r]];const k=klar?K.queryRenderedFeatures(B,{layers:['klynge','sted']}):[];const s=k.find(f=>f.layer.id==='sted');if(s)return cb.valgt?.(vis[s.properties.i]);if(k[0]){const z=await K.getSource('s').getClusterExpansionZoom(k[0].properties.cluster_id);K.easeTo({center:k[0].geometry.coordinates,zoom:Math.min(17,z+.4)});return}cb.valgt?.(null)})}
+  K.on('click',async e=>{const r=16,B=[[e.point.x-r,e.point.y-r],[e.point.x+r,e.point.y+r]];const k=klar?K.queryRenderedFeatures(B,{layers:['klynge','sted']}):[];const s=k.find(f=>f.layer.id==='sted');if(s)return cb.valgt?.(vis[s.properties.i]);if(k[0]){const z=await K.getSource('s').getClusterExpansionZoom(k[0].properties.cluster_id);K.easeTo({center:k[0].geometry.coordinates,zoom:Math.min(17,z+.4)});return}cb.valgt?.(null)})}
  else{if(el.parentNode!==plads)plads.append(el);K.resize();if(klar)data(vis)}
- for(const h of['dragPan','scrollZoom','touchZoomRotate','doubleClickZoom','keyboard'])K[h][o.fast?'disable':'enable']();K.touchZoomRotate.disableRotation();
  if(o.hen){K.jumpTo({center:[c.lon,c.lat],zoom:o.zoom||13})}else if(klar)cb.flyttet?.(graenser(),0)}
 function data(L){vis=L;K?.getSource?.('s')?.setData(geo())}
 const graenser=()=>{const b=K.getBounds();return{v:b.getWest(),o:b.getEast(),s:b.getSouth(),n:b.getNorth(),c:{lat:K.getCenter().lat,lon:K.getCenter().lng},z:K.getZoom()}};

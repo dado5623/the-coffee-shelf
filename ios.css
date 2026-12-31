@@ -81,7 +81,6 @@ details.fold{border:0;background:var(--kort);border-radius:var(--hj);padding:0 1
 [data-stil=pose] .tipb:not(#x){border-left:0!important}
 [data-stil=pose] .nv button:not(#x){border-radius:18px}[data-stil=pose] .rk{border-radius:20px}
 :is(.bvalg,.mvalgk){margin-inline:-16px}.bvalg.chips,.chips{padding-inline:16px}
-.kortlille{width:calc(100% - 32px);margin-inline:16px;border-radius:var(--hj)}[data-stil=pose] .kortlille>span:not(#x){border-radius:20px}.kortlille .kred{left:14px;bottom:6px;border-radius:8px}
 svg[width="64"][height="64"],.mi[width="72"]{border-radius:14px}
 .trin{background:var(--kort);border-radius:var(--hj)}.trin li{padding:13px 16px}.trin li:first-child{border-top:0}.trin:empty{display:none}.trin.p{width:calc(100% - 32px);margin-inline:16px;padding-inline:0}
 .ordb{background:var(--kort);border-radius:var(--hj);padding:4px 18px}.ordb div:first-child{border-top:0}

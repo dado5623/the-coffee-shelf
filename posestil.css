@@ -102,7 +102,7 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;heigh
 .vkt{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.vkt .bru:last-child:nth-child(odd){grid-column:1/-1}.sjov{margin:0 0 10px;padding:0 16px}.sjov>div{padding:14px 0;border-top:1px solid var(--line)}.sjov>div:first-child{border-top:0;padding-top:0}.sjreg{padding:0 16px 6px}.afs .sjreg:not([open])>summary::after{transform:rotate(45deg)}.sjreg summary{display:flex;align-items:center;list-style:none;cursor:pointer}.sjreg summary::-webkit-details-marker{display:none}.sjov dt{font-size:30px}.sjov dd{margin:4px 0 0}.vkt .bru{align-items:flex-start;padding:14px}.afs .afsk{margin-top:16px;padding-top:18px;border-top:1px solid var(--line)}
 /* Alle knapper har samme runding som bryggemetodernes ikoner. Fanerne øverst på en side står på en streg og er kun runde foroven */
 :root{--rund:3px}svg.mi{border-radius:var(--rund)}
-[data-stil=pose] :is(.btn,.bru,.valg button,.aarb,.chip,.scan,.nv button,.balg button,.lkb button,.afs summary,.step,.trinv button,.dine button,.kd,.kortlille>span,.sjreg summary,.lag[data-k=kaffe] .bar button){border-radius:var(--rund)}
+[data-stil=pose] :is(.btn,.bru,.valg button,.aarb,.chip,.scan,.nv button,.balg button,.lkb button,.afs summary,.step,.trinv button,.dine button,.kd,.sjreg summary,.lag[data-k=kaffe] .bar button){border-radius:var(--rund)}
 [data-stil=pose] :is(.kasse,.eks,#toast,.notp,.kvalgt){border-radius:0}
 [data-stil=pose] .seg button{border-radius:var(--rund) var(--rund) 0 0}[data-stil=pose] .kvs:has(+#hjul:not([hidden])){border-radius:var(--rund) var(--rund) 0 0}
 /* Tippet på log-siden */
