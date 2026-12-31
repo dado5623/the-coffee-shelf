@@ -97,7 +97,7 @@ svg[width="64"][height="64"],.mi[width="72"]{border-radius:14px}
 .mf{--v:#000;--h:#000}.mf.mereh{--h:#0000}.mf.merev{--v:#0000}.mf.mereh,.mf.merev{-webkit-mask-image:linear-gradient(90deg,var(--v),#000 44px calc(100% - 44px),var(--h));mask-image:linear-gradient(90deg,var(--v),#000 44px calc(100% - 44px),var(--h))}
 /* Hylderne når altid ud til kanten, også med få poser */
 .rul{grid-template-columns:minmax(100%,max-content)}.reol{width:max(calc(var(--n)*140px - 12px + 2*(var(--side) + var(--luft))),calc(100% - 32px))}
-.dfil{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.dfil select{min-width:0;width:100%;text-overflow:ellipsis}.dfil select:only-child{grid-column:1/-1}
+.dfil{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.dfil select{min-width:0;width:100%;text-overflow:ellipsis}.dfil .vaelger{min-width:0}.dfil select:only-child{grid-column:1/-1}
 .gemk{margin-right:0}:is(.tre,.to):has(.fhint){align-items:start}.klar+.fold,.klarv+.fold,.nr+.fold{margin-top:14px}
 @media(max-width:350px){.topk{gap:6px}.bk .hjul{width:112px}.dfil select{font-size:15px;padding-inline:10px 26px}}
 
@@ -126,3 +126,4 @@ body:not(.paatur):has(.lag .ufod) #toast{bottom:calc(env(safe-area-inset-bottom)
 [data-stil=pose] .tpraad{margin-top:12px;border-radius:22px;padding:12px 14px 12px 16px;gap:12px}.tpraad .btn{flex:none}
 /* Et meget langt ord bryder i stedet for at løbe ud over kanten */
 body{overflow-wrap:break-word}.row>:is(.g,div,span):has(>:is(h1,h3,b)),.hv summary>.g,.ops .g,.db .g{min-width:0}.ne :is(h1,p),.row>:is(.g,div,span)>:is(h1,h3,b){overflow-wrap:anywhere}
+.nkv .row{gap:8px;padding:9px 0;border-bottom:1px solid var(--line)}.nkv .row:last-child{border:0}.nkv .g{display:grid;min-width:0;overflow-wrap:anywhere}.nkvb{position:sticky;bottom:0;padding:8px 0 calc(12px + env(safe-area-inset-bottom))}
