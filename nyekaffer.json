@@ -1,50 +1,50 @@
 {
- "opdateret": "2026-12-31",
+ "opdateret": "2027-01-01",
  "butikker": {
   "cc": {
    "n": "Coffee Collective",
    "u": "https://coffeecollective.dk",
-   "opdateret": "2026-12-31"
+   "opdateret": "2027-01-01"
   },
   "lacabra": {
    "n": "La Cabra",
    "u": "https://lacabra.com",
-   "opdateret": "2026-12-31"
+   "opdateret": "2027-01-01"
   },
   "prolog": {
    "n": "Prolog",
    "u": "https://www.prologcoffee.com",
-   "opdateret": "2026-12-31"
+   "opdateret": "2027-01-01"
   },
   "april": {
    "n": "April",
    "u": "https://www.aprilcoffeeroasters.com",
-   "opdateret": "2026-12-31"
+   "opdateret": "2027-01-01"
   },
   "stiller": {
    "n": "Stiller’s Coffee",
    "u": "https://stillerscoffee.dk",
-   "opdateret": "2026-12-31"
+   "opdateret": "2027-01-01"
   },
   "lajmi": {
    "n": "Lajmi",
    "u": "https://lajmi.dk",
-   "opdateret": "2026-12-31"
+   "opdateret": "2027-01-01"
   },
   "nrc": {
    "n": "Nordic Roasting Co.",
    "u": "https://www.nordicroasting.com",
-   "opdateret": "2026-12-31"
+   "opdateret": "2027-01-01"
   },
   "am": {
    "n": "Andersen & Maillard",
    "u": "https://www.andersenmaillard.dk",
-   "opdateret": "2026-12-31"
+   "opdateret": "2027-01-01"
   },
   "sensei": {
    "n": "Sensei",
    "u": "https://sensei.coffee",
-   "opdateret": "2026-12-31"
+   "opdateret": "2027-01-01"
   },
   "artisan": {
    "n": "The Artisan",
@@ -54,7 +54,7 @@
   "clever": {
    "n": "Clever Coffee",
    "u": "https://clevercoffee.dk",
-   "opdateret": "2026-12-31"
+   "opdateret": "2027-01-01"
   }
  },
  "kaffer": [
@@ -86,7 +86,7 @@
    "url": "https://coffeecollective.dk/products/palma-pampa-gesha-100g",
    "kom": "2026-12-10",
    "foerst": "2026-12-31",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "cc",
@@ -104,19 +104,19 @@
    "str": [
     {
      "g": 250,
-     "kr": 158,
+     "kr": 156,
      "lager": true
     },
     {
      "g": 1000,
-     "kr": 472,
+     "kr": 462,
      "lager": true
     }
    ],
    "url": "https://coffeecollective.dk/products/bella-elizabeth-espresso-250g",
    "kom": "2026-11-27",
    "foerst": "2026-12-31",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "cc",
@@ -146,7 +146,7 @@
    "url": "https://coffeecollective.dk/products/barro-250g",
    "kom": "2026-12-15",
    "foerst": "2026-12-31",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "cc",
@@ -176,7 +176,7 @@
    "url": "https://coffeecollective.dk/products/barro-espresso-250g",
    "kom": "2026-12-15",
    "foerst": "2026-12-31",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "cc",
@@ -219,19 +219,19 @@
    "str": [
     {
      "g": 250,
-     "kr": 165,
+     "kr": 163,
      "lager": true
     },
     {
      "g": 1000,
-     "kr": 529,
+     "kr": 519,
      "lager": true
     }
    ],
    "url": "https://coffeecollective.dk/products/kii-250g",
    "kom": "2026-11-26",
    "foerst": "2026-12-31",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "cc",
@@ -249,14 +249,14 @@
    "str": [
     {
      "g": 200,
-     "kr": 164,
+     "kr": 162,
      "lager": true
     }
    ],
    "url": "https://coffeecollective.dk/products/kalibus-gesha-200g",
    "kom": "2026-11-24",
    "foerst": "2026-12-31",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "cc",
@@ -299,19 +299,19 @@
    "str": [
     {
      "g": 250,
-     "kr": 165,
+     "kr": 163,
      "lager": true
     },
     {
      "g": 1000,
-     "kr": 519,
+     "kr": 509,
      "lager": true
     }
    ],
    "url": "https://coffeecollective.dk/products/bekele-honey-espresso-250g",
    "kom": "2026-11-12",
    "foerst": "2026-12-31",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "cc",
@@ -329,19 +329,19 @@
    "str": [
     {
      "g": 250,
-     "kr": 165,
+     "kr": 163,
      "lager": true
     },
     {
      "g": 1000,
-     "kr": 519,
+     "kr": 509,
      "lager": true
     }
    ],
    "url": "https://coffeecollective.dk/products/bekele-honey-250g",
    "kom": "2025-12-09",
    "foerst": "2026-12-31",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "cc",
@@ -359,19 +359,19 @@
    "str": [
     {
      "g": 250,
-     "kr": 158,
+     "kr": 156,
      "lager": true
     },
     {
      "g": 1000,
-     "kr": 495,
+     "kr": 485,
      "lager": true
     }
    ],
    "url": "https://coffeecollective.dk/products/mulugeta-espresso-250g",
    "kom": "2026-02-16",
    "foerst": "2026-12-31",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "cc",
@@ -389,19 +389,19 @@
    "str": [
     {
      "g": 250,
-     "kr": 158,
+     "kr": 156,
      "lager": true
     },
     {
      "g": 1000,
-     "kr": 495,
+     "kr": 485,
      "lager": true
     }
    ],
    "url": "https://coffeecollective.dk/products/mulugeta-250g",
    "kom": "2025-10-29",
    "foerst": "2026-12-31",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "cc",
@@ -426,7 +426,7 @@
    "url": "https://coffeecollective.dk/products/albuls-espresso-1kg",
    "kom": "2026-08-18",
    "foerst": "2026-12-31",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "cc",
@@ -444,19 +444,19 @@
    "str": [
     {
      "g": 250,
-     "kr": 165,
+     "kr": 163,
      "lager": true
     },
     {
      "g": 1000,
-     "kr": 529,
+     "kr": 519,
      "lager": true
     }
    ],
    "url": "https://coffeecollective.dk/products/gichathaini-250g",
    "kom": "2025-04-03",
    "foerst": "2026-12-31",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "cc",
@@ -474,19 +474,19 @@
    "str": [
     {
      "g": 250,
-     "kr": 146,
+     "kr": 144,
      "lager": true
     },
     {
      "g": 1000,
-     "kr": 424,
+     "kr": 414,
      "lager": true
     }
    ],
    "url": "https://coffeecollective.dk/products/kieni-espresso-250g",
    "kom": "2025-04-03",
    "foerst": "2026-12-31",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "cc",
@@ -504,19 +504,19 @@
    "str": [
     {
      "g": 250,
-     "kr": 161,
+     "kr": 159,
      "lager": true
     },
     {
      "g": 1000,
-     "kr": 498,
+     "kr": 488,
      "lager": true
     }
    ],
    "url": "https://coffeecollective.dk/products/kieni-250-g",
    "kom": "2025-04-03",
    "foerst": "2026-12-31",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "cc",
@@ -534,19 +534,19 @@
    "str": [
     {
      "g": 250,
-     "kr": 149,
+     "kr": 147,
      "lager": true
     },
     {
      "g": 1000,
-     "kr": 457,
+     "kr": 447,
      "lager": true
     }
    ],
    "url": "https://coffeecollective.dk/products/familia-lizaraso-250g",
    "kom": "2026-06-03",
    "foerst": "2026-12-31",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "cc",
@@ -564,19 +564,19 @@
    "str": [
     {
      "g": 250,
-     "kr": 149,
+     "kr": 147,
      "lager": true
     },
     {
      "g": 1000,
-     "kr": 457,
+     "kr": 447,
      "lager": true
     }
    ],
    "url": "https://coffeecollective.dk/products/familia-lizaraso-espresso-250g",
    "kom": "2026-05-27",
    "foerst": "2026-12-31",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "lacabra",
@@ -601,7 +601,7 @@
    "url": "https://lacabra.com/products/hacienda-la-papaya-natural-geisha",
    "kom": "2026-12-08",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "lacabra",
@@ -631,7 +631,7 @@
    "url": "https://lacabra.com/products/hermanos-aguilera",
    "kom": "2026-11-25",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "lacabra",
@@ -661,7 +661,7 @@
    "url": "https://lacabra.com/products/la-divina-natural",
    "kom": "2026-11-25",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "lacabra",
@@ -691,7 +691,7 @@
    "url": "https://lacabra.com/products/nazareth",
    "kom": "2026-11-25",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "lacabra",
@@ -721,7 +721,7 @@
    "url": "https://lacabra.com/products/haji-bule",
    "kom": "2026-10-21",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "lacabra",
@@ -751,7 +751,7 @@
    "url": "https://lacabra.com/products/kii",
    "kom": "2026-07-07",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "lacabra",
@@ -781,7 +781,7 @@
    "url": "https://lacabra.com/products/megadu",
    "kom": "2026-09-29",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "lacabra",
@@ -816,7 +816,7 @@
    "url": "https://lacabra.com/products/profiles-subscription",
    "kom": "2025-12-11",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "lacabra",
@@ -851,7 +851,7 @@
    "url": "https://lacabra.com/products/profiles-subscription",
    "kom": "2025-12-11",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "prolog",
@@ -881,7 +881,7 @@
    "url": "https://www.prologcoffee.com/products/kigari-aa",
    "kom": "2026-09-02",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "prolog",
@@ -911,7 +911,7 @@
    "url": "https://www.prologcoffee.com/products/diima-danche",
    "kom": "2026-08-12",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "prolog",
@@ -941,7 +941,7 @@
    "url": "https://www.prologcoffee.com/products/chelchele-washed",
    "kom": "2020-08-21",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "prolog",
@@ -971,7 +971,7 @@
    "url": "https://www.prologcoffee.com/products/la-mina-caturra-semi-washed",
    "kom": "2026-11-25",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "prolog",
@@ -1001,7 +1001,7 @@
    "url": "https://www.prologcoffee.com/products/aponte-caturra-washed",
    "kom": "2024-05-14",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "prolog",
@@ -1031,7 +1031,7 @@
    "url": "https://www.prologcoffee.com/products/juanachute",
    "kom": "2026-07-29",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "prolog",
@@ -1061,7 +1061,7 @@
    "url": "https://www.prologcoffee.com/products/la-pomarrosa-bourbon",
    "kom": "2026-07-29",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "prolog",
@@ -1091,7 +1091,7 @@
    "url": "https://www.prologcoffee.com/products/la-higuera",
    "kom": "2024-02-19",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "prolog",
@@ -1116,7 +1116,7 @@
    "url": "https://www.prologcoffee.com/products/el-obraje-typica-washed",
    "kom": "2026-12-08",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "april",
@@ -1151,7 +1151,7 @@
    "url": "https://www.aprilcoffeeroasters.com/product/el-socorro-guatemala-washed-orange-geisha",
    "kom": "",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "april",
@@ -1186,7 +1186,7 @@
    "url": "https://www.aprilcoffeeroasters.com/product/elinjerto-guatemala-washedgeisha",
    "kom": "",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "april",
@@ -1221,7 +1221,7 @@
    "url": "https://www.aprilcoffeeroasters.com/product/kamavindi-kenya-washed-sl34-ab",
    "kom": "",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "april",
@@ -1256,7 +1256,7 @@
    "url": "https://www.aprilcoffeeroasters.com/product/el-morito-guatemala-washed-pacamara",
    "kom": "",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "april",
@@ -1291,7 +1291,7 @@
    "url": "https://www.aprilcoffeeroasters.com/product/kamavindi-kenya-washed-mixed-varietals-aa",
    "kom": "",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "april",
@@ -1326,7 +1326,7 @@
    "url": "https://www.aprilcoffeeroasters.com/product/tadesse-ethiopia-washed-krume-74158",
    "kom": "",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "april",
@@ -1356,7 +1356,7 @@
    "url": "https://www.aprilcoffeeroasters.com/product/el-morito-guatemala-washed-red-pacamara-new-launch-filter-copy",
    "kom": "",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "april",
@@ -1386,7 +1386,7 @@
    "url": "https://www.aprilcoffeeroasters.com/product/tadesse-ethiopia-washed-krume-74159",
    "kom": "",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "april",
@@ -1416,7 +1416,7 @@
    "url": "https://www.aprilcoffeeroasters.com/product/kamavindi-kenya-washed-mixed-varietals-aa-1",
    "kom": "",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "april",
@@ -1446,7 +1446,7 @@
    "url": "https://www.aprilcoffeeroasters.com/product/el-socorro-guatemala-washed-maracaturra",
    "kom": "",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "april",
@@ -1481,7 +1481,7 @@
    "url": "https://www.aprilcoffeeroasters.com/product/el-socorro-guatemala-red-honey-maracaturra-copy",
    "kom": "",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "april",
@@ -1511,7 +1511,7 @@
    "url": "https://www.aprilcoffeeroasters.com/product/volcan-azul-costa-rica-natural-sl28-3",
    "kom": "",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "april",
@@ -1546,7 +1546,7 @@
    "url": "https://www.aprilcoffeeroasters.com/product/volcan-azul-costa-rica-natural-sl28-2",
    "kom": "",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "april",
@@ -1576,7 +1576,7 @@
    "url": "https://www.aprilcoffeeroasters.com/product/ethiopia-kayon-mountain-natural-heirloom-organic",
    "kom": "",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "april",
@@ -1606,7 +1606,7 @@
    "url": "https://www.aprilcoffeeroasters.com/product/sustainable-profile-coffee-costa-rica-copy",
    "kom": "",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "april",
@@ -1636,7 +1636,7 @@
    "url": "https://www.aprilcoffeeroasters.com/product/sustainable-beans",
    "kom": "",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "april",
@@ -1666,7 +1666,7 @@
    "url": "https://www.aprilcoffeeroasters.com/product/sustainable-profile-coffee-kenya-1",
    "kom": "",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "april",
@@ -1697,7 +1697,7 @@
    "url": "https://www.aprilcoffeeroasters.com/product/sustainable-profile-coffee-decaf",
    "kom": "",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "stiller",
@@ -1732,7 +1732,7 @@
    "url": "https://stillerscoffee.dk/products/16-el-salvador-natural-fermented-pacamara",
    "kom": "2026-09-27",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "stiller",
@@ -1767,7 +1767,7 @@
    "url": "https://stillerscoffee.dk/products/5-champion-coffee-costa-rica-honey-processed-sl-28",
    "kom": "2025-12-13",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "stiller",
@@ -1802,7 +1802,7 @@
    "url": "https://stillerscoffee.dk/products/costa-rica-natural-villa-sarchi",
    "kom": "2021-03-16",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "stiller",
@@ -1837,7 +1837,7 @@
    "url": "https://stillerscoffee.dk/products/40-costa-rica-anaerobe-rwanda",
    "kom": "2023-09-21",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "stiller",
@@ -1862,7 +1862,7 @@
    "url": "https://stillerscoffee.dk/products/22-costa-rica-laurina-variety",
    "kom": "2026-10-04",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "stiller",
@@ -1892,7 +1892,7 @@
    "url": "https://stillerscoffee.dk/products/39-costa-rica-anerobe-java",
    "kom": "2025-01-22",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "stiller",
@@ -1927,7 +1927,7 @@
    "url": "https://stillerscoffee.dk/products/38-costa-rica-anaerobe-bourbon",
    "kom": "2023-03-12",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "stiller",
@@ -1957,7 +1957,7 @@
    "url": "https://stillerscoffee.dk/products/5-champion-coffee-costa-rica-anaerobe-processed-sl-28",
    "kom": "2019-03-24",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "stiller",
@@ -1992,7 +1992,7 @@
    "url": "https://stillerscoffee.dk/products/4-costa-rica-red-honey-san-isidro",
    "kom": "2019-12-06",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "stiller",
@@ -2027,7 +2027,7 @@
    "url": "https://stillerscoffee.dk/products/17-costa-rica-yellow-honey-h3",
    "kom": "2019-02-22",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "stiller",
@@ -2062,7 +2062,7 @@
    "url": "https://stillerscoffee.dk/products/25-costa-rica-natural-processed-obata",
    "kom": "2021-06-06",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "stiller",
@@ -2098,7 +2098,7 @@
    "url": "https://stillerscoffee.dk/products/00-colombia-decaf-amenaza-menor",
    "kom": "2026-02-25",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "stiller",
@@ -2133,7 +2133,7 @@
    "url": "https://stillerscoffee.dk/products/10-costa-rica-natural-caturra",
    "kom": "2019-03-06",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "stiller",
@@ -2168,7 +2168,7 @@
    "url": "https://stillerscoffee.dk/products/8-colombia-el-lote-by-hector-garden",
    "kom": "2026-08-19",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "stiller",
@@ -2203,7 +2203,7 @@
    "url": "https://stillerscoffee.dk/products/7-honduras-wet-fermented-ih-90",
    "kom": "2026-05-27",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "stiller",
@@ -2228,7 +2228,7 @@
    "url": "https://stillerscoffee.dk/products/60-colombia-ombligon-wet-fermented-cofermented",
    "kom": "2025-12-03",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "stiller",
@@ -2263,7 +2263,7 @@
    "url": "https://stillerscoffee.dk/products/18-kenya-chania-estate",
    "kom": "2026-01-27",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "stiller",
@@ -2298,7 +2298,7 @@
    "url": "https://stillerscoffee.dk/products/8-colombia-la-argelia-1-by-lisandro-aldana",
    "kom": "2026-01-22",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "stiller",
@@ -2333,7 +2333,7 @@
    "url": "https://stillerscoffee.dk/products/30-rwanda-mahembe",
    "kom": "2024-11-06",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "stiller",
@@ -2368,7 +2368,7 @@
    "url": "https://stillerscoffee.dk/products/costa-rica-natural-typica",
    "kom": "2019-09-23",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "stiller",
@@ -2403,7 +2403,7 @@
    "url": "https://stillerscoffee.dk/products/36-costa-rica-dobbelt-fermented-caturra",
    "kom": "2022-11-03",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "stiller",
@@ -2438,7 +2438,7 @@
    "url": "https://stillerscoffee.dk/products/2-champion-coffee-costa-rica-anerobe-caturra-gesha",
    "kom": "2019-03-06",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "stiller",
@@ -2473,7 +2473,7 @@
    "url": "https://stillerscoffee.dk/products/37-costa-rica-anaerobe-san-isidro",
    "kom": "2022-12-26",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "stiller",
@@ -2503,7 +2503,7 @@
    "url": "https://stillerscoffee.dk/products/1-champion-coffee-costa-rica-honey-gesha",
    "kom": "2020-06-26",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "stiller",
@@ -2528,7 +2528,7 @@
    "url": "https://stillerscoffee.dk/products/coffee-gin-in-colab-with-njord-gin",
    "kom": "2021-12-04",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "lajmi",
@@ -2563,7 +2563,7 @@
    "url": "https://lajmi.dk/products/honduras-ceiba",
    "kom": "2021-03-04",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "lajmi",
@@ -2598,7 +2598,7 @@
    "url": "https://lajmi.dk/products/chania-estate",
    "kom": "2026-08-18",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "lajmi",
@@ -2633,7 +2633,7 @@
    "url": "https://lajmi.dk/products/los-naranjos",
    "kom": "2026-08-18",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "lajmi",
@@ -2668,7 +2668,7 @@
    "url": "https://lajmi.dk/products/colombia-el-porvenir",
    "kom": "2025-12-29",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "lajmi",
@@ -2682,18 +2682,18 @@
    "notes": "Skumbanan, melon, fanta, saftig, citrusagtig syrlighed",
    "til": "Filter",
    "oeko": false,
-   "lager": true,
+   "lager": false,
    "str": [
     {
      "g": 250,
      "kr": 200,
-     "lager": true
+     "lager": false
     }
    ],
    "url": "https://lajmi.dk/products/colombia-bourbon-aji-perla-negra",
    "kom": "2026-09-03",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "lajmi",
@@ -2723,7 +2723,7 @@
    "url": "https://lajmi.dk/products/maragogype",
    "kom": "2026-08-18",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "lajmi",
@@ -2758,7 +2758,7 @@
    "url": "https://lajmi.dk/products/etiopien-mana-mufti",
    "kom": "2024-01-26",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "lajmi",
@@ -2793,7 +2793,7 @@
    "url": "https://lajmi.dk/products/brazil-mantiqueira-ruby",
    "kom": "2022-04-07",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "lajmi",
@@ -2828,7 +2828,7 @@
    "url": "https://lajmi.dk/products/brazil-mantiqueira-azul",
    "kom": "2020-01-28",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "nrc",
@@ -2859,7 +2859,7 @@
    "url": "https://www.nordicroasting.com/products/la-morena-decaf",
    "kom": "2026-12-21",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "nrc",
@@ -2889,7 +2889,7 @@
    "url": "https://www.nordicroasting.com/products/los-naranjos",
    "kom": "2026-11-16",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "nrc",
@@ -2919,7 +2919,7 @@
    "url": "https://www.nordicroasting.com/products/pluma-hidalgo-oaxaca-mexico",
    "kom": "2020-10-30",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "nrc",
@@ -2949,7 +2949,7 @@
    "url": "https://www.nordicroasting.com/products/ankole",
    "kom": "2026-11-16",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "nrc",
@@ -2979,7 +2979,7 @@
    "url": "https://www.nordicroasting.com/products/antonio-barrantes",
    "kom": "2026-10-26",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "nrc",
@@ -3004,7 +3004,7 @@
    "url": "https://www.nordicroasting.com/products/wilton-benitez-sudan-rume",
    "kom": "2026-10-26",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "nrc",
@@ -3035,7 +3035,7 @@
    "url": "https://www.nordicroasting.com/products/granja-paraiso-92-decaf",
    "kom": "2025-06-17",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "nrc",
@@ -3065,7 +3065,7 @@
    "url": "https://www.nordicroasting.com/products/namisuni",
    "kom": "2026-09-17",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "nrc",
@@ -3095,7 +3095,7 @@
    "url": "https://www.nordicroasting.com/products/tabe-burka",
    "kom": "2026-08-17",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "nrc",
@@ -3125,7 +3125,7 @@
    "url": "https://www.nordicroasting.com/products/volcan-galeras",
    "kom": "2026-07-20",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "nrc",
@@ -3155,7 +3155,7 @@
    "url": "https://www.nordicroasting.com/products/wilton-benitez-pink-bourbon-p09",
    "kom": "2025-10-16",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "nrc",
@@ -3185,7 +3185,7 @@
    "url": "https://www.nordicroasting.com/products/yiver-vargas-pink-bourbon-huila-colombia",
    "kom": "2021-01-20",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "nrc",
@@ -3215,7 +3215,7 @@
    "url": "https://www.nordicroasting.com/products/lensa-gari",
    "kom": "2026-04-28",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "nrc",
@@ -3245,7 +3245,7 @@
    "url": "https://www.nordicroasting.com/products/la-chacra-d-dago-wiracocha-lot-peru",
    "kom": "2022-12-28",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "nrc",
@@ -3275,7 +3275,7 @@
    "url": "https://www.nordicroasting.com/products/fazenda-dois-irmaos",
    "kom": "2020-10-30",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "nrc",
@@ -3305,7 +3305,7 @@
    "url": "https://www.nordicroasting.com/products/san-mateo-washed-arabica-oaxaca-mexico",
    "kom": "2024-05-30",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "nrc",
@@ -3335,7 +3335,7 @@
    "url": "https://www.nordicroasting.com/products/hambella",
    "kom": "2021-09-16",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "nrc",
@@ -3365,7 +3365,7 @@
    "url": "https://www.nordicroasting.com/products/morobe-papua-new-guinea",
    "kom": "2025-11-24",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "nrc",
@@ -3395,7 +3395,7 @@
    "url": "https://www.nordicroasting.com/products/wilton-benitez-la-macarena",
    "kom": "2025-06-11",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "nrc",
@@ -3425,7 +3425,7 @@
    "url": "https://www.nordicroasting.com/products/monte-nevado-washed-arabica-copan-honduras",
    "kom": "2020-10-30",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "nrc",
@@ -3455,7 +3455,7 @@
    "url": "https://www.nordicroasting.com/products/las-nubes-natural-arabica-tolima-colombia",
    "kom": "2024-12-06",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "nrc",
@@ -3485,7 +3485,7 @@
    "url": "https://www.nordicroasting.com/products/demo-darkness-my-old-friend-organic-espresso-dark-roast-100-arabica",
    "kom": "2020-11-30",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "nrc",
@@ -3515,7 +3515,7 @@
    "url": "https://www.nordicroasting.com/products/vikings-do-it-better",
    "kom": "2020-10-30",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "nrc",
@@ -3545,7 +3545,7 @@
    "url": "https://www.nordicroasting.com/products/easy-like-sunday-morning-nordic-filter-blend-100-arabica",
    "kom": "2020-10-30",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "nrc",
@@ -3575,7 +3575,7 @@
    "url": "https://www.nordicroasting.com/products/don-t-let-me-down-organic-espresso-medium-roast-75-arabica-25-robusta",
    "kom": "2020-10-30",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "am",
@@ -3600,7 +3600,7 @@
    "url": "https://www.andersenmaillard.dk/products/four-smallholders-4-farms-castillo-washed",
    "kom": "2026-12-02",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "am",
@@ -3625,7 +3625,7 @@
    "url": "https://www.andersenmaillard.dk/products/gesha-village-bochesa-illubabor-washed",
    "kom": "2026-10-21",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "am",
@@ -3655,7 +3655,7 @@
    "url": "https://www.andersenmaillard.dk/products/small-scale-coffee-farmers-la-cima-caturra-bourbon-washed",
    "kom": "2026-10-19",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "am",
@@ -3680,7 +3680,7 @@
    "url": "https://www.andersenmaillard.dk/products/several-co-operatives-smallholder-farms-ruiru-sl-28-batian-washed",
    "kom": "2026-09-08",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "am",
@@ -3705,7 +3705,7 @@
    "url": "https://www.andersenmaillard.dk/products/fundacion-mundo-mujer-finca-santa-barbara-striped-red-bourbon-washed",
    "kom": "2026-08-17",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "am",
@@ -3731,7 +3731,7 @@
    "url": "https://www.andersenmaillard.dk/products/luz-helena-salazar-maracay-decaf",
    "kom": "2026-03-30",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "sensei",
@@ -3761,7 +3761,7 @@
    "url": "https://sensei.coffee/products/gitega-hills",
    "kom": "2026-08-01",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "sensei",
@@ -3791,7 +3791,7 @@
    "url": "https://sensei.coffee/products/maya",
    "kom": "2026-10-28",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "sensei",
@@ -3821,7 +3821,7 @@
    "url": "https://sensei.coffee/products/el-filo-2",
    "kom": "2023-11-15",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "sensei",
@@ -3851,7 +3851,7 @@
    "url": "https://sensei.coffee/products/dhilgee-wete",
    "kom": "2024-09-12",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "sensei",
@@ -3881,7 +3881,7 @@
    "url": "https://sensei.coffee/products/kelloo-wuri",
    "kom": "2023-11-15",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "sensei",
@@ -3911,7 +3911,7 @@
    "url": "https://sensei.coffee/products/el-filo-2-copy",
    "kom": "2025-03-19",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "artisan",
@@ -4102,7 +4102,7 @@
    "url": "https://clevercoffee.dk/products/choco-cherry-guatemala",
    "kom": "2026-10-28",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "clever",
@@ -4132,7 +4132,7 @@
    "url": "https://clevercoffee.dk/products/kenya-cola-kenya",
    "kom": "2026-11-25",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "clever",
@@ -4162,7 +4162,7 @@
    "url": "https://clevercoffee.dk/products/peachy-blossom-etiopien",
    "kom": "2026-10-06",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "clever",
@@ -4192,7 +4192,7 @@
    "url": "https://clevercoffee.dk/products/monkey-punch-honduras",
    "kom": "2026-08-31",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "clever",
@@ -4222,7 +4222,7 @@
    "url": "https://clevercoffee.dk/products/champagne-honduras",
    "kom": "2026-07-30",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "clever",
@@ -4252,7 +4252,7 @@
    "url": "https://clevercoffee.dk/products/nutty-brasilien",
    "kom": "2026-03-10",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "clever",
@@ -4277,7 +4277,7 @@
    "url": "https://clevercoffee.dk/products/dark-caramel",
    "kom": "2025-08-19",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "clever",
@@ -4302,7 +4302,7 @@
    "url": "https://clevercoffee.dk/products/chocolate-crush",
    "kom": "2023-10-07",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   },
   {
    "ris": "clever",
@@ -4327,7 +4327,7 @@
    "url": "https://clevercoffee.dk/products/sweet-honey",
    "kom": "2023-10-10",
    "foerst": "2026-12-30",
-   "sidst": "2026-12-31"
+   "sidst": "2027-01-01"
   }
  ]
 }
